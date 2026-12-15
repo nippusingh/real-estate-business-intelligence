@@ -1,0 +1,2001 @@
+Property_ID,City,Locality_Type,Property_Type,BHK,Super_Area_SqFt,Price_INR_Lakhs,Distance_to_Metro_km,Furnishing_Status,Parking_Spaces,Amenities_Count,Price_Per_SqFt
+P00001,Chennai,Affordable,Villa,3,1576,92.54,2.4,Furnished,1,9,5871.827411167513
+P00002,Bengaluru,Mid-segment,Apartment,2,1477,139.86,4.0,Semi-Furnished,1,5,9469.19431279621
+P00003,Kolkata,Affordable,Independent House,3,1809,72.99,0.8,Unfurnished,2,12,4034.8258706467655
+P00004,Pune,Mid-segment,Apartment,2,1474,109.23,3.6,Unfurnished,1,7,7410.44776119403
+P00005,Delhi,Premium,Apartment,1,1110,139.55,4.6,Unfurnished,2,10,12572.072072072073
+P00006,Ahmedabad,Affordable,Apartment,3,1631,46.51,3.3,Unfurnished,2,5,2851.6247700797057
+P00007,Chennai,Mid-segment,Apartment,3,1624,97.21,1.3,Unfurnished,3,2,5985.837438423645
+P00008,Chennai,Premium,Apartment,4,2292,261.54,1.0,Semi-Furnished,1,10,11410.994764397907
+P00009,Delhi,Premium,Apartment,4,2063,294.67,3.6,Semi-Furnished,1,4,14283.567619970916
+P00010,Bengaluru,Mid-segment,Apartment,4,1702,139.28,3.0,Unfurnished,2,9,8183.31374853114
+P00011,Bengaluru,Premium,Apartment,4,2280,313.56,2.4,Unfurnished,1,7,13752.631578947368
+P00012,Ahmedabad,Mid-segment,Apartment,3,1614,81.01,6.0,Furnished,0,12,5019.206939281289
+P00013,Pune,Premium,Independent House,1,1109,118.74,2.9,Semi-Furnished,0,5,10706.943192064924
+P00014,Chennai,Mid-segment,Apartment,3,2027,152.44,0.9,Semi-Furnished,2,6,7520.473606314751
+P00015,Bengaluru,Mid-segment,Apartment,2,1413,112.46,2.4,Unfurnished,2,10,7958.952583156405
+P00016,Mumbai,Mid-segment,Apartment,1,1199,161.85,5.0,Semi-Furnished,1,10,13498.748957464553
+P00017,Hyderabad,Mid-segment,Apartment,2,1436,94.08,2.7,Unfurnished,3,3,6551.532033426184
+P00018,Delhi,Premium,Apartment,4,2440,324.53,4.9,Unfurnished,2,10,13300.409836065572
+P00019,Chennai,Mid-segment,Apartment,3,1609,91.17,5.7,Semi-Furnished,0,7,5666.252330640149
+P00020,Pune,Mid-segment,Villa,5,2549,217.13,2.9,Semi-Furnished,1,12,8518.242448018831
+P00021,Chennai,Mid-segment,Apartment,5,2664,202.53,3.3,Semi-Furnished,0,8,7602.477477477478
+P00022,Bengaluru,Premium,Apartment,4,2138,301.32,2.6,Furnished,2,10,14093.545369504209
+P00023,Ahmedabad,Premium,Apartment,2,1606,129.82,5.0,Semi-Furnished,2,5,8083.437110834371
+P00024,Kolkata,Mid-segment,Independent House,4,2097,113.51,2.5,Semi-Furnished,2,5,5412.970910824988
+P00025,Chennai,Mid-segment,Villa,4,2522,173.75,4.7,Unfurnished,2,10,6889.373513084854
+P00026,Mumbai,Mid-segment,Independent House,4,2531,495.84,3.9,Semi-Furnished,1,2,19590.67562228368
+P00027,Bengaluru,Affordable,Apartment,2,1458,99.43,0.4,Furnished,3,8,6819.615912208505
+P00028,Delhi,Mid-segment,Apartment,2,1504,139.38,4.8,Semi-Furnished,3,12,9267.287234042553
+P00029,Delhi,Mid-segment,Apartment,4,2373,146.65,3.6,Unfurnished,2,12,6179.941002949852
+P00030,Pune,Mid-segment,Independent House,2,1208,86.91,7.8,Semi-Furnished,1,9,7194.536423841059
+P00031,Chennai,Premium,Apartment,2,1187,127.19,1.1,Semi-Furnished,0,7,10715.24852569503
+P00032,Ahmedabad,Mid-segment,Apartment,3,2004,110.58,4.0,Unfurnished,0,10,5517.964071856288
+P00033,Bengaluru,Mid-segment,Apartment,2,1457,107.5,2.2,Furnished,1,2,7378.174330816747
+P00034,Bengaluru,Mid-segment,Apartment,1,991,81.16,0.5,Semi-Furnished,1,10,8189.70736629667
+P00035,Bengaluru,Premium,Apartment,5,2552,357.99,0.3,Semi-Furnished,2,4,14027.82131661442
+P00036,Mumbai,Affordable,Apartment,4,1764,157.04,8.9,Unfurnished,3,10,8902.49433106576
+P00037,Delhi,Affordable,Apartment,4,2138,121.83,4.0,Unfurnished,1,5,5698.316183348924
+P00038,Hyderabad,Premium,Villa,2,1282,161.35,2.8,Furnished,1,10,12585.803432137285
+P00039,Mumbai,Mid-segment,Apartment,2,1566,284.62,0.7,Unfurnished,0,8,18174.968071519797
+P00040,Pune,Affordable,Villa,3,1959,126.6,8.6,Unfurnished,3,12,6462.480857580398
+P00041,Bengaluru,Mid-segment,Apartment,3,1888,179.57,1.7,Unfurnished,2,10,9511.122881355932
+P00042,Kolkata,Affordable,Villa,1,1097,48.9,4.1,Unfurnished,1,12,4457.611668185962
+P00043,Pune,Mid-segment,Apartment,4,1915,153.58,3.5,Unfurnished,1,3,8019.8433420365545
+P00044,Bengaluru,Affordable,Independent House,5,2650,123.94,11.4,Furnished,1,6,4676.981132075472
+P00045,Kolkata,Affordable,Apartment,3,1897,81.47,3.2,Semi-Furnished,1,6,4294.675803900896
+P00046,Chennai,Premium,Apartment,2,1622,205.61,2.1,Unfurnished,1,2,12676.32552404439
+P00047,Bengaluru,Mid-segment,Apartment,2,1770,145.62,4.0,Semi-Furnished,1,2,8227.118644067798
+P00048,Mumbai,Mid-segment,Apartment,2,1122,178.94,4.4,Semi-Furnished,1,2,15948.306595365419
+P00049,Pune,Premium,Apartment,2,1344,132.55,16.8,Unfurnished,1,10,9862.351190476193
+P00050,Delhi,Mid-segment,Villa,3,1664,176.49,3.2,Unfurnished,1,6,10606.370192307691
+P00051,Mumbai,Affordable,Independent House,3,1819,212.87,1.1,Unfurnished,2,10,11702.583837273227
+P00052,Delhi,Premium,Apartment,3,1792,234.71,2.4,Unfurnished,1,11,13097.65625
+P00053,Chennai,Mid-segment,Apartment,4,2130,147.69,4.0,Furnished,1,2,6933.802816901409
+P00054,Pune,Affordable,Apartment,2,1585,81.51,4.6,Unfurnished,3,11,5142.586750788644
+P00055,Pune,Mid-segment,Villa,1,843,98.14,0.6,Unfurnished,1,4,11641.755634638197
+P00056,Chennai,Mid-segment,Villa,1,853,71.82,2.2,Furnished,2,6,8419.695193434934
+P00057,Bengaluru,Affordable,Apartment,2,1236,53.59,11.0,Furnished,0,12,4335.760517799353
+P00058,Hyderabad,Mid-segment,Independent House,3,1729,155.25,1.4,Unfurnished,2,5,8979.17871602082
+P00059,Delhi,Premium,Apartment,4,1961,207.28,6.1,Semi-Furnished,1,12,10570.11728709842
+P00060,Delhi,Premium,Villa,4,2162,340.13,2.5,Furnished,1,7,15732.192414431081
+P00061,Pune,Affordable,Independent House,3,1762,99.77,3.3,Semi-Furnished,0,2,5662.315550510783
+P00062,Hyderabad,Mid-segment,Villa,2,1276,114.84,0.7,Semi-Furnished,2,11,9000.0
+P00063,Hyderabad,Mid-segment,Apartment,2,1559,79.89,2.7,Semi-Furnished,2,2,5124.438742783836
+P00064,Chennai,Premium,Apartment,2,1400,128.42,4.0,Unfurnished,2,9,9172.857142857141
+P00065,Pune,Mid-segment,Apartment,2,1591,88.96,3.2,Semi-Furnished,1,7,5591.451917033312
+P00066,Hyderabad,Affordable,Villa,4,2137,131.22,2.8,Unfurnished,2,3,6140.383715489003
+P00067,Hyderabad,Mid-segment,Apartment,3,1786,126.46,5.0,Furnished,1,7,7080.627099664054
+P00068,Mumbai,Affordable,Villa,2,1314,161.83,0.9,Semi-Furnished,1,5,12315.829528158296
+P00069,Delhi,Mid-segment,Independent House,2,1409,150.16,4.1,Semi-Furnished,1,3,10657.203690560682
+P00070,Bengaluru,Mid-segment,Apartment,2,1531,143.38,0.3,Unfurnished,1,8,9365.120836054866
+P00071,Mumbai,Affordable,Apartment,4,2100,189.79,7.4,Unfurnished,2,2,9037.619047619048
+P00072,Bengaluru,Mid-segment,Apartment,1,1118,66.46,2.9,Semi-Furnished,1,7,5944.543828264757
+P00073,Kolkata,Mid-segment,Apartment,1,892,35.07,5.8,Unfurnished,1,4,3931.614349775785
+P00074,Mumbai,Affordable,Apartment,2,1539,161.13,0.2,Furnished,3,11,10469.785575048732
+P00075,Delhi,Mid-segment,Apartment,4,2071,196.09,5.3,Semi-Furnished,2,12,9468.372766779334
+P00076,Mumbai,Mid-segment,Apartment,3,1935,298.72,1.7,Unfurnished,1,12,15437.726098191217
+P00077,Mumbai,Affordable,Apartment,3,1800,165.22,3.4,Semi-Furnished,2,12,9178.888888888889
+P00078,Pune,Premium,Apartment,2,1669,168.29,5.3,Unfurnished,1,3,10083.28340323547
+P00079,Hyderabad,Mid-segment,Apartment,1,834,43.67,3.1,Furnished,2,7,5236.21103117506
+P00080,Chennai,Premium,Apartment,4,1919,205.27,4.9,Unfurnished,1,4,10696.717040125066
+P00081,Pune,Mid-segment,Apartment,2,1305,78.33,2.5,Furnished,1,3,6002.298850574713
+P00082,Bengaluru,Premium,Apartment,1,795,81.32,7.8,Furnished,3,6,10228.930817610062
+P00083,Chennai,Mid-segment,Villa,3,1555,135.21,2.9,Semi-Furnished,0,6,8695.176848874598
+P00084,Mumbai,Premium,Apartment,2,1516,412.28,3.0,Unfurnished,2,5,27195.25065963061
+P00085,Delhi,Mid-segment,Apartment,2,1409,151.35,3.0,Semi-Furnished,1,3,10741.6607523066
+P00086,Delhi,Mid-segment,Independent House,4,2088,173.97,3.3,Semi-Furnished,0,6,8331.896551724138
+P00087,Chennai,Mid-segment,Apartment,3,1724,112.36,1.0,Furnished,3,3,6517.401392111369
+P00088,Bengaluru,Mid-segment,Apartment,2,1308,117.0,1.4,Furnished,1,2,8944.954128440368
+P00089,Mumbai,Affordable,Apartment,2,1691,189.22,6.5,Furnished,2,6,11189.828503843879
+P00090,Hyderabad,Mid-segment,Apartment,3,1665,71.84,5.8,Unfurnished,2,2,4314.714714714714
+P00091,Delhi,Mid-segment,Apartment,1,805,64.99,5.6,Furnished,0,12,8073.291925465837
+P00092,Pune,Affordable,Villa,2,1545,91.16,4.6,Semi-Furnished,1,11,5900.3236245954695
+P00093,Bengaluru,Mid-segment,Villa,3,1753,134.61,2.1,Semi-Furnished,1,12,7678.836280661724
+P00094,Bengaluru,Premium,Apartment,3,2137,234.26,2.0,Semi-Furnished,1,3,10962.09639681797
+P00095,Mumbai,Affordable,Apartment,5,2461,239.42,3.2,Semi-Furnished,0,7,9728.565623730192
+P00096,Pune,Mid-segment,Apartment,2,1554,100.03,7.2,Furnished,1,11,6436.936936936937
+P00097,Bengaluru,Premium,Apartment,1,1214,164.53,3.8,Semi-Furnished,2,8,13552.718286655683
+P00098,Delhi,Mid-segment,Apartment,3,1701,162.79,1.3,Unfurnished,1,5,9570.252792475014
+P00099,Delhi,Premium,Villa,3,1664,337.53,0.8,Furnished,2,11,20284.25480769231
+P00100,Ahmedabad,Mid-segment,Independent House,2,1536,82.74,6.0,Unfurnished,1,5,5386.718749999999
+P00101,Kolkata,Affordable,Apartment,3,1888,56.15,8.7,Furnished,0,12,2974.0466101694915
+P00102,Pune,Premium,Apartment,2,1170,130.25,0.6,Unfurnished,1,3,11132.478632478633
+P00103,Mumbai,Affordable,Apartment,4,1978,210.31,6.1,Unfurnished,1,9,10632.457027300303
+P00104,Ahmedabad,Affordable,Apartment,4,1739,71.77,4.5,Furnished,2,2,4127.08453133985
+P00105,Chennai,Mid-segment,Independent House,3,1891,146.04,1.6,Semi-Furnished,0,12,7722.897937599154
+P00106,Pune,Affordable,Apartment,5,2505,108.97,3.8,Semi-Furnished,2,5,4350.099800399202
+P00107,Bengaluru,Affordable,Villa,5,2522,203.68,1.1,Unfurnished,2,2,8076.1300555114985
+P00108,Mumbai,Affordable,Villa,2,1122,158.54,2.7,Semi-Furnished,0,11,14130.1247771836
+P00109,Delhi,Mid-segment,Independent House,2,1223,133.65,3.3,Semi-Furnished,2,12,10928.045789043335
+P00110,Kolkata,Premium,Apartment,3,1709,109.79,7.7,Furnished,3,12,6424.224692802809
+P00111,Bengaluru,Mid-segment,Apartment,2,1296,92.99,2.6,Furnished,0,7,7175.1543209876545
+P00112,Mumbai,Mid-segment,Villa,2,1430,312.65,1.8,Semi-Furnished,3,2,21863.63636363636
+P00113,Mumbai,Premium,Villa,2,1509,412.88,4.2,Semi-Furnished,1,4,27361.166335321406
+P00114,Hyderabad,Mid-segment,Apartment,5,2936,172.21,5.0,Unfurnished,2,2,5865.463215258856
+P00115,Mumbai,Premium,Villa,2,1407,502.94,1.8,Unfurnished,1,2,35745.557924662404
+P00116,Kolkata,Affordable,Apartment,4,2360,73.59,1.3,Semi-Furnished,2,3,3118.2203389830506
+P00117,Chennai,Mid-segment,Apartment,2,1269,111.06,1.4,Semi-Furnished,2,8,8751.77304964539
+P00118,Pune,Premium,Independent House,2,1125,115.66,7.7,Unfurnished,3,10,10280.888888888889
+P00119,Bengaluru,Premium,Apartment,4,2110,281.63,4.8,Unfurnished,3,8,13347.39336492891
+P00120,Pune,Mid-segment,Apartment,1,758,50.87,2.5,Unfurnished,0,4,6711.081794195251
+P00121,Hyderabad,Mid-segment,Independent House,1,1032,69.56,6.9,Unfurnished,2,8,6740.31007751938
+P00122,Pune,Premium,Villa,2,1277,180.2,1.7,Semi-Furnished,1,4,14111.198120595145
+P00123,Delhi,Mid-segment,Independent House,3,1458,153.07,3.1,Unfurnished,1,7,10498.628257887518
+P00124,Bengaluru,Premium,Apartment,2,1705,213.35,1.1,Semi-Furnished,1,11,12513.196480938417
+P00125,Delhi,Mid-segment,Independent House,1,939,78.25,6.7,Furnished,3,3,8333.333333333334
+P00126,Hyderabad,Mid-segment,Apartment,2,1132,92.29,1.6,Semi-Furnished,2,11,8152.826855123675
+P00127,Bengaluru,Mid-segment,Apartment,2,1563,132.13,1.6,Semi-Furnished,0,4,8453.61484325016
+P00128,Delhi,Mid-segment,Apartment,1,906,70.77,4.3,Semi-Furnished,3,9,7811.258278145695
+P00129,Delhi,Premium,Villa,3,1975,295.38,0.3,Furnished,2,4,14955.949367088608
+P00130,Hyderabad,Premium,Independent House,2,1285,182.81,0.9,Unfurnished,1,3,14226.459143968872
+P00131,Mumbai,Premium,Villa,2,1318,332.81,5.4,Semi-Furnished,1,6,25251.13808801214
+P00132,Ahmedabad,Affordable,Apartment,3,1849,91.47,1.4,Semi-Furnished,2,6,4946.9983775013525
+P00133,Hyderabad,Affordable,Apartment,3,1891,83.15,13.9,Furnished,2,7,4397.144368059228
+P00134,Bengaluru,Affordable,Apartment,2,1541,88.03,3.7,Semi-Furnished,1,4,5712.524334847501
+P00135,Hyderabad,Mid-segment,Apartment,2,1395,95.31,0.5,Furnished,1,12,6832.258064516129
+P00136,Delhi,Mid-segment,Apartment,2,1500,151.72,9.0,Semi-Furnished,0,9,10114.666666666666
+P00137,Ahmedabad,Mid-segment,Apartment,5,2677,100.61,3.7,Semi-Furnished,1,11,3758.3115427717594
+P00138,Hyderabad,Affordable,Independent House,2,1444,74.05,2.8,Unfurnished,1,10,5128.116343490305
+P00139,Chennai,Affordable,Villa,2,1386,80.38,3.7,Semi-Furnished,1,9,5799.4227994227995
+P00140,Delhi,Affordable,Villa,3,1544,127.29,0.5,Semi-Furnished,1,3,8244.17098445596
+P00141,Hyderabad,Affordable,Apartment,2,1512,68.71,3.2,Unfurnished,2,8,4544.312169312168
+P00142,Hyderabad,Mid-segment,Apartment,2,1417,91.85,1.5,Semi-Furnished,1,11,6482.004234297812
+P00143,Ahmedabad,Affordable,Apartment,2,1340,50.32,3.0,Unfurnished,1,3,3755.223880597015
+P00144,Hyderabad,Affordable,Apartment,3,2007,89.34,2.2,Furnished,1,7,4451.4200298953665
+P00145,Hyderabad,Mid-segment,Apartment,3,1547,80.8,3.5,Semi-Furnished,3,4,5223.012281835811
+P00146,Mumbai,Affordable,Apartment,3,2069,225.89,2.5,Furnished,1,10,10917.834702754953
+P00147,Bengaluru,Premium,Apartment,4,2166,284.37,2.1,Semi-Furnished,1,12,13128.808864265928
+P00148,Hyderabad,Affordable,Villa,2,1464,84.47,1.3,Unfurnished,1,2,5769.808743169399
+P00149,Bengaluru,Affordable,Apartment,4,2103,156.14,0.6,Semi-Furnished,2,10,7424.631478839752
+P00150,Delhi,Premium,Apartment,3,1507,248.8,0.4,Semi-Furnished,1,5,16509.621765096217
+P00151,Chennai,Mid-segment,Apartment,4,2146,165.91,0.9,Semi-Furnished,1,12,7731.127679403541
+P00152,Kolkata,Premium,Apartment,3,1847,142.07,5.2,Unfurnished,2,2,7691.932864103952
+P00153,Delhi,Affordable,Apartment,2,1525,101.16,1.3,Semi-Furnished,2,4,6633.44262295082
+P00154,Hyderabad,Affordable,Apartment,2,1376,75.42,1.8,Semi-Furnished,1,9,5481.104651162791
+P00155,Delhi,Mid-segment,Apartment,3,1417,154.6,1.8,Unfurnished,1,10,10910.374029640085
+P00156,Pune,Affordable,Apartment,2,1148,61.66,2.2,Semi-Furnished,3,2,5371.0801393728225
+P00157,Mumbai,Premium,Independent House,3,2139,501.58,4.5,Semi-Furnished,3,3,23449.27536231884
+P00158,Pune,Mid-segment,Apartment,1,844,57.12,2.5,Furnished,2,5,6767.772511848341
+P00159,Chennai,Mid-segment,Apartment,1,1273,83.13,5.9,Furnished,2,2,6530.243519245876
+P00160,Chennai,Premium,Apartment,4,2011,240.81,0.9,Unfurnished,2,10,11974.639482844355
+P00161,Delhi,Mid-segment,Apartment,3,1759,139.24,5.4,Semi-Furnished,3,9,7915.861284820921
+P00162,Kolkata,Mid-segment,Apartment,3,1896,79.73,8.3,Unfurnished,0,10,4205.168776371308
+P00163,Mumbai,Mid-segment,Independent House,2,1271,245.65,3.1,Furnished,3,7,19327.301337529505
+P00164,Delhi,Mid-segment,Apartment,3,2061,164.85,1.2,Semi-Furnished,2,9,7998.544395924308
+P00165,Hyderabad,Affordable,Apartment,4,2183,86.44,4.6,Unfurnished,1,8,3959.6885020613836
+P00166,Bengaluru,Mid-segment,Apartment,3,1868,122.5,3.2,Semi-Furnished,1,9,6557.815845824412
+P00167,Chennai,Affordable,Apartment,3,1745,72.42,4.0,Semi-Furnished,1,6,4150.143266475645
+P00168,Chennai,Mid-segment,Apartment,3,1902,133.61,6.0,Semi-Furnished,2,9,7024.710830704523
+P00169,Bengaluru,Mid-segment,Apartment,2,1678,151.0,2.3,Semi-Furnished,2,9,8998.80810488677
+P00170,Ahmedabad,Mid-segment,Apartment,3,1768,96.52,2.0,Unfurnished,1,9,5459.276018099547
+P00171,Mumbai,Mid-segment,Independent House,5,2844,460.01,15.7,Semi-Furnished,2,11,16174.753867791842
+P00172,Hyderabad,Mid-segment,Villa,3,1686,133.63,4.6,Semi-Furnished,1,5,7925.860023724792
+P00173,Mumbai,Mid-segment,Independent House,2,1540,201.46,6.7,Semi-Furnished,1,11,13081.818181818182
+P00174,Ahmedabad,Premium,Apartment,3,1873,176.22,5.7,Semi-Furnished,1,2,9408.435664709023
+P00175,Mumbai,Mid-segment,Villa,3,1608,326.82,6.8,Furnished,2,7,20324.626865671642
+P00176,Delhi,Mid-segment,Apartment,5,2586,229.16,4.1,Unfurnished,1,6,8861.562258314
+P00177,Bengaluru,Mid-segment,Apartment,3,1791,117.83,6.2,Furnished,0,11,6579.006141820212
+P00178,Ahmedabad,Affordable,Independent House,2,1265,54.67,1.8,Furnished,1,2,4321.739130434783
+P00179,Kolkata,Mid-segment,Apartment,2,1471,69.92,0.6,Semi-Furnished,2,4,4753.229095853161
+P00180,Chennai,Affordable,Independent House,3,1815,103.95,1.4,Furnished,3,7,5727.272727272727
+P00181,Kolkata,Affordable,Villa,1,1018,46.71,2.8,Furnished,2,10,4588.408644400786
+P00182,Kolkata,Affordable,Apartment,3,1778,58.93,2.5,Furnished,2,7,3314.398200224972
+P00183,Hyderabad,Affordable,Villa,4,2155,101.64,3.2,Furnished,1,9,4716.47331786543
+P00184,Bengaluru,Premium,Apartment,3,1727,283.19,1.7,Semi-Furnished,0,3,16397.799652576723
+P00185,Chennai,Mid-segment,Independent House,2,1434,115.96,0.3,Unfurnished,2,12,8086.471408647141
+P00186,Pune,Premium,Villa,3,1681,239.21,2.3,Semi-Furnished,1,10,14230.22010707912
+P00187,Bengaluru,Affordable,Apartment,3,2242,129.09,0.8,Semi-Furnished,0,2,5757.805530776092
+P00188,Delhi,Mid-segment,Apartment,2,1170,80.81,3.1,Semi-Furnished,1,9,6906.8376068376065
+P00189,Chennai,Mid-segment,Apartment,3,1691,108.82,4.3,Semi-Furnished,2,3,6435.245416913069
+P00190,Mumbai,Affordable,Apartment,3,1704,171.0,2.2,Semi-Furnished,1,8,10035.211267605633
+P00191,Ahmedabad,Premium,Apartment,4,2517,233.18,1.1,Semi-Furnished,0,9,9264.203416765991
+P00192,Mumbai,Mid-segment,Villa,2,1186,244.06,3.3,Semi-Furnished,2,12,20578.41483979764
+P00193,Delhi,Affordable,Apartment,2,1482,93.08,16.3,Semi-Furnished,0,2,6280.701754385965
+P00194,Kolkata,Premium,Villa,3,1832,195.16,4.6,Furnished,1,5,10652.838427947598
+P00195,Delhi,Mid-segment,Apartment,1,1087,112.39,4.9,Unfurnished,2,9,10339.466421343146
+P00196,Mumbai,Affordable,Apartment,2,1620,191.2,2.0,Unfurnished,3,4,11802.469135802468
+P00197,Hyderabad,Premium,Apartment,4,2377,279.25,1.5,Unfurnished,1,9,11748.001682793438
+P00198,Kolkata,Mid-segment,Independent House,2,1333,71.35,6.8,Furnished,0,4,5352.5881470367585
+P00199,Mumbai,Mid-segment,Apartment,3,1823,220.39,0.2,Unfurnished,1,3,12089.413055403182
+P00200,Bengaluru,Mid-segment,Apartment,5,2233,184.62,1.7,Semi-Furnished,1,7,8267.801164352888
+P00201,Chennai,Premium,Apartment,3,1807,153.31,9.6,Furnished,2,9,8484.228002213613
+P00202,Ahmedabad,Affordable,Villa,3,1655,79.95,2.9,Unfurnished,2,4,4830.815709969788
+P00203,Hyderabad,Affordable,Apartment,3,1758,76.71,0.6,Unfurnished,1,11,4363.481228668941
+P00204,Delhi,Premium,Apartment,2,1123,158.71,4.4,Furnished,2,11,14132.680320569902
+P00205,Delhi,Mid-segment,Villa,2,1479,179.86,2.2,Unfurnished,1,2,12160.919540229885
+P00206,Mumbai,Mid-segment,Villa,3,1502,344.56,0.5,Furnished,1,5,22940.079893475366
+P00207,Delhi,Affordable,Apartment,2,1435,104.89,3.8,Semi-Furnished,3,8,7309.407665505227
+P00208,Pune,Mid-segment,Apartment,2,1201,65.24,3.4,Furnished,1,7,5432.139883430474
+P00209,Delhi,Premium,Apartment,1,886,99.94,3.2,Furnished,1,4,11279.909706546276
+P00210,Hyderabad,Premium,Apartment,4,2366,307.26,4.6,Unfurnished,2,7,12986.47506339814
+P00211,Pune,Affordable,Villa,1,1130,85.75,1.0,Semi-Furnished,1,12,7588.495575221239
+P00212,Hyderabad,Mid-segment,Apartment,3,1985,126.38,4.1,Semi-Furnished,1,5,6366.750629722922
+P00213,Mumbai,Affordable,Apartment,2,1675,175.54,3.5,Unfurnished,0,4,10480.0
+P00214,Chennai,Mid-segment,Apartment,3,1659,100.67,6.7,Unfurnished,1,10,6068.113321277879
+P00215,Pune,Affordable,Apartment,2,1665,67.61,1.6,Unfurnished,1,8,4060.6606606606606
+P00216,Chennai,Premium,Apartment,2,1161,99.76,7.5,Unfurnished,1,9,8592.592592592593
+P00217,Delhi,Premium,Apartment,3,1917,234.22,5.7,Unfurnished,1,9,12218.049034950443
+P00218,Delhi,Affordable,Apartment,3,1706,95.44,2.8,Semi-Furnished,1,10,5594.372801875733
+P00219,Ahmedabad,Affordable,Independent House,2,1252,47.87,3.2,Semi-Furnished,2,10,3823.482428115016
+P00220,Bengaluru,Mid-segment,Villa,3,1894,266.93,0.2,Unfurnished,2,8,14093.453009503695
+P00221,Mumbai,Mid-segment,Apartment,3,1951,274.35,3.1,Furnished,2,6,14062.019477191187
+P00222,Hyderabad,Mid-segment,Apartment,2,1566,94.31,5.4,Furnished,2,7,6022.3499361430395
+P00223,Pune,Mid-segment,Apartment,3,1827,127.85,2.5,Semi-Furnished,2,4,6997.810618500273
+P00224,Ahmedabad,Premium,Apartment,2,1432,113.93,6.7,Semi-Furnished,1,6,7956.005586592179
+P00225,Mumbai,Affordable,Apartment,3,1880,185.03,4.4,Semi-Furnished,1,8,9842.021276595744
+P00226,Ahmedabad,Mid-segment,Independent House,2,1462,90.25,11.6,Unfurnished,0,9,6173.050615595075
+P00227,Delhi,Affordable,Apartment,3,1882,131.01,1.7,Semi-Furnished,1,10,6961.211477151966
+P00228,Hyderabad,Premium,Apartment,2,1445,117.42,5.0,Semi-Furnished,3,6,8125.951557093425
+P00229,Pune,Premium,Apartment,3,1933,217.2,0.8,Semi-Furnished,1,10,11236.420072426281
+P00230,Delhi,Mid-segment,Apartment,3,1513,125.95,2.7,Unfurnished,2,6,8324.52081956378
+P00231,Delhi,Mid-segment,Independent House,4,2148,199.14,4.6,Furnished,0,5,9270.94972067039
+P00232,Bengaluru,Mid-segment,Apartment,3,1555,120.98,5.2,Furnished,1,3,7780.064308681672
+P00233,Ahmedabad,Premium,Villa,4,2217,241.41,2.3,Semi-Furnished,1,4,10889.039242219214
+P00234,Hyderabad,Affordable,Villa,2,1689,96.34,7.2,Semi-Furnished,1,9,5703.96684428656
+P00235,Ahmedabad,Affordable,Apartment,2,1329,47.74,8.3,Semi-Furnished,1,4,3592.1745673438677
+P00236,Chennai,Affordable,Apartment,1,1052,53.72,1.8,Semi-Furnished,2,2,5106.463878326997
+P00237,Bengaluru,Premium,Apartment,3,1919,172.12,2.8,Furnished,1,4,8969.254820218865
+P00238,Chennai,Mid-segment,Independent House,3,1438,114.46,2.5,Semi-Furnished,2,12,7959.666203059805
+P00239,Delhi,Mid-segment,Apartment,4,2081,202.23,2.0,Semi-Furnished,2,3,9717.92407496396
+P00240,Delhi,Mid-segment,Apartment,3,1852,130.49,7.9,Semi-Furnished,1,3,7045.896328293737
+P00241,Chennai,Mid-segment,Villa,3,1298,104.93,7.9,Unfurnished,3,6,8083.975346687211
+P00242,Chennai,Premium,Villa,2,1244,172.9,2.6,Unfurnished,0,6,13898.71382636656
+P00243,Mumbai,Mid-segment,Apartment,1,1217,201.27,5.0,Furnished,1,12,16538.208709942483
+P00244,Hyderabad,Mid-segment,Apartment,4,2341,144.79,6.6,Semi-Furnished,1,4,6184.963690730457
+P00245,Pune,Mid-segment,Villa,2,1474,133.25,3.8,Furnished,1,6,9040.027137042063
+P00246,Kolkata,Premium,Apartment,2,1560,129.25,2.4,Furnished,1,5,8285.25641025641
+P00247,Pune,Mid-segment,Independent House,4,2207,174.85,1.7,Unfurnished,1,4,7922.519256909833
+P00248,Bengaluru,Mid-segment,Apartment,5,2644,203.44,5.4,Furnished,2,5,7694.4024205748865
+P00249,Bengaluru,Mid-segment,Apartment,3,1736,135.34,0.9,Semi-Furnished,1,4,7796.082949308756
+P00250,Bengaluru,Mid-segment,Villa,2,1430,161.79,2.5,Unfurnished,2,9,11313.986013986014
+P00251,Pune,Mid-segment,Apartment,4,2062,113.13,2.1,Unfurnished,1,10,5486.420950533463
+P00252,Kolkata,Affordable,Apartment,2,1625,66.6,0.9,Unfurnished,1,3,4098.461538461538
+P00253,Bengaluru,Mid-segment,Apartment,3,2049,160.16,2.9,Unfurnished,1,7,7816.495851634944
+P00254,Mumbai,Mid-segment,Apartment,2,1645,266.16,2.7,Semi-Furnished,1,4,16179.939209726446
+P00255,Mumbai,Affordable,Villa,4,2101,274.82,1.4,Semi-Furnished,1,11,13080.437886720609
+P00256,Chennai,Mid-segment,Apartment,4,2008,124.01,7.7,Semi-Furnished,2,3,6175.796812749004
+P00257,Chennai,Affordable,Apartment,3,2007,88.93,5.4,Semi-Furnished,1,6,4430.991529646238
+P00258,Delhi,Affordable,Apartment,2,1502,96.71,3.2,Semi-Furnished,1,5,6438.7483355525965
+P00259,Delhi,Premium,Independent House,3,1846,223.86,6.0,Furnished,2,5,12126.760563380281
+P00260,Hyderabad,Mid-segment,Apartment,2,1302,81.67,7.0,Furnished,2,12,6272.657450076805
+P00261,Delhi,Mid-segment,Independent House,4,2242,156.19,8.0,Unfurnished,3,7,6966.5477252453165
+P00262,Chennai,Affordable,Independent House,2,1226,63.84,1.7,Furnished,1,6,5207.177814029364
+P00263,Bengaluru,Mid-segment,Apartment,1,1138,67.79,6.0,Semi-Furnished,2,10,5956.94200351494
+P00264,Delhi,Premium,Villa,3,2024,375.25,2.7,Unfurnished,1,10,18540.019762845848
+P00265,Ahmedabad,Mid-segment,Villa,3,2067,141.41,3.7,Unfurnished,2,3,6841.315916787615
+P00266,Mumbai,Premium,Apartment,4,2290,586.27,1.8,Semi-Furnished,1,7,25601.310043668123
+P00267,Mumbai,Affordable,Apartment,1,795,97.67,3.1,Furnished,1,6,12285.534591194968
+P00268,Delhi,Mid-segment,Villa,4,2204,216.86,6.0,Unfurnished,3,6,9839.382940108893
+P00269,Delhi,Affordable,Villa,1,1394,110.16,9.4,Semi-Furnished,2,5,7902.4390243902435
+P00270,Delhi,Affordable,Villa,1,882,69.64,2.9,Semi-Furnished,2,11,7895.691609977324
+P00271,Delhi,Mid-segment,Independent House,3,1780,181.12,1.4,Unfurnished,1,12,10175.280898876405
+P00272,Mumbai,Mid-segment,Apartment,2,1650,260.16,10.3,Furnished,2,2,15767.27272727273
+P00273,Delhi,Affordable,Villa,3,1895,200.38,1.7,Semi-Furnished,1,11,10574.142480211081
+P00274,Hyderabad,Affordable,Independent House,1,1452,74.34,0.6,Furnished,1,11,5119.834710743801
+P00275,Pune,Affordable,Apartment,1,905,52.64,2.0,Furnished,1,6,5816.574585635359
+P00276,Bengaluru,Premium,Apartment,3,1622,191.39,6.8,Semi-Furnished,1,7,11799.630086313193
+P00277,Bengaluru,Mid-segment,Apartment,2,1618,141.72,1.6,Semi-Furnished,0,3,8758.961681087763
+P00278,Hyderabad,Premium,Independent House,3,1587,189.95,1.1,Semi-Furnished,2,5,11969.124133585381
+P00279,Kolkata,Affordable,Apartment,3,1757,58.29,3.4,Semi-Furnished,1,4,3317.586795674445
+P00280,Kolkata,Mid-segment,Villa,1,1019,33.53,9.4,Unfurnished,2,11,3290.4808635917566
+P00281,Delhi,Mid-segment,Apartment,4,2346,236.14,4.5,Unfurnished,2,3,10065.643648763853
+P00282,Mumbai,Premium,Apartment,2,1514,336.86,0.9,Furnished,1,5,22249.66974900925
+P00283,Mumbai,Mid-segment,Apartment,2,1488,196.94,12.8,Unfurnished,2,7,13235.21505376344
+P00284,Mumbai,Affordable,Apartment,2,1342,136.4,4.1,Furnished,1,12,10163.934426229509
+P00285,Hyderabad,Premium,Independent House,4,2377,217.87,6.3,Semi-Furnished,2,10,9165.755153554901
+P00286,Bengaluru,Premium,Apartment,3,2474,332.35,0.7,Semi-Furnished,1,12,13433.71059013743
+P00287,Delhi,Affordable,Independent House,3,1908,122.28,11.4,Unfurnished,1,5,6408.805031446541
+P00288,Bengaluru,Affordable,Apartment,5,2567,131.77,2.3,Furnished,1,4,5133.229450720686
+P00289,Hyderabad,Premium,Independent House,2,1189,140.69,0.6,Semi-Furnished,2,8,11832.632464255677
+P00290,Delhi,Mid-segment,Apartment,4,2062,174.57,3.8,Furnished,1,5,8466.052376333657
+P00291,Kolkata,Affordable,Apartment,3,1754,63.33,6.3,Furnished,2,2,3610.60433295325
+P00292,Delhi,Affordable,Apartment,4,2079,106.77,5.0,Semi-Furnished,1,10,5135.642135642136
+P00293,Ahmedabad,Mid-segment,Apartment,4,2167,99.84,4.9,Semi-Furnished,2,3,4607.291185971389
+P00294,Delhi,Mid-segment,Apartment,5,2852,263.52,4.7,Unfurnished,1,4,9239.831697054698
+P00295,Kolkata,Mid-segment,Villa,2,1622,92.01,3.5,Semi-Furnished,0,12,5672.626387176326
+P00296,Kolkata,Premium,Apartment,4,2143,153.53,0.7,Semi-Furnished,1,10,7164.255716285581
+P00297,Ahmedabad,Affordable,Apartment,4,1965,67.04,2.7,Unfurnished,1,9,3411.7048346055985
+P00298,Chennai,Premium,Apartment,3,2017,200.75,2.4,Unfurnished,2,3,9952.900347050074
+P00299,Chennai,Premium,Apartment,2,1402,131.23,8.0,Unfurnished,2,4,9360.199714693294
+P00300,Pune,Affordable,Villa,5,2256,129.55,6.8,Furnished,1,4,5742.464539007093
+P00301,Chennai,Affordable,Apartment,2,1531,62.81,2.1,Semi-Furnished,1,9,4102.5473546701505
+P00302,Delhi,Affordable,Villa,3,1964,158.04,5.6,Unfurnished,0,7,8046.843177189409
+P00303,Hyderabad,Mid-segment,Independent House,3,1378,110.92,3.0,Furnished,2,5,8049.346879535558
+P00304,Hyderabad,Mid-segment,Apartment,2,1270,65.54,0.6,Semi-Furnished,2,10,5160.629921259843
+P00305,Kolkata,Mid-segment,Apartment,3,1771,74.69,0.2,Semi-Furnished,2,10,4217.391304347826
+P00306,Bengaluru,Mid-segment,Apartment,2,1535,126.09,5.1,Semi-Furnished,2,10,8214.332247557004
+P00307,Bengaluru,Mid-segment,Apartment,3,1702,170.39,1.2,Semi-Furnished,1,3,10011.163337250293
+P00308,Pune,Mid-segment,Apartment,4,2029,110.94,1.2,Semi-Furnished,1,8,5467.718087727945
+P00309,Mumbai,Mid-segment,Independent House,2,1534,295.38,1.7,Semi-Furnished,2,4,19255.541069100393
+P00310,Delhi,Affordable,Apartment,3,1710,117.71,5.2,Semi-Furnished,1,4,6883.625730994152
+P00311,Hyderabad,Affordable,Apartment,2,1502,56.5,6.8,Semi-Furnished,0,12,3761.651131824234
+P00312,Bengaluru,Premium,Villa,4,1981,342.8,6.7,Unfurnished,1,6,17304.39172135285
+P00313,Mumbai,Mid-segment,Apartment,5,2320,355.55,0.5,Semi-Furnished,2,10,15325.431034482759
+P00314,Bengaluru,Premium,Villa,2,1538,266.75,1.7,Furnished,2,4,17343.953185955786
+P00315,Bengaluru,Mid-segment,Apartment,3,1833,141.08,1.4,Furnished,3,12,7696.672122204038
+P00316,Bengaluru,Mid-segment,Apartment,3,1947,159.9,5.2,Semi-Furnished,1,5,8212.634822804313
+P00317,Bengaluru,Premium,Independent House,3,1699,273.34,1.7,Unfurnished,1,4,16088.287227781046
+P00318,Pune,Affordable,Villa,3,1655,125.18,2.8,Semi-Furnished,1,5,7563.746223564955
+P00319,Mumbai,Mid-segment,Independent House,3,2021,361.85,5.5,Furnished,2,3,17904.502721425037
+P00320,Ahmedabad,Affordable,Apartment,3,1531,56.16,3.3,Furnished,1,8,3668.190725016329
+P00321,Kolkata,Premium,Villa,2,1623,212.21,4.1,Furnished,3,3,13075.16943930992
+P00322,Hyderabad,Premium,Apartment,2,1634,182.48,2.7,Semi-Furnished,1,4,11167.686658506733
+P00323,Bengaluru,Mid-segment,Apartment,4,2316,180.82,6.3,Unfurnished,2,9,7807.426597582038
+P00324,Hyderabad,Premium,Apartment,2,1293,102.83,6.8,Semi-Furnished,2,2,7952.822892498067
+P00325,Kolkata,Mid-segment,Apartment,3,1651,64.7,4.7,Unfurnished,1,6,3918.8370684433676
+P00326,Pune,Affordable,Apartment,2,1374,52.27,6.8,Furnished,2,9,3804.221251819505
+P00327,Chennai,Premium,Apartment,4,1950,163.98,15.6,Semi-Furnished,1,6,8409.230769230768
+P00328,Hyderabad,Premium,Villa,3,1627,219.22,5.5,Unfurnished,2,2,13473.878303626307
+P00329,Pune,Mid-segment,Villa,2,1520,140.03,3.1,Semi-Furnished,2,3,9212.5
+P00330,Mumbai,Mid-segment,Independent House,2,1520,228.68,4.2,Unfurnished,1,12,15044.736842105263
+P00331,Chennai,Mid-segment,Apartment,3,1612,96.89,7.3,Semi-Furnished,1,10,6010.545905707196
+P00332,Mumbai,Mid-segment,Independent House,5,2665,419.41,2.3,Semi-Furnished,3,5,15737.711069418387
+P00333,Pune,Affordable,Apartment,3,1867,100.18,2.1,Semi-Furnished,3,11,5365.827530798072
+P00334,Kolkata,Premium,Apartment,3,2047,136.24,4.1,Furnished,2,2,6655.593551538837
+P00335,Delhi,Mid-segment,Villa,3,1887,213.92,3.0,Unfurnished,3,2,11336.512983571807
+P00336,Pune,Mid-segment,Apartment,2,1590,120.97,1.4,Semi-Furnished,1,11,7608.176100628931
+P00337,Delhi,Affordable,Apartment,3,1871,102.84,3.6,Furnished,1,9,5496.525921966862
+P00338,Chennai,Mid-segment,Apartment,2,1577,114.72,8.3,Unfurnished,1,8,7274.571972098922
+P00339,Delhi,Mid-segment,Apartment,2,1191,97.64,4.6,Unfurnished,0,5,8198.152812762384
+P00340,Ahmedabad,Premium,Villa,3,1769,170.28,1.1,Unfurnished,1,10,9625.777275296778
+P00341,Delhi,Premium,Apartment,4,2163,295.29,5.1,Unfurnished,2,8,13651.872399445218
+P00342,Ahmedabad,Premium,Apartment,4,2129,169.4,2.6,Semi-Furnished,0,6,7956.78722404885
+P00343,Chennai,Affordable,Apartment,4,2245,103.6,12.3,Semi-Furnished,1,6,4614.699331848552
+P00344,Hyderabad,Mid-segment,Apartment,3,1898,100.95,4.8,Unfurnished,2,5,5318.7565858798735
+P00345,Chennai,Affordable,Villa,2,1477,104.87,1.9,Furnished,2,8,7100.203114421124
+P00346,Chennai,Premium,Independent House,3,1760,235.35,5.4,Semi-Furnished,3,9,13372.15909090909
+P00347,Ahmedabad,Affordable,Villa,5,2425,96.71,3.8,Unfurnished,1,10,3988.041237113402
+P00348,Mumbai,Affordable,Independent House,3,1977,226.53,7.8,Furnished,2,6,11458.270106221547
+P00349,Hyderabad,Premium,Apartment,3,1849,160.94,2.1,Unfurnished,1,4,8704.164413196322
+P00350,Delhi,Premium,Villa,3,1617,360.7,4.8,Semi-Furnished,1,8,22306.74087816945
+P00351,Pune,Premium,Apartment,4,2137,279.45,0.7,Unfurnished,2,8,13076.743097800656
+P00352,Mumbai,Affordable,Apartment,4,1874,202.27,3.5,Semi-Furnished,1,5,10793.489861259339
+P00353,Hyderabad,Mid-segment,Apartment,4,2176,124.24,1.1,Semi-Furnished,2,2,5709.558823529412
+P00354,Hyderabad,Mid-segment,Apartment,3,1756,95.99,3.7,Unfurnished,1,5,5466.4009111617315
+P00355,Bengaluru,Mid-segment,Independent House,2,1312,124.88,4.4,Furnished,1,2,9518.292682926829
+P00356,Hyderabad,Affordable,Villa,3,2059,98.41,4.7,Semi-Furnished,1,2,4779.504613890238
+P00357,Chennai,Mid-segment,Independent House,2,1213,74.2,2.1,Unfurnished,0,12,6117.065127782358
+P00358,Chennai,Mid-segment,Apartment,5,2670,173.73,3.6,Unfurnished,1,10,6506.741573033708
+P00359,Hyderabad,Affordable,Apartment,3,2162,92.17,7.1,Unfurnished,1,2,4263.1822386679005
+P00360,Hyderabad,Premium,Villa,3,1973,238.54,10.1,Semi-Furnished,1,5,12090.21794221997
+P00361,Ahmedabad,Affordable,Apartment,2,1405,48.87,3.7,Semi-Furnished,2,4,3478.291814946619
+P00362,Delhi,Premium,Apartment,3,1597,219.62,7.3,Semi-Furnished,1,12,13752.035065748278
+P00363,Delhi,Mid-segment,Apartment,3,1558,128.23,1.5,Semi-Furnished,2,6,8230.423620025673
+P00364,Delhi,Affordable,Independent House,2,1340,98.76,2.4,Semi-Furnished,1,4,7370.149253731343
+P00365,Pune,Mid-segment,Villa,4,2053,183.28,4.0,Furnished,1,8,8927.423283000488
+P00366,Bengaluru,Mid-segment,Apartment,2,1288,107.71,3.1,Furnished,1,7,8362.577639751553
+P00367,Chennai,Mid-segment,Apartment,3,1735,128.77,2.8,Semi-Furnished,2,4,7421.902017291068
+P00368,Pune,Mid-segment,Apartment,2,1393,84.18,6.8,Semi-Furnished,2,5,6043.072505384063
+P00369,Bengaluru,Mid-segment,Apartment,3,1872,145.19,1.3,Semi-Furnished,1,3,7755.876068376068
+P00370,Kolkata,Mid-segment,Apartment,3,1580,65.31,1.4,Furnished,2,9,4133.544303797468
+P00371,Chennai,Mid-segment,Apartment,4,2054,109.26,0.9,Unfurnished,0,12,5319.37682570594
+P00372,Mumbai,Mid-segment,Apartment,1,1003,142.36,4.1,Unfurnished,1,10,14193.419740777668
+P00373,Bengaluru,Mid-segment,Apartment,5,2517,193.79,2.6,Semi-Furnished,1,6,7699.245133094954
+P00374,Bengaluru,Mid-segment,Apartment,3,2102,134.03,6.3,Unfurnished,1,7,6376.308277830637
+P00375,Delhi,Mid-segment,Apartment,2,1449,110.29,3.8,Unfurnished,0,2,7611.456176673568
+P00376,Delhi,Premium,Apartment,2,1136,177.03,2.1,Furnished,0,6,15583.62676056338
+P00377,Ahmedabad,Affordable,Villa,2,1481,83.08,1.8,Furnished,0,2,5609.723160027009
+P00378,Bengaluru,Mid-segment,Apartment,4,2263,149.79,2.9,Furnished,1,10,6619.089703932833
+P00379,Bengaluru,Premium,Independent House,2,1389,192.35,1.1,Furnished,1,12,13848.092152627789
+P00380,Chennai,Mid-segment,Apartment,3,1584,101.5,6.9,Semi-Furnished,2,4,6407.828282828283
+P00381,Hyderabad,Affordable,Apartment,3,2089,86.24,2.5,Semi-Furnished,2,9,4128.291048348492
+P00382,Ahmedabad,Mid-segment,Apartment,4,1988,98.87,0.8,Unfurnished,1,8,4973.340040241449
+P00383,Chennai,Premium,Apartment,3,1902,172.82,7.8,Semi-Furnished,1,6,9086.225026288117
+P00384,Hyderabad,Premium,Apartment,3,1824,198.23,2.9,Semi-Furnished,1,10,10867.872807017544
+P00385,Bengaluru,Premium,Villa,2,1512,251.13,5.1,Unfurnished,2,9,16609.126984126986
+P00386,Ahmedabad,Affordable,Independent House,4,2460,92.24,2.1,Unfurnished,1,4,3749.5934959349593
+P00387,Pune,Affordable,Apartment,2,1505,73.09,8.0,Unfurnished,0,10,4856.4784053156145
+P00388,Ahmedabad,Premium,Apartment,2,1315,112.18,1.6,Unfurnished,3,9,8530.798479087453
+P00389,Delhi,Affordable,Villa,5,2738,188.53,2.6,Unfurnished,1,5,6885.682980277575
+P00390,Kolkata,Premium,Apartment,2,1303,100.97,0.5,Semi-Furnished,1,10,7749.040675364543
+P00391,Pune,Mid-segment,Apartment,2,1438,77.97,7.9,Unfurnished,2,9,5422.1140472879
+P00392,Delhi,Affordable,Villa,3,1570,151.36,1.9,Furnished,3,3,9640.764331210192
+P00393,Hyderabad,Mid-segment,Apartment,2,1234,90.76,4.2,Semi-Furnished,1,3,7354.943273905997
+P00394,Pune,Premium,Apartment,2,1419,142.19,4.6,Semi-Furnished,1,5,10020.436927413672
+P00395,Delhi,Mid-segment,Apartment,3,1853,136.52,7.0,Furnished,1,2,7367.512142471669
+P00396,Bengaluru,Affordable,Apartment,3,1501,94.96,3.9,Furnished,1,6,6326.449033977348
+P00397,Chennai,Mid-segment,Apartment,4,2255,167.97,3.1,Furnished,1,7,7448.780487804878
+P00398,Mumbai,Premium,Villa,2,1271,297.74,6.5,Semi-Furnished,1,10,23425.649095200628
+P00399,Bengaluru,Premium,Apartment,3,2008,238.45,4.6,Furnished,2,3,11875.0
+P00400,Bengaluru,Mid-segment,Villa,4,2110,209.17,2.7,Semi-Furnished,2,8,9913.270142180094
+P00401,Mumbai,Mid-segment,Villa,2,1219,193.0,8.1,Unfurnished,3,9,15832.649712879409
+P00402,Kolkata,Affordable,Villa,2,1423,65.86,4.8,Semi-Furnished,2,6,4628.2501756851725
+P00403,Chennai,Affordable,Apartment,1,874,40.47,1.0,Semi-Furnished,0,11,4630.434782608696
+P00404,Delhi,Affordable,Apartment,3,2006,107.92,9.1,Furnished,1,5,5379.860418743769
+P00405,Ahmedabad,Affordable,Apartment,2,1410,55.24,2.0,Unfurnished,1,6,3917.7304964539007
+P00406,Kolkata,Mid-segment,Apartment,3,1764,65.37,7.0,Furnished,1,2,3705.78231292517
+P00407,Mumbai,Mid-segment,Independent House,5,2651,350.22,0.8,Semi-Furnished,0,6,13210.86382497171
+P00408,Kolkata,Mid-segment,Apartment,2,1239,62.06,6.5,Semi-Furnished,2,2,5008.878127522195
+P00409,Delhi,Mid-segment,Independent House,3,1571,147.17,1.1,Unfurnished,1,12,9367.918523233608
+P00410,Ahmedabad,Affordable,Apartment,2,1479,68.22,3.9,Unfurnished,0,4,4612.576064908722
+P00411,Pune,Mid-segment,Apartment,1,843,70.89,4.7,Unfurnished,1,10,8409.252669039146
+P00412,Pune,Affordable,Apartment,3,1603,73.71,2.8,Unfurnished,3,3,4598.253275109169
+P00413,Delhi,Mid-segment,Villa,3,1932,269.2,3.4,Semi-Furnished,2,5,13933.747412008282
+P00414,Kolkata,Mid-segment,Apartment,5,2639,152.2,1.3,Semi-Furnished,1,3,5767.336112163698
+P00415,Delhi,Mid-segment,Apartment,3,1577,116.24,6.0,Furnished,1,6,7370.957514267597
+P00416,Mumbai,Premium,Villa,2,1305,259.11,4.0,Semi-Furnished,2,8,19855.172413793105
+P00417,Delhi,Mid-segment,Apartment,3,1636,162.59,1.6,Unfurnished,0,6,9938.264058679706
+P00418,Chennai,Mid-segment,Apartment,2,1712,111.7,4.1,Unfurnished,2,8,6524.532710280374
+P00419,Mumbai,Premium,Apartment,4,2324,549.36,4.2,Semi-Furnished,2,10,23638.55421686747
+P00420,Kolkata,Affordable,Apartment,3,1718,57.74,3.5,Furnished,2,2,3360.884749708964
+P00421,Pune,Premium,Apartment,2,1508,148.1,0.2,Furnished,1,6,9820.954907161804
+P00422,Delhi,Premium,Apartment,3,1559,194.87,2.5,Semi-Furnished,2,8,12499.679281590763
+P00423,Delhi,Affordable,Apartment,3,1676,104.59,6.0,Furnished,1,7,6240.453460620525
+P00424,Delhi,Premium,Apartment,4,2188,276.01,4.9,Semi-Furnished,0,3,12614.716636197441
+P00425,Pune,Affordable,Apartment,2,1487,69.65,4.8,Furnished,0,4,4683.927370544721
+P00426,Chennai,Affordable,Apartment,1,1013,38.76,4.0,Furnished,1,6,3826.2586377097728
+P00427,Mumbai,Premium,Apartment,2,1452,310.11,6.5,Semi-Furnished,0,9,21357.438016528926
+P00428,Kolkata,Mid-segment,Apartment,2,1423,63.93,2.0,Unfurnished,2,12,4492.621222768798
+P00429,Delhi,Mid-segment,Apartment,3,1762,179.58,1.7,Semi-Furnished,2,6,10191.827468785472
+P00430,Chennai,Affordable,Apartment,2,1360,54.56,10.7,Semi-Furnished,0,7,4011.764705882353
+P00431,Ahmedabad,Affordable,Apartment,2,1338,51.18,1.9,Semi-Furnished,2,5,3825.1121076233185
+P00432,Chennai,Affordable,Independent House,3,1829,130.43,1.0,Unfurnished,3,2,7131.219245489338
+P00433,Pune,Mid-segment,Villa,2,1480,124.08,2.7,Semi-Furnished,0,6,8383.783783783783
+P00434,Kolkata,Mid-segment,Apartment,4,2204,100.2,3.6,Unfurnished,2,5,4546.279491833031
+P00435,Delhi,Mid-segment,Apartment,3,1590,135.97,6.5,Semi-Furnished,3,3,8551.572327044025
+P00436,Mumbai,Affordable,Apartment,2,1240,101.72,2.5,Semi-Furnished,2,9,8203.225806451614
+P00437,Delhi,Mid-segment,Villa,3,1858,232.49,2.4,Semi-Furnished,1,4,12512.91711517761
+P00438,Hyderabad,Mid-segment,Apartment,2,1660,115.2,3.4,Unfurnished,2,4,6939.759036144578
+P00439,Chennai,Mid-segment,Apartment,4,2196,151.72,2.1,Unfurnished,2,6,6908.925318761384
+P00440,Pune,Affordable,Apartment,3,1720,54.09,0.8,Unfurnished,1,12,3144.767441860465
+P00441,Kolkata,Affordable,Apartment,3,1828,66.11,1.1,Unfurnished,1,9,3616.5207877461708
+P00442,Delhi,Premium,Apartment,4,1977,207.44,7.7,Furnished,1,6,10492.665655032879
+P00443,Chennai,Premium,Independent House,4,2393,288.06,5.6,Semi-Furnished,1,11,12037.609694943585
+P00444,Mumbai,Mid-segment,Independent House,4,2202,402.77,3.3,Furnished,1,2,18291.099000908263
+P00445,Mumbai,Mid-segment,Apartment,2,1296,196.67,4.9,Semi-Furnished,1,5,15175.154320987655
+P00446,Pune,Mid-segment,Apartment,2,1382,75.58,5.7,Semi-Furnished,2,7,5468.885672937771
+P00447,Ahmedabad,Premium,Apartment,3,1700,171.16,1.9,Unfurnished,2,7,10068.235294117647
+P00448,Pune,Mid-segment,Apartment,3,2013,143.18,1.3,Unfurnished,1,9,7112.767014406359
+P00449,Delhi,Mid-segment,Apartment,3,1756,170.7,7.2,Unfurnished,1,9,9720.956719817768
+P00450,Pune,Mid-segment,Apartment,4,2196,166.41,0.3,Semi-Furnished,1,7,7577.868852459016
+P00451,Delhi,Mid-segment,Villa,2,1508,174.05,5.0,Unfurnished,0,12,11541.777188328913
+P00452,Kolkata,Affordable,Independent House,2,1284,46.95,3.8,Unfurnished,2,12,3656.542056074766
+P00453,Pune,Mid-segment,Apartment,3,1823,136.2,6.7,Unfurnished,0,7,7471.201316511244
+P00454,Mumbai,Affordable,Apartment,2,1457,153.42,5.1,Furnished,3,11,10529.855868222374
+P00455,Delhi,Mid-segment,Apartment,3,1526,152.17,4.9,Semi-Furnished,1,9,9971.821756225425
+P00456,Mumbai,Mid-segment,Apartment,3,1833,293.16,1.5,Unfurnished,0,3,15993.453355155485
+P00457,Ahmedabad,Mid-segment,Apartment,3,1782,84.95,5.8,Unfurnished,2,3,4767.115600448934
+P00458,Bengaluru,Premium,Apartment,3,1812,234.72,4.5,Furnished,1,2,12953.64238410596
+P00459,Chennai,Mid-segment,Apartment,3,1796,147.9,1.6,Semi-Furnished,1,4,8234.966592427618
+P00460,Pune,Mid-segment,Villa,3,1834,179.11,3.8,Semi-Furnished,0,5,9766.08505997819
+P00461,Hyderabad,Affordable,Apartment,2,1637,80.23,1.2,Semi-Furnished,2,2,4901.038485033598
+P00462,Delhi,Mid-segment,Apartment,3,1589,104.96,2.9,Unfurnished,1,8,6605.412208936438
+P00463,Ahmedabad,Premium,Apartment,3,1732,141.22,13.6,Furnished,2,6,8153.579676674365
+P00464,Mumbai,Mid-segment,Independent House,2,1523,221.0,1.4,Semi-Furnished,2,8,14510.833880499014
+P00465,Hyderabad,Mid-segment,Apartment,3,1872,125.88,0.8,Unfurnished,2,7,6724.358974358975
+P00466,Pune,Affordable,Apartment,4,2248,117.22,1.1,Semi-Furnished,2,4,5214.412811387901
+P00467,Pune,Affordable,Apartment,2,1878,76.3,2.9,Furnished,2,8,4062.83280085197
+P00468,Ahmedabad,Mid-segment,Apartment,3,1894,94.86,5.4,Semi-Furnished,2,12,5008.447729672651
+P00469,Delhi,Mid-segment,Independent House,5,2742,328.52,3.4,Semi-Furnished,1,5,11981.035740335521
+P00470,Hyderabad,Mid-segment,Apartment,4,2118,136.5,0.9,Unfurnished,2,5,6444.759206798867
+P00471,Bengaluru,Mid-segment,Independent House,2,1241,111.27,5.3,Unfurnished,2,7,8966.156325543916
+P00472,Hyderabad,Affordable,Apartment,3,1737,107.42,0.5,Unfurnished,0,10,6184.225676453656
+P00473,Delhi,Affordable,Apartment,5,2671,194.82,1.0,Furnished,2,7,7293.897416697866
+P00474,Delhi,Mid-segment,Apartment,3,1859,145.79,2.1,Unfurnished,1,11,7842.3883808499195
+P00475,Mumbai,Mid-segment,Apartment,2,1479,207.32,7.0,Semi-Furnished,1,2,14017.579445571331
+P00476,Mumbai,Premium,Apartment,1,994,236.29,3.5,Unfurnished,0,3,23771.62977867203
+P00477,Bengaluru,Premium,Apartment,4,2106,298.42,3.6,Semi-Furnished,0,6,14169.990503323837
+P00478,Pune,Premium,Apartment,3,1759,229.4,0.9,Furnished,0,4,13041.500852757248
+P00479,Pune,Mid-segment,Villa,2,1533,89.08,2.2,Furnished,1,2,5810.828440965427
+P00480,Bengaluru,Affordable,Independent House,2,1553,82.39,6.3,Unfurnished,0,4,5305.215711526079
+P00481,Bengaluru,Mid-segment,Apartment,3,1619,125.22,4.3,Unfurnished,1,4,7734.403953057443
+P00482,Mumbai,Mid-segment,Apartment,3,1920,229.81,5.4,Furnished,1,12,11969.270833333334
+P00483,Hyderabad,Premium,Villa,4,2059,140.82,3.2,Semi-Furnished,1,10,6839.242350655658
+P00484,Bengaluru,Mid-segment,Apartment,3,1870,125.17,6.4,Unfurnished,3,5,6693.582887700535
+P00485,Delhi,Affordable,Independent House,5,2517,186.25,0.9,Semi-Furnished,2,12,7399.682161303139
+P00486,Bengaluru,Mid-segment,Apartment,4,2436,178.03,2.8,Semi-Furnished,1,11,7308.292282430213
+P00487,Hyderabad,Affordable,Villa,2,1339,67.36,4.8,Unfurnished,1,4,5030.6198655713215
+P00488,Mumbai,Affordable,Apartment,3,1820,206.23,0.6,Semi-Furnished,1,7,11331.318681318682
+P00489,Hyderabad,Premium,Apartment,1,1133,122.43,0.2,Unfurnished,1,12,10805.825242718447
+P00490,Hyderabad,Mid-segment,Apartment,5,2401,132.06,10.7,Semi-Furnished,1,7,5500.208246563931
+P00491,Pune,Affordable,Apartment,2,1398,79.71,3.6,Unfurnished,2,6,5701.716738197424
+P00492,Pune,Mid-segment,Independent House,3,1745,144.53,0.6,Furnished,2,11,8282.521489971346
+P00493,Pune,Premium,Independent House,4,2083,220.18,3.5,Unfurnished,1,9,10570.33125300048
+P00494,Bengaluru,Affordable,Apartment,2,1335,70.04,1.1,Semi-Furnished,2,6,5246.441947565544
+P00495,Chennai,Affordable,Apartment,4,2359,116.19,1.5,Unfurnished,1,11,4925.392115303094
+P00496,Hyderabad,Mid-segment,Apartment,1,928,61.31,7.2,Unfurnished,2,10,6606.681034482759
+P00497,Bengaluru,Mid-segment,Apartment,3,1886,132.57,2.1,Semi-Furnished,3,5,7029.162248144221
+P00498,Pune,Premium,Apartment,3,1843,208.14,2.1,Semi-Furnished,1,6,11293.543136190992
+P00499,Bengaluru,Affordable,Independent House,2,1173,80.59,1.0,Furnished,2,2,6870.417732310316
+P00500,Hyderabad,Mid-segment,Villa,3,1878,184.69,2.5,Semi-Furnished,2,3,9834.398296059639
+P00501,Chennai,Premium,Apartment,4,1930,203.55,3.7,Semi-Furnished,1,12,10546.63212435233
+P00502,Kolkata,Mid-segment,Apartment,2,1517,66.71,2.1,Furnished,0,2,4397.495056031641
+P00503,Ahmedabad,Affordable,Apartment,3,1704,64.01,12.6,Furnished,2,11,3756.4553990610334
+P00504,Hyderabad,Affordable,Apartment,4,2171,114.34,1.3,Unfurnished,1,4,5266.697374481806
+P00505,Hyderabad,Mid-segment,Apartment,4,1950,124.35,1.3,Semi-Furnished,1,7,6376.923076923077
+P00506,Chennai,Premium,Apartment,1,1051,91.1,2.4,Semi-Furnished,2,9,8667.935299714558
+P00507,Bengaluru,Affordable,Apartment,5,2708,152.15,11.6,Semi-Furnished,1,12,5618.5376661742985
+P00508,Kolkata,Affordable,Apartment,1,893,29.23,5.5,Semi-Furnished,0,6,3273.2362821948486
+P00509,Hyderabad,Mid-segment,Villa,3,1687,118.28,2.0,Semi-Furnished,3,12,7011.262596324837
+P00510,Delhi,Mid-segment,Apartment,3,1867,176.63,2.0,Unfurnished,1,6,9460.632029994644
+P00511,Delhi,Mid-segment,Apartment,4,2252,190.93,1.2,Semi-Furnished,1,11,8478.241563055062
+P00512,Kolkata,Mid-segment,Apartment,2,996,39.11,2.3,Furnished,2,3,3926.706827309237
+P00513,Delhi,Premium,Independent House,2,1753,247.74,2.8,Semi-Furnished,0,4,14132.344552196235
+P00514,Mumbai,Premium,Apartment,3,1880,458.32,5.3,Furnished,2,8,24378.72340425532
+P00515,Bengaluru,Mid-segment,Apartment,2,1528,136.46,4.5,Unfurnished,2,9,8930.62827225131
+P00516,Mumbai,Affordable,Apartment,3,1766,205.32,2.3,Furnished,1,10,11626.274065685164
+P00517,Bengaluru,Premium,Apartment,3,1475,173.04,8.8,Furnished,1,5,11731.525423728814
+P00518,Chennai,Mid-segment,Apartment,3,1905,143.29,1.8,Semi-Furnished,3,8,7521.784776902887
+P00519,Delhi,Mid-segment,Villa,2,1314,156.23,0.8,Furnished,2,8,11889.649923896497
+P00520,Chennai,Premium,Apartment,2,1502,131.26,3.9,Semi-Furnished,0,12,8739.01464713715
+P00521,Kolkata,Premium,Apartment,5,2513,156.65,6.8,Semi-Furnished,1,3,6233.58535614803
+P00522,Bengaluru,Mid-segment,Apartment,3,1830,132.34,3.1,Unfurnished,1,2,7231.693989071038
+P00523,Delhi,Mid-segment,Villa,1,898,123.26,1.0,Furnished,2,8,13726.057906458796
+P00524,Pune,Mid-segment,Independent House,2,1557,133.9,3.6,Semi-Furnished,2,2,8599.871547848426
+P00525,Delhi,Affordable,Villa,2,1208,82.37,4.0,Unfurnished,1,4,6818.7086092715235
+P00526,Bengaluru,Premium,Apartment,5,2932,356.75,4.3,Furnished,2,7,12167.462482946794
+P00527,Ahmedabad,Affordable,Villa,2,1790,80.07,3.7,Semi-Furnished,1,4,4473.184357541899
+P00528,Ahmedabad,Affordable,Villa,1,1308,56.71,7.4,Unfurnished,1,4,4335.626911314985
+P00529,Chennai,Affordable,Apartment,3,2007,94.92,1.2,Unfurnished,2,5,4729.446935724963
+P00530,Bengaluru,Mid-segment,Apartment,2,1396,137.44,0.2,Unfurnished,1,9,9845.272206303725
+P00531,Pune,Mid-segment,Villa,2,1608,150.81,0.5,Unfurnished,2,6,9378.731343283582
+P00532,Pune,Mid-segment,Apartment,5,2534,190.92,1.0,Semi-Furnished,1,10,7534.333070244673
+P00533,Bengaluru,Mid-segment,Apartment,3,1526,114.9,6.0,Unfurnished,2,3,7529.488859764089
+P00534,Pune,Premium,Apartment,1,1286,118.83,2.5,Furnished,3,3,9240.279937791602
+P00535,Delhi,Affordable,Apartment,3,1982,115.51,9.3,Semi-Furnished,1,3,5827.95156407669
+P00536,Mumbai,Mid-segment,Apartment,2,1405,248.07,1.1,Unfurnished,1,12,17656.227758007117
+P00537,Hyderabad,Affordable,Apartment,2,1202,59.35,9.2,Unfurnished,2,5,4937.603993344426
+P00538,Mumbai,Mid-segment,Independent House,3,1690,255.59,1.5,Unfurnished,1,2,15123.668639053254
+P00539,Mumbai,Premium,Apartment,3,1480,272.01,2.8,Furnished,2,5,18379.054054054053
+P00540,Kolkata,Mid-segment,Apartment,3,1951,101.89,0.6,Unfurnished,1,9,5222.450025627883
+P00541,Ahmedabad,Mid-segment,Apartment,4,1897,103.05,8.4,Furnished,1,5,5432.261465471797
+P00542,Hyderabad,Mid-segment,Apartment,2,1459,94.36,3.1,Unfurnished,2,6,6467.443454420836
+P00543,Kolkata,Mid-segment,Independent House,4,2027,110.8,13.0,Unfurnished,1,2,5466.206216082881
+P00544,Ahmedabad,Mid-segment,Apartment,3,1547,62.06,7.0,Furnished,1,9,4011.635423400129
+P00545,Delhi,Mid-segment,Apartment,2,1451,114.87,2.7,Unfurnished,1,4,7916.609235010338
+P00546,Bengaluru,Mid-segment,Apartment,4,2113,131.09,1.7,Semi-Furnished,2,3,6203.975390440132
+P00547,Bengaluru,Affordable,Independent House,1,1172,68.11,6.2,Semi-Furnished,3,9,5811.433447098976
+P00548,Delhi,Premium,Apartment,3,1575,153.62,3.3,Unfurnished,1,12,9753.650793650793
+P00549,Chennai,Mid-segment,Villa,3,1661,173.12,1.6,Semi-Furnished,0,8,10422.636965683323
+P00550,Bengaluru,Mid-segment,Apartment,2,1004,92.92,3.5,Semi-Furnished,0,12,9254.980079681274
+P00551,Bengaluru,Mid-segment,Apartment,4,1799,154.11,0.4,Furnished,2,6,8566.425792106727
+P00552,Delhi,Mid-segment,Villa,2,1716,152.81,4.4,Furnished,1,7,8905.011655011655
+P00553,Mumbai,Mid-segment,Apartment,4,2524,382.48,5.0,Furnished,1,5,15153.724247226624
+P00554,Kolkata,Affordable,Apartment,1,1046,47.75,1.1,Semi-Furnished,1,7,4565.009560229446
+P00555,Delhi,Mid-segment,Apartment,2,1270,107.27,7.6,Semi-Furnished,1,11,8446.456692913385
+P00556,Mumbai,Mid-segment,Villa,2,1359,270.81,6.5,Semi-Furnished,2,8,19927.152317880795
+P00557,Mumbai,Premium,Villa,4,2319,628.29,4.1,Semi-Furnished,1,2,27093.143596377748
+P00558,Hyderabad,Mid-segment,Villa,2,1323,101.54,1.4,Furnished,1,8,7674.981103552532
+P00559,Hyderabad,Mid-segment,Apartment,4,2210,127.7,5.2,Semi-Furnished,1,6,5778.280542986426
+P00560,Hyderabad,Premium,Villa,2,1408,133.15,2.4,Unfurnished,1,7,9456.676136363636
+P00561,Delhi,Mid-segment,Independent House,3,1693,204.96,3.8,Furnished,1,8,12106.320141760189
+P00562,Mumbai,Mid-segment,Apartment,2,1321,183.07,5.6,Semi-Furnished,0,8,13858.440575321725
+P00563,Kolkata,Affordable,Apartment,2,1460,60.16,0.8,Furnished,1,11,4120.54794520548
+P00564,Pune,Mid-segment,Villa,5,2384,211.69,0.6,Semi-Furnished,1,11,8879.614093959732
+P00565,Pune,Mid-segment,Apartment,3,1867,103.45,2.2,Unfurnished,1,12,5540.974825923942
+P00566,Pune,Mid-segment,Apartment,3,1710,128.0,11.5,Furnished,2,8,7485.380116959064
+P00567,Chennai,Premium,Villa,3,1812,190.03,13.3,Semi-Furnished,1,5,10487.306843267108
+P00568,Delhi,Premium,Apartment,3,2025,277.96,4.3,Unfurnished,1,4,13726.419753086418
+P00569,Bengaluru,Mid-segment,Apartment,3,1761,135.98,6.6,Furnished,2,11,7721.749006246449
+P00570,Hyderabad,Affordable,Apartment,4,2326,104.75,3.2,Unfurnished,1,12,4503.439380911436
+P00571,Bengaluru,Premium,Apartment,3,1485,162.63,3.5,Semi-Furnished,1,2,10951.515151515152
+P00572,Kolkata,Mid-segment,Independent House,3,1710,90.28,2.8,Furnished,2,4,5279.5321637426905
+P00573,Hyderabad,Affordable,Apartment,3,1795,66.73,7.2,Unfurnished,1,9,3717.548746518106
+P00574,Chennai,Affordable,Apartment,3,2117,102.17,9.4,Semi-Furnished,2,3,4826.169107227208
+P00575,Kolkata,Mid-segment,Villa,3,1457,95.66,3.5,Furnished,1,2,6565.545641729581
+P00576,Hyderabad,Mid-segment,Apartment,3,1774,109.71,3.5,Unfurnished,2,12,6184.329199549042
+P00577,Kolkata,Mid-segment,Villa,3,2038,116.67,2.9,Semi-Furnished,2,3,5724.730127576055
+P00578,Hyderabad,Affordable,Apartment,3,1657,87.11,9.5,Unfurnished,0,4,5257.091128545564
+P00579,Kolkata,Premium,Apartment,5,2514,148.35,6.1,Furnished,1,12,5900.954653937947
+P00580,Bengaluru,Affordable,Apartment,5,2606,128.76,1.3,Furnished,2,3,4940.905602455871
+P00581,Hyderabad,Premium,Apartment,4,2201,196.87,11.3,Unfurnished,1,10,8944.57064970468
+P00582,Hyderabad,Affordable,Villa,3,2056,122.95,0.2,Semi-Furnished,1,8,5980.058365758755
+P00583,Delhi,Premium,Villa,3,1866,334.76,8.9,Semi-Furnished,3,7,17939.978563772776
+P00584,Bengaluru,Premium,Independent House,2,1636,224.38,6.8,Unfurnished,2,11,13715.15892420538
+P00585,Kolkata,Premium,Apartment,3,1729,129.09,3.5,Semi-Furnished,3,2,7466.165413533835
+P00586,Pune,Mid-segment,Villa,2,1284,118.47,3.4,Semi-Furnished,2,2,9226.635514018692
+P00587,Mumbai,Mid-segment,Apartment,1,992,152.16,3.0,Unfurnished,2,4,15338.709677419354
+P00588,Bengaluru,Premium,Independent House,5,2353,430.97,1.4,Semi-Furnished,2,7,18315.767105822353
+P00589,Mumbai,Mid-segment,Apartment,4,2252,316.28,10.7,Semi-Furnished,2,12,14044.404973357014
+P00590,Delhi,Mid-segment,Independent House,3,1724,150.71,3.3,Unfurnished,2,2,8741.879350348028
+P00591,Ahmedabad,Affordable,Apartment,2,1296,52.62,1.4,Semi-Furnished,2,6,4060.185185185185
+P00592,Bengaluru,Affordable,Apartment,3,1875,67.88,10.3,Unfurnished,0,6,3620.266666666667
+P00593,Mumbai,Mid-segment,Villa,3,1596,295.06,4.7,Unfurnished,1,4,18487.4686716792
+P00594,Hyderabad,Premium,Apartment,4,2301,250.13,4.9,Semi-Furnished,0,5,10870.491090830074
+P00595,Delhi,Mid-segment,Apartment,5,2469,211.53,11.8,Semi-Furnished,3,4,8567.436208991494
+P00596,Mumbai,Affordable,Independent House,2,1607,182.96,5.4,Unfurnished,2,3,11385.189794648413
+P00597,Pune,Premium,Apartment,2,1343,164.79,2.0,Unfurnished,1,7,12270.290394638869
+P00598,Pune,Mid-segment,Apartment,2,1517,109.8,5.4,Furnished,1,12,7237.969676994067
+P00599,Ahmedabad,Affordable,Apartment,2,1441,66.92,1.5,Semi-Furnished,1,6,4643.997224149896
+P00600,Pune,Affordable,Apartment,2,1536,79.24,2.3,Semi-Furnished,1,8,5158.854166666666
+P00601,Hyderabad,Mid-segment,Apartment,1,1049,62.57,4.2,Unfurnished,2,9,5964.7283126787415
+P00602,Chennai,Mid-segment,Independent House,2,1127,55.71,6.6,Unfurnished,2,11,4943.21206743567
+P00603,Kolkata,Mid-segment,Independent House,2,1581,94.97,2.1,Unfurnished,1,11,6006.957621758381
+P00604,Chennai,Affordable,Apartment,2,1395,69.32,2.9,Semi-Furnished,1,11,4969.175627240143
+P00605,Ahmedabad,Premium,Villa,3,1924,198.24,2.9,Unfurnished,1,10,10303.534303534303
+P00606,Chennai,Premium,Apartment,2,1527,132.67,7.4,Furnished,1,12,8688.277668631303
+P00607,Kolkata,Mid-segment,Independent House,4,2039,122.31,3.4,Semi-Furnished,2,12,5998.528690534576
+P00608,Delhi,Mid-segment,Apartment,2,1254,97.1,11.2,Semi-Furnished,2,10,7743.221690590111
+P00609,Chennai,Mid-segment,Apartment,2,1521,98.46,2.3,Semi-Furnished,2,7,6473.372781065089
+P00610,Bengaluru,Mid-segment,Independent House,1,978,84.86,2.1,Semi-Furnished,1,5,8676.891615541923
+P00611,Hyderabad,Affordable,Independent House,3,1949,96.54,8.8,Furnished,0,8,4953.3093894304775
+P00612,Pune,Affordable,Apartment,2,1380,54.76,5.1,Furnished,3,11,3968.1159420289855
+P00613,Ahmedabad,Mid-segment,Apartment,3,1964,100.51,8.6,Unfurnished,3,10,5117.617107942973
+P00614,Ahmedabad,Affordable,Apartment,2,1482,53.69,1.0,Furnished,1,7,3622.8070175438597
+P00615,Mumbai,Mid-segment,Apartment,5,2599,345.84,3.3,Semi-Furnished,2,2,13306.65640631012
+P00616,Chennai,Mid-segment,Apartment,2,1346,96.78,4.2,Furnished,1,4,7190.193164933135
+P00617,Chennai,Premium,Apartment,2,1450,128.64,4.0,Semi-Furnished,1,8,8871.724137931033
+P00618,Bengaluru,Affordable,Apartment,4,2373,147.4,3.0,Semi-Furnished,3,6,6211.546565528866
+P00619,Delhi,Affordable,Apartment,2,1401,86.78,3.9,Unfurnished,3,7,6194.147037830121
+P00620,Delhi,Affordable,Apartment,2,1500,73.64,4.1,Semi-Furnished,3,5,4909.333333333333
+P00621,Chennai,Affordable,Apartment,4,2178,118.62,2.1,Semi-Furnished,1,2,5446.280991735537
+P00622,Hyderabad,Affordable,Independent House,2,1431,69.76,7.2,Unfurnished,1,7,4874.912648497555
+P00623,Ahmedabad,Mid-segment,Apartment,1,1323,66.42,10.3,Furnished,2,6,5020.408163265306
+P00624,Bengaluru,Affordable,Independent House,3,1994,132.15,5.7,Unfurnished,2,10,6627.382146439318
+P00625,Ahmedabad,Mid-segment,Apartment,1,1043,62.76,4.6,Furnished,1,3,6017.2579098753595
+P00626,Bengaluru,Mid-segment,Apartment,4,2206,176.22,3.2,Unfurnished,1,7,7988.213961922031
+P00627,Chennai,Mid-segment,Villa,3,1671,149.33,4.2,Furnished,0,11,8936.564931178937
+P00628,Delhi,Mid-segment,Apartment,3,1761,156.35,4.5,Semi-Furnished,2,4,8878.47813742192
+P00629,Hyderabad,Mid-segment,Apartment,2,1463,93.93,1.4,Semi-Furnished,2,5,6420.369104579631
+P00630,Chennai,Mid-segment,Apartment,3,1935,95.76,6.9,Semi-Furnished,0,2,4948.837209302325
+P00631,Ahmedabad,Premium,Apartment,3,1917,155.45,2.4,Unfurnished,1,8,8109.024517475221
+P00632,Chennai,Mid-segment,Apartment,1,841,59.89,9.1,Furnished,1,11,7121.28418549346
+P00633,Delhi,Affordable,Apartment,4,2336,152.97,3.8,Semi-Furnished,1,7,6548.373287671233
+P00634,Bengaluru,Mid-segment,Apartment,3,1775,113.47,7.0,Unfurnished,1,6,6392.6760563380285
+P00635,Delhi,Mid-segment,Apartment,4,2002,181.03,5.7,Unfurnished,0,10,9042.457542457543
+P00636,Delhi,Mid-segment,Apartment,2,1637,144.7,1.1,Semi-Furnished,2,6,8839.34025656689
+P00637,Pune,Mid-segment,Apartment,2,1659,79.42,8.6,Semi-Furnished,1,6,4787.221217600964
+P00638,Pune,Premium,Villa,3,1835,300.03,1.8,Unfurnished,2,10,16350.408719346047
+P00639,Chennai,Affordable,Apartment,4,2290,95.01,2.3,Unfurnished,1,5,4148.908296943231
+P00640,Kolkata,Premium,Apartment,2,1540,139.06,2.5,Unfurnished,1,11,9029.87012987013
+P00641,Chennai,Affordable,Apartment,1,1267,72.86,0.7,Unfurnished,1,4,5750.591949486977
+P00642,Chennai,Affordable,Apartment,4,2294,104.42,4.0,Semi-Furnished,2,7,4551.874455100262
+P00643,Delhi,Mid-segment,Apartment,2,1184,99.82,7.3,Semi-Furnished,1,4,8430.743243243243
+P00644,Mumbai,Affordable,Apartment,2,1752,221.94,9.0,Semi-Furnished,1,8,12667.808219178081
+P00645,Pune,Mid-segment,Apartment,3,1971,150.11,3.0,Furnished,1,6,7615.930999492644
+P00646,Kolkata,Affordable,Independent House,2,1323,52.67,3.4,Unfurnished,1,4,3981.103552532124
+P00647,Delhi,Affordable,Independent House,1,855,74.19,5.9,Semi-Furnished,1,10,8677.192982456141
+P00648,Hyderabad,Affordable,Apartment,1,1116,50.52,3.0,Furnished,1,12,4526.881720430108
+P00649,Pune,Mid-segment,Apartment,4,2123,145.18,7.8,Semi-Furnished,1,2,6838.43617522374
+P00650,Delhi,Affordable,Apartment,2,1466,79.64,3.3,Semi-Furnished,1,8,5432.469304229195
+P00651,Bengaluru,Affordable,Villa,3,1916,118.86,1.6,Furnished,2,9,6203.549060542798
+P00652,Kolkata,Mid-segment,Villa,5,2454,145.57,4.0,Semi-Furnished,1,9,5931.947840260798
+P00653,Pune,Affordable,Apartment,3,1600,84.99,0.9,Unfurnished,2,4,5311.875
+P00654,Mumbai,Affordable,Apartment,3,1856,201.42,4.0,Semi-Furnished,2,3,10852.370689655172
+P00655,Kolkata,Mid-segment,Apartment,3,1699,67.66,4.6,Furnished,0,7,3982.3425544437905
+P00656,Bengaluru,Affordable,Independent House,2,1435,105.21,1.8,Semi-Furnished,2,9,7331.707317073171
+P00657,Kolkata,Mid-segment,Independent House,3,1562,75.61,4.5,Furnished,1,5,4840.588988476313
+P00658,Mumbai,Mid-segment,Apartment,5,2507,390.07,2.7,Unfurnished,3,6,15559.234144395692
+P00659,Hyderabad,Premium,Apartment,4,2292,264.57,1.7,Semi-Furnished,3,7,11543.193717277487
+P00660,Bengaluru,Mid-segment,Apartment,3,1893,151.9,0.7,Unfurnished,2,6,8024.300052826202
+P00661,Mumbai,Affordable,Villa,2,1276,162.86,1.0,Furnished,1,7,12763.322884012541
+P00662,Kolkata,Mid-segment,Independent House,4,1971,118.05,9.7,Furnished,2,9,5989.3455098934555
+P00663,Mumbai,Mid-segment,Apartment,2,1413,226.35,2.7,Semi-Furnished,2,12,16019.108280254777
+P00664,Delhi,Mid-segment,Apartment,4,2265,196.04,4.5,Unfurnished,2,10,8655.187637969095
+P00665,Bengaluru,Mid-segment,Apartment,2,1479,135.69,2.9,Unfurnished,1,2,9174.442190669371
+P00666,Pune,Affordable,Apartment,3,1703,79.16,9.9,Semi-Furnished,2,5,4648.267762771579
+P00667,Chennai,Affordable,Villa,4,2221,132.99,1.7,Semi-Furnished,2,2,5987.843313822603
+P00668,Ahmedabad,Premium,Apartment,3,2045,142.23,3.6,Furnished,1,11,6955.012224938874
+P00669,Mumbai,Mid-segment,Independent House,2,1445,231.63,2.3,Semi-Furnished,3,9,16029.757785467127
+P00670,Bengaluru,Mid-segment,Apartment,4,1892,151.57,6.9,Semi-Furnished,2,4,8011.099365750529
+P00671,Delhi,Mid-segment,Apartment,2,1445,143.31,4.5,Unfurnished,2,11,9917.64705882353
+P00672,Hyderabad,Mid-segment,Apartment,2,1757,109.24,3.5,Semi-Furnished,0,8,6217.416050085373
+P00673,Ahmedabad,Mid-segment,Apartment,3,1571,99.13,1.1,Unfurnished,1,2,6309.993634627625
+P00674,Pune,Mid-segment,Apartment,3,1795,111.79,12.9,Unfurnished,2,3,6227.8551532033425
+P00675,Hyderabad,Mid-segment,Apartment,3,1752,98.44,3.0,Furnished,0,10,5618.721461187215
+P00676,Bengaluru,Mid-segment,Apartment,2,1426,101.3,1.5,Semi-Furnished,2,5,7103.786816269285
+P00677,Kolkata,Mid-segment,Apartment,3,1823,88.76,0.7,Unfurnished,2,7,4868.897421832145
+P00678,Hyderabad,Affordable,Apartment,4,2364,96.62,0.9,Semi-Furnished,1,11,4087.1404399323183
+P00679,Delhi,Affordable,Apartment,1,1044,79.3,3.5,Semi-Furnished,2,5,7595.785440613026
+P00680,Bengaluru,Mid-segment,Independent House,3,2007,173.5,7.0,Unfurnished,1,2,8644.743398106626
+P00681,Delhi,Affordable,Independent House,3,1770,119.93,4.3,Furnished,2,2,6775.706214689266
+P00682,Mumbai,Affordable,Apartment,4,2110,287.07,0.8,Unfurnished,2,12,13605.21327014218
+P00683,Delhi,Premium,Villa,3,1676,238.47,3.5,Semi-Furnished,1,8,14228.520286396182
+P00684,Bengaluru,Mid-segment,Villa,4,1861,171.78,8.5,Semi-Furnished,1,5,9230.52122514777
+P00685,Pune,Mid-segment,Independent House,2,1457,137.59,2.6,Semi-Furnished,1,2,9443.37680164722
+P00686,Bengaluru,Affordable,Apartment,2,1759,97.08,4.3,Semi-Furnished,1,9,5519.044911881751
+P00687,Bengaluru,Mid-segment,Apartment,5,2628,265.17,2.7,Furnished,2,2,10090.182648401826
+P00688,Ahmedabad,Mid-segment,Apartment,4,2287,127.63,5.0,Furnished,1,3,5580.673371228684
+P00689,Chennai,Mid-segment,Independent House,3,1720,156.43,1.7,Semi-Furnished,1,8,9094.767441860466
+P00690,Hyderabad,Mid-segment,Villa,3,1748,173.82,0.2,Semi-Furnished,1,9,9943.935926773456
+P00691,Mumbai,Affordable,Apartment,3,1957,220.7,1.2,Semi-Furnished,2,8,11277.465508431273
+P00692,Kolkata,Mid-segment,Apartment,1,1371,61.95,2.3,Furnished,2,12,4518.599562363239
+P00693,Mumbai,Affordable,Villa,4,2423,319.3,3.2,Furnished,1,4,13177.878662814692
+P00694,Bengaluru,Affordable,Independent House,4,2307,127.92,2.4,Furnished,1,8,5544.863459037711
+P00695,Kolkata,Affordable,Apartment,3,1796,61.58,2.4,Semi-Furnished,0,5,3428.730512249443
+P00696,Hyderabad,Premium,Apartment,2,1446,130.55,7.1,Furnished,1,5,9028.354080221301
+P00697,Chennai,Affordable,Apartment,2,1282,77.93,1.3,Furnished,1,3,6078.7831513260535
+P00698,Hyderabad,Premium,Apartment,2,1164,119.82,3.5,Semi-Furnished,2,10,10293.814432989691
+P00699,Pune,Mid-segment,Apartment,3,1598,150.63,0.8,Unfurnished,1,9,9426.157697121402
+P00700,Mumbai,Affordable,Villa,3,1798,167.33,5.7,Semi-Furnished,0,9,9306.451612903227
+P00701,Mumbai,Mid-segment,Independent House,2,1360,188.61,4.2,Semi-Furnished,2,3,13868.382352941177
+P00702,Bengaluru,Mid-segment,Apartment,3,1540,108.1,12.8,Unfurnished,2,3,7019.480519480519
+P00703,Delhi,Mid-segment,Apartment,5,2544,275.37,1.3,Semi-Furnished,1,10,10824.292452830188
+P00704,Kolkata,Affordable,Apartment,2,1356,43.47,10.2,Semi-Furnished,1,9,3205.7522123893805
+P00705,Mumbai,Affordable,Apartment,3,1591,147.79,1.5,Furnished,2,2,9289.126335637964
+P00706,Hyderabad,Mid-segment,Apartment,3,1727,103.92,2.6,Furnished,0,9,6017.371163867979
+P00707,Chennai,Affordable,Apartment,2,1355,58.64,1.0,Semi-Furnished,2,12,4327.675276752768
+P00708,Chennai,Mid-segment,Apartment,3,1685,85.74,12.6,Furnished,2,10,5088.427299703264
+P00709,Bengaluru,Premium,Apartment,3,1948,292.0,4.6,Semi-Furnished,2,5,14989.733059548254
+P00710,Hyderabad,Mid-segment,Apartment,2,1087,64.55,4.7,Semi-Furnished,0,5,5938.36246550138
+P00711,Ahmedabad,Affordable,Villa,2,1072,55.55,1.6,Furnished,0,10,5181.9029850746265
+P00712,Pune,Mid-segment,Apartment,4,2171,157.66,0.2,Furnished,2,6,7262.091202210962
+P00713,Chennai,Mid-segment,Apartment,2,1426,89.89,2.5,Furnished,1,10,6303.646563814867
+P00714,Kolkata,Premium,Independent House,3,1859,139.28,2.1,Semi-Furnished,1,12,7492.200107584723
+P00715,Chennai,Affordable,Apartment,3,1698,82.62,0.5,Furnished,1,6,4865.724381625441
+P00716,Mumbai,Mid-segment,Apartment,4,2014,303.85,2.6,Semi-Furnished,0,8,15086.891757696128
+P00717,Hyderabad,Mid-segment,Apartment,3,1789,129.8,3.5,Semi-Furnished,2,7,7255.449972051427
+P00718,Delhi,Affordable,Apartment,4,2095,142.79,4.9,Semi-Furnished,3,7,6815.751789976133
+P00719,Pune,Premium,Apartment,3,2054,199.61,0.3,Unfurnished,2,2,9718.111002921129
+P00720,Ahmedabad,Mid-segment,Apartment,3,1735,106.9,1.1,Unfurnished,1,12,6161.383285302593
+P00721,Hyderabad,Mid-segment,Apartment,2,1401,99.16,1.7,Semi-Furnished,3,7,7077.801570306924
+P00722,Bengaluru,Affordable,Apartment,2,1831,89.41,7.3,Semi-Furnished,2,4,4883.123975969415
+P00723,Delhi,Mid-segment,Apartment,2,1377,112.43,7.2,Semi-Furnished,0,8,8164.8511256354395
+P00724,Ahmedabad,Mid-segment,Apartment,2,1505,82.03,4.5,Unfurnished,2,6,5450.498338870432
+P00725,Delhi,Premium,Apartment,3,1900,251.74,2.6,Semi-Furnished,0,11,13249.473684210527
+P00726,Delhi,Affordable,Apartment,2,1534,93.33,7.6,Furnished,1,10,6084.093872229466
+P00727,Mumbai,Affordable,Villa,1,1079,129.26,4.1,Unfurnished,2,6,11979.610750695088
+P00728,Delhi,Premium,Apartment,2,1443,221.44,7.3,Furnished,1,9,15345.807345807345
+P00729,Bengaluru,Mid-segment,Apartment,3,1807,108.32,4.6,Unfurnished,0,2,5994.465965688987
+P00730,Hyderabad,Affordable,Apartment,3,1692,87.23,0.6,Furnished,2,12,5155.437352245863
+P00731,Bengaluru,Premium,Apartment,4,2225,303.31,0.2,Furnished,1,7,13631.91011235955
+P00732,Delhi,Mid-segment,Independent House,3,2135,218.93,2.4,Unfurnished,1,9,10254.332552693208
+P00733,Delhi,Mid-segment,Apartment,4,2376,173.7,6.2,Semi-Furnished,1,9,7310.606060606061
+P00734,Bengaluru,Mid-segment,Apartment,4,2222,197.63,2.1,Semi-Furnished,2,5,8894.239423942394
+P00735,Delhi,Mid-segment,Independent House,2,1555,137.35,8.6,Unfurnished,2,9,8832.797427652733
+P00736,Pune,Mid-segment,Villa,5,2402,168.55,5.8,Unfurnished,0,6,7017.06910907577
+P00737,Mumbai,Premium,Villa,1,986,231.6,8.1,Semi-Furnished,2,9,23488.843813387422
+P00738,Mumbai,Mid-segment,Apartment,3,1951,287.13,2.4,Unfurnished,1,2,14717.068170169145
+P00739,Bengaluru,Affordable,Apartment,4,2423,118.81,1.4,Semi-Furnished,1,3,4903.425505571606
+P00740,Bengaluru,Mid-segment,Apartment,2,1279,131.02,1.2,Furnished,1,12,10243.940578577014
+P00741,Delhi,Premium,Apartment,3,1708,253.35,4.9,Unfurnished,1,10,14833.138173302108
+P00742,Delhi,Affordable,Apartment,2,1781,143.52,0.6,Semi-Furnished,0,3,8058.394160583943
+P00743,Kolkata,Premium,Villa,1,1046,129.8,0.7,Unfurnished,2,4,12409.177820267689
+P00744,Delhi,Affordable,Apartment,1,1340,84.83,2.0,Furnished,2,8,6330.5970149253735
+P00745,Hyderabad,Mid-segment,Apartment,2,1445,80.24,4.0,Furnished,3,2,5552.941176470587
+P00746,Hyderabad,Affordable,Apartment,2,1452,47.51,1.7,Furnished,3,6,3272.038567493113
+P00747,Bengaluru,Premium,Apartment,3,1738,187.89,7.2,Semi-Furnished,1,5,10810.701956271576
+P00748,Bengaluru,Premium,Apartment,3,1950,268.56,8.2,Unfurnished,1,3,13772.307692307691
+P00749,Chennai,Mid-segment,Independent House,3,2021,143.11,0.2,Semi-Furnished,0,5,7081.147946561109
+P00750,Kolkata,Premium,Apartment,3,1614,117.06,4.7,Furnished,1,5,7252.788104089219
+P00751,Mumbai,Mid-segment,Apartment,1,970,131.29,2.1,Semi-Furnished,2,2,13535.051546391753
+P00752,Bengaluru,Affordable,Apartment,2,1566,86.39,6.4,Semi-Furnished,1,8,5516.602809706258
+P00753,Mumbai,Affordable,Apartment,4,2148,258.86,4.8,Semi-Furnished,1,4,12051.2104283054
+P00754,Hyderabad,Premium,Apartment,4,2086,163.44,3.8,Semi-Furnished,1,2,7835.091083413231
+P00755,Pune,Affordable,Independent House,3,1962,90.19,3.0,Furnished,2,2,4596.83995922528
+P00756,Mumbai,Affordable,Apartment,2,1598,212.32,0.7,Semi-Furnished,1,12,13286.608260325407
+P00757,Bengaluru,Affordable,Apartment,4,2094,120.27,14.0,Semi-Furnished,2,3,5743.553008595988
+P00758,Ahmedabad,Mid-segment,Independent House,4,2206,131.85,1.0,Semi-Furnished,1,12,5976.881233000907
+P00759,Delhi,Mid-segment,Apartment,2,1205,116.0,10.3,Semi-Furnished,1,3,9626.556016597511
+P00760,Bengaluru,Mid-segment,Independent House,2,1258,86.38,5.5,Semi-Furnished,1,2,6866.454689984102
+P00761,Pune,Mid-segment,Apartment,1,1051,79.45,2.2,Semi-Furnished,2,8,7559.467174119885
+P00762,Delhi,Affordable,Apartment,3,1795,117.67,1.9,Furnished,2,11,6555.431754874652
+P00763,Delhi,Premium,Independent House,4,2006,342.95,0.7,Furnished,1,2,17096.211365902294
+P00764,Delhi,Mid-segment,Apartment,3,1668,101.17,3.4,Unfurnished,1,5,6065.347721822542
+P00765,Kolkata,Premium,Apartment,2,1229,95.66,0.6,Furnished,1,10,7783.563873067535
+P00766,Delhi,Affordable,Apartment,3,1867,116.9,7.5,Unfurnished,0,2,6261.381896089984
+P00767,Mumbai,Mid-segment,Apartment,4,1836,264.2,4.1,Semi-Furnished,0,3,14389.978213507626
+P00768,Delhi,Mid-segment,Apartment,3,1618,158.25,3.3,Semi-Furnished,1,5,9780.593325092706
+P00769,Delhi,Affordable,Apartment,4,1853,130.03,3.6,Unfurnished,2,10,7017.269293038316
+P00770,Pune,Affordable,Villa,2,1481,82.14,4.2,Semi-Furnished,2,10,5546.252532072924
+P00771,Mumbai,Premium,Apartment,2,1104,272.66,2.5,Furnished,2,9,24697.463768115944
+P00772,Hyderabad,Affordable,Apartment,3,1795,70.58,2.8,Furnished,2,9,3932.033426183844
+P00773,Hyderabad,Affordable,Apartment,3,2069,87.38,11.1,Semi-Furnished,3,2,4223.29627839536
+P00774,Kolkata,Premium,Apartment,5,2834,213.8,7.0,Semi-Furnished,3,4,7544.107268877911
+P00775,Delhi,Affordable,Apartment,3,1483,76.76,5.3,Unfurnished,1,12,5175.994605529333
+P00776,Kolkata,Mid-segment,Apartment,2,1461,76.75,2.2,Semi-Furnished,1,9,5253.251197809719
+P00777,Pune,Mid-segment,Apartment,2,1242,85.68,0.4,Semi-Furnished,1,4,6898.550724637681
+P00778,Mumbai,Mid-segment,Apartment,3,1587,214.08,4.9,Semi-Furnished,2,9,13489.60302457467
+P00779,Chennai,Mid-segment,Apartment,2,1391,98.08,3.6,Furnished,0,9,7051.042415528397
+P00780,Kolkata,Premium,Apartment,3,1999,133.81,2.8,Unfurnished,1,10,6693.8469234617305
+P00781,Mumbai,Premium,Apartment,2,1512,303.66,3.1,Furnished,1,12,20083.333333333336
+P00782,Kolkata,Premium,Independent House,2,1288,130.39,1.1,Unfurnished,2,7,10123.447204968943
+P00783,Bengaluru,Mid-segment,Independent House,3,1910,182.55,1.5,Furnished,1,2,9557.59162303665
+P00784,Pune,Mid-segment,Apartment,1,649,34.25,7.0,Semi-Furnished,2,11,5277.349768875192
+P00785,Ahmedabad,Premium,Independent House,3,1662,175.24,0.3,Furnished,1,2,10543.922984356197
+P00786,Bengaluru,Mid-segment,Independent House,3,1650,128.88,6.3,Unfurnished,2,9,7810.909090909091
+P00787,Chennai,Mid-segment,Apartment,3,1803,91.62,8.9,Furnished,0,10,5081.53078202995
+P00788,Bengaluru,Mid-segment,Villa,3,1756,122.57,4.8,Semi-Furnished,2,3,6980.068337129841
+P00789,Chennai,Affordable,Apartment,3,1766,91.61,4.6,Unfurnished,1,10,5187.4292185730465
+P00790,Pune,Mid-segment,Villa,4,2140,180.41,1.4,Semi-Furnished,1,10,8430.373831775702
+P00791,Mumbai,Affordable,Apartment,2,1414,135.63,1.7,Furnished,3,9,9591.937765205092
+P00792,Bengaluru,Premium,Apartment,2,1502,195.53,2.3,Unfurnished,3,5,13017.97603195739
+P00793,Bengaluru,Affordable,Apartment,3,1815,120.73,0.9,Semi-Furnished,2,4,6651.790633608815
+P00794,Delhi,Affordable,Independent House,3,1742,116.78,1.5,Furnished,2,9,6703.788748564868
+P00795,Delhi,Affordable,Apartment,3,1858,126.16,3.6,Semi-Furnished,1,3,6790.096878363832
+P00796,Bengaluru,Mid-segment,Apartment,3,1930,187.66,2.2,Unfurnished,1,9,9723.316062176165
+P00797,Delhi,Mid-segment,Apartment,4,2075,204.88,3.8,Semi-Furnished,1,3,9873.734939759037
+P00798,Mumbai,Mid-segment,Apartment,2,1400,218.09,7.0,Unfurnished,2,5,15577.857142857143
+P00799,Chennai,Mid-segment,Villa,3,1988,171.64,3.8,Unfurnished,2,7,8633.802816901409
+P00800,Pune,Affordable,Villa,2,1223,72.56,4.7,Semi-Furnished,3,3,5932.9517579722
+P00801,Chennai,Affordable,Apartment,2,1717,86.2,0.6,Semi-Furnished,2,10,5020.384391380315
+P00802,Bengaluru,Mid-segment,Apartment,3,1562,120.58,6.9,Unfurnished,2,9,7719.590268886043
+P00803,Kolkata,Premium,Apartment,3,1731,118.1,0.6,Semi-Furnished,1,2,6822.645869439631
+P00804,Hyderabad,Mid-segment,Apartment,2,1248,70.23,2.1,Furnished,1,11,5627.403846153846
+P00805,Delhi,Premium,Villa,4,2542,383.66,1.2,Semi-Furnished,1,9,15092.840283241541
+P00806,Delhi,Mid-segment,Villa,4,2084,251.79,0.4,Unfurnished,2,11,12082.053742802304
+P00807,Pune,Mid-segment,Apartment,3,1705,117.1,3.7,Semi-Furnished,1,8,6868.035190615836
+P00808,Mumbai,Affordable,Apartment,5,2487,239.31,5.0,Furnished,2,8,9622.436670687575
+P00809,Hyderabad,Premium,Apartment,3,1806,179.21,9.0,Furnished,2,6,9923.034330011074
+P00810,Ahmedabad,Premium,Apartment,4,2114,146.16,4.1,Furnished,1,4,6913.907284768212
+P00811,Delhi,Premium,Apartment,2,1387,181.02,1.5,Unfurnished,2,4,13051.189617880318
+P00812,Delhi,Affordable,Villa,2,810,69.4,2.2,Semi-Furnished,1,5,8567.901234567902
+P00813,Ahmedabad,Mid-segment,Apartment,2,1420,86.93,0.5,Unfurnished,2,5,6121.830985915493
+P00814,Hyderabad,Premium,Independent House,2,1413,137.56,2.4,Unfurnished,1,10,9735.314932767162
+P00815,Delhi,Premium,Apartment,3,1967,266.37,3.2,Semi-Furnished,1,7,13541.942043721403
+P00816,Kolkata,Mid-segment,Apartment,2,1633,71.06,4.8,Unfurnished,0,6,4351.500306184936
+P00817,Kolkata,Mid-segment,Apartment,3,1758,77.44,5.8,Unfurnished,1,9,4405.005688282139
+P00818,Hyderabad,Mid-segment,Apartment,2,1549,97.7,4.7,Unfurnished,2,10,6307.295029051001
+P00819,Pune,Mid-segment,Apartment,2,1223,95.86,1.4,Unfurnished,3,12,7838.103025347506
+P00820,Mumbai,Affordable,Apartment,5,2680,313.69,1.0,Semi-Furnished,2,5,11704.850746268658
+P00821,Delhi,Mid-segment,Villa,3,1693,178.82,5.5,Unfurnished,0,4,10562.315416420555
+P00822,Hyderabad,Mid-segment,Apartment,4,1969,114.78,0.4,Furnished,3,2,5829.35500253936
+P00823,Mumbai,Premium,Apartment,3,1758,388.71,12.1,Unfurnished,1,3,22110.921501706485
+P00824,Pune,Affordable,Villa,1,1268,91.5,1.7,Semi-Furnished,0,8,7216.08832807571
+P00825,Kolkata,Affordable,Apartment,3,1821,64.05,7.6,Semi-Furnished,2,10,3517.2981878088963
+P00826,Delhi,Affordable,Apartment,3,2044,123.44,2.0,Unfurnished,2,8,6039.138943248532
+P00827,Hyderabad,Mid-segment,Apartment,1,903,58.41,5.1,Semi-Furnished,3,12,6468.43853820598
+P00828,Mumbai,Premium,Apartment,4,2348,479.84,1.1,Furnished,2,8,20436.11584327087
+P00829,Kolkata,Affordable,Villa,3,1679,70.43,3.4,Unfurnished,1,11,4194.758784991067
+P00830,Mumbai,Affordable,Independent House,3,1828,223.21,0.5,Unfurnished,1,4,12210.612691466084
+P00831,Pune,Mid-segment,Apartment,3,1827,105.42,4.2,Semi-Furnished,0,5,5770.114942528736
+P00832,Hyderabad,Mid-segment,Apartment,3,1902,122.91,1.0,Unfurnished,1,10,6462.145110410094
+P00833,Bengaluru,Mid-segment,Villa,2,1453,160.84,1.2,Unfurnished,1,9,11069.511355815554
+P00834,Pune,Affordable,Villa,5,2424,118.63,2.3,Unfurnished,0,7,4893.976897689769
+P00835,Chennai,Mid-segment,Apartment,2,1560,96.6,2.7,Semi-Furnished,1,12,6192.307692307692
+P00836,Hyderabad,Mid-segment,Villa,2,1704,106.86,4.8,Semi-Furnished,1,10,6271.12676056338
+P00837,Chennai,Mid-segment,Apartment,1,931,75.34,4.5,Unfurnished,2,5,8092.373791621912
+P00838,Ahmedabad,Mid-segment,Apartment,3,1478,77.3,3.7,Unfurnished,1,8,5230.0405953991885
+P00839,Bengaluru,Mid-segment,Apartment,5,2635,196.12,6.3,Furnished,1,6,7442.884250474383
+P00840,Hyderabad,Premium,Apartment,4,2114,208.81,4.4,Furnished,2,6,9877.48344370861
+P00841,Delhi,Affordable,Independent House,3,1768,129.98,4.6,Semi-Furnished,2,10,7351.80995475113
+P00842,Chennai,Mid-segment,Apartment,5,2645,207.47,1.2,Unfurnished,1,9,7843.856332703213
+P00843,Hyderabad,Mid-segment,Apartment,3,1712,81.05,6.6,Unfurnished,0,2,4734.228971962617
+P00844,Bengaluru,Mid-segment,Apartment,2,1364,115.73,6.1,Semi-Furnished,3,8,8484.604105571847
+P00845,Delhi,Premium,Apartment,3,1773,268.51,3.8,Furnished,2,9,15144.388042865201
+P00846,Kolkata,Mid-segment,Apartment,1,1280,57.29,5.9,Semi-Furnished,1,7,4475.78125
+P00847,Bengaluru,Mid-segment,Apartment,2,1415,108.8,3.2,Unfurnished,1,5,7689.04593639576
+P00848,Pune,Premium,Apartment,2,1200,74.62,9.4,Semi-Furnished,1,9,6218.333333333333
+P00849,Delhi,Affordable,Apartment,2,1207,62.84,3.5,Furnished,1,12,5206.296603148302
+P00850,Ahmedabad,Mid-segment,Villa,5,2574,178.49,3.1,Semi-Furnished,1,2,6934.343434343435
+P00851,Mumbai,Mid-segment,Apartment,5,2358,391.17,4.4,Unfurnished,3,8,16589.05852417303
+P00852,Mumbai,Mid-segment,Villa,2,1144,217.04,10.7,Semi-Furnished,1,12,18972.027972027972
+P00853,Kolkata,Affordable,Villa,3,1898,89.85,2.0,Furnished,1,6,4733.930453108535
+P00854,Kolkata,Mid-segment,Apartment,2,1526,90.18,4.2,Semi-Furnished,2,5,5909.56749672346
+P00855,Mumbai,Affordable,Apartment,2,1347,157.59,2.2,Unfurnished,1,4,11699.331848552338
+P00856,Bengaluru,Affordable,Independent House,2,1460,87.49,3.1,Semi-Furnished,2,4,5992.465753424657
+P00857,Chennai,Mid-segment,Apartment,2,1442,127.74,1.5,Semi-Furnished,1,6,8858.529819694868
+P00858,Kolkata,Mid-segment,Apartment,2,1512,63.03,4.5,Furnished,0,10,4168.650793650793
+P00859,Bengaluru,Affordable,Apartment,2,1513,69.96,3.3,Semi-Furnished,1,3,4623.925974884335
+P00860,Hyderabad,Mid-segment,Apartment,2,967,53.51,5.8,Unfurnished,3,4,5533.609100310237
+P00861,Chennai,Mid-segment,Apartment,2,1369,76.03,7.0,Unfurnished,2,12,5553.688823959094
+P00862,Chennai,Mid-segment,Independent House,4,2258,147.75,7.7,Semi-Furnished,2,12,6543.4012400354295
+P00863,Chennai,Mid-segment,Apartment,2,1340,95.44,2.2,Unfurnished,0,4,7122.388059701492
+P00864,Hyderabad,Premium,Villa,2,1416,173.47,4.4,Semi-Furnished,2,6,12250.706214689266
+P00865,Delhi,Mid-segment,Apartment,3,1918,153.1,8.1,Unfurnished,1,6,7982.273201251303
+P00866,Kolkata,Premium,Apartment,2,1424,115.23,1.5,Furnished,2,5,8091.994382022472
+P00867,Kolkata,Mid-segment,Apartment,3,2046,70.96,3.6,Semi-Furnished,1,3,3468.230694037145
+P00868,Chennai,Mid-segment,Apartment,1,1222,70.19,1.6,Unfurnished,2,2,5743.862520458265
+P00869,Delhi,Affordable,Apartment,3,1770,97.12,10.6,Unfurnished,0,8,5487.005649717514
+P00870,Mumbai,Premium,Apartment,3,1756,333.46,8.0,Unfurnished,0,2,18989.749430523916
+P00871,Chennai,Mid-segment,Apartment,3,1305,82.47,5.0,Semi-Furnished,2,8,6319.540229885058
+P00872,Delhi,Mid-segment,Apartment,3,1734,172.22,4.9,Unfurnished,1,3,9931.949250288351
+P00873,Ahmedabad,Premium,Villa,3,1560,168.95,1.8,Unfurnished,0,3,10830.128205128205
+P00874,Bengaluru,Mid-segment,Apartment,2,1448,89.32,8.7,Semi-Furnished,2,2,6168.508287292818
+P00875,Pune,Premium,Apartment,2,1436,136.95,2.6,Semi-Furnished,1,6,9536.908077994427
+P00876,Kolkata,Premium,Apartment,3,1908,184.78,1.9,Semi-Furnished,1,5,9684.486373165619
+P00877,Bengaluru,Mid-segment,Apartment,1,1267,109.98,7.3,Semi-Furnished,2,5,8680.34727703236
+P00878,Bengaluru,Mid-segment,Villa,2,1406,150.41,2.4,Unfurnished,2,5,10697.724039829303
+P00879,Pune,Mid-segment,Apartment,3,2178,129.96,2.0,Semi-Furnished,0,12,5966.94214876033
+P00880,Hyderabad,Premium,Apartment,2,1450,135.81,6.1,Furnished,1,6,9366.206896551725
+P00881,Bengaluru,Premium,Apartment,1,807,110.22,1.1,Furnished,1,10,13657.992565055762
+P00882,Pune,Premium,Apartment,3,1694,179.09,5.0,Unfurnished,1,4,10572.018890200708
+P00883,Ahmedabad,Mid-segment,Apartment,2,1347,64.0,3.6,Furnished,2,7,4751.299183370453
+P00884,Bengaluru,Mid-segment,Apartment,4,2271,159.26,5.7,Unfurnished,3,2,7012.769704975782
+P00885,Mumbai,Mid-segment,Independent House,4,2009,301.22,4.6,Furnished,1,4,14993.529118964661
+P00886,Bengaluru,Mid-segment,Villa,5,2499,202.3,15.2,Semi-Furnished,1,2,8095.238095238095
+P00887,Bengaluru,Premium,Apartment,3,1763,248.09,3.9,Unfurnished,2,2,14072.036301758366
+P00888,Delhi,Affordable,Villa,2,1334,115.56,2.4,Semi-Furnished,1,4,8662.668665667166
+P00889,Mumbai,Premium,Apartment,3,1928,418.5,3.3,Unfurnished,2,3,21706.43153526971
+P00890,Pune,Premium,Independent House,3,1899,233.65,4.6,Furnished,1,5,12303.844128488678
+P00891,Bengaluru,Premium,Apartment,3,1988,236.49,10.2,Semi-Furnished,0,10,11895.875251509055
+P00892,Ahmedabad,Affordable,Apartment,2,1354,59.88,5.3,Semi-Furnished,2,3,4422.451994091581
+P00893,Mumbai,Mid-segment,Apartment,1,1234,213.48,1.7,Unfurnished,3,8,17299.837925445707
+P00894,Delhi,Mid-segment,Apartment,2,1178,103.55,20.0,Furnished,0,6,8790.322580645161
+P00895,Chennai,Affordable,Villa,2,1174,66.41,6.8,Semi-Furnished,2,6,5656.729131175469
+P00896,Kolkata,Premium,Apartment,2,1204,91.7,1.6,Semi-Furnished,1,12,7616.279069767442
+P00897,Mumbai,Affordable,Apartment,4,2172,285.53,1.2,Unfurnished,0,7,13145.948434622465
+P00898,Mumbai,Premium,Apartment,1,1234,322.97,1.0,Unfurnished,1,4,26172.609400324152
+P00899,Mumbai,Mid-segment,Independent House,3,1688,246.84,3.2,Unfurnished,1,4,14623.222748815166
+P00900,Hyderabad,Mid-segment,Villa,5,2469,206.61,3.3,Semi-Furnished,2,3,8368.165249088699
+P00901,Bengaluru,Mid-segment,Apartment,2,1373,127.28,1.9,Semi-Furnished,1,10,9270.21121631464
+P00902,Mumbai,Affordable,Apartment,3,1887,159.25,0.9,Unfurnished,1,9,8439.321674615792
+P00903,Delhi,Premium,Apartment,3,1709,216.26,1.2,Unfurnished,1,4,12654.183733177297
+P00904,Hyderabad,Affordable,Independent House,2,1319,64.69,5.3,Unfurnished,2,7,4904.473085670963
+P00905,Ahmedabad,Mid-segment,Villa,3,1561,78.37,2.6,Unfurnished,3,7,5020.499679692505
+P00906,Pune,Mid-segment,Apartment,4,2073,119.98,1.4,Unfurnished,1,2,5787.747226242162
+P00907,Hyderabad,Affordable,Independent House,3,1990,96.26,3.6,Furnished,1,11,4837.185929648242
+P00908,Delhi,Premium,Apartment,4,2185,304.85,4.2,Semi-Furnished,3,10,13951.945080091535
+P00909,Mumbai,Affordable,Villa,5,2424,344.83,4.5,Unfurnished,1,7,14225.660066006601
+P00910,Mumbai,Mid-segment,Apartment,2,1620,279.5,3.5,Semi-Furnished,2,9,17253.086419753086
+P00911,Chennai,Affordable,Apartment,3,1691,79.92,3.1,Furnished,1,3,4726.197516262567
+P00912,Kolkata,Premium,Apartment,3,2031,135.69,7.7,Semi-Furnished,2,12,6680.945347119646
+P00913,Kolkata,Mid-segment,Apartment,3,2029,88.68,1.3,Semi-Furnished,1,9,4370.625924100542
+P00914,Ahmedabad,Mid-segment,Independent House,3,1800,98.07,2.8,Unfurnished,1,12,5448.333333333333
+P00915,Ahmedabad,Mid-segment,Apartment,3,1535,91.73,0.5,Unfurnished,1,11,5975.895765472313
+P00916,Ahmedabad,Premium,Villa,4,2559,282.32,2.5,Furnished,0,8,11032.434544744041
+P00917,Delhi,Mid-segment,Villa,2,1476,165.69,3.8,Semi-Furnished,1,5,11225.609756097561
+P00918,Delhi,Affordable,Apartment,3,1735,106.36,6.0,Furnished,3,9,6130.259365994237
+P00919,Mumbai,Premium,Independent House,2,1573,493.13,0.5,Unfurnished,1,7,31349.65034965035
+P00920,Hyderabad,Affordable,Apartment,3,1909,85.99,3.7,Furnished,0,6,4504.452592980618
+P00921,Delhi,Affordable,Apartment,3,2013,134.8,11.2,Semi-Furnished,1,9,6696.472925981124
+P00922,Kolkata,Premium,Apartment,4,2057,139.7,4.8,Semi-Furnished,1,11,6791.443850267378
+P00923,Pune,Premium,Apartment,3,1844,208.06,1.1,Semi-Furnished,1,3,11283.080260303688
+P00924,Hyderabad,Mid-segment,Independent House,3,1588,103.91,2.5,Semi-Furnished,0,8,6543.450881612091
+P00925,Mumbai,Premium,Apartment,2,1523,374.85,4.9,Unfurnished,2,10,24612.606697307943
+P00926,Mumbai,Mid-segment,Apartment,2,1406,193.38,2.0,Semi-Furnished,2,5,13753.911806543385
+P00927,Mumbai,Mid-segment,Apartment,2,1458,203.25,4.1,Furnished,1,5,13940.329218106996
+P00928,Kolkata,Mid-segment,Apartment,4,2145,79.98,3.9,Semi-Furnished,2,2,3728.671328671329
+P00929,Hyderabad,Mid-segment,Villa,2,1367,116.22,3.2,Semi-Furnished,1,5,8501.828822238478
+P00930,Chennai,Mid-segment,Apartment,5,2402,193.85,1.0,Semi-Furnished,1,8,8070.358034970857
+P00931,Mumbai,Mid-segment,Villa,2,1544,343.31,1.8,Unfurnished,3,12,22235.103626943004
+P00932,Bengaluru,Premium,Apartment,3,2043,254.82,12.0,Semi-Furnished,2,7,12472.834067547725
+P00933,Bengaluru,Mid-segment,Villa,3,1695,186.27,2.4,Unfurnished,1,5,10989.38053097345
+P00934,Chennai,Affordable,Apartment,3,1884,95.57,2.6,Furnished,1,10,5072.71762208068
+P00935,Chennai,Mid-segment,Apartment,3,1863,130.02,2.6,Unfurnished,1,4,6979.066022544284
+P00936,Mumbai,Mid-segment,Apartment,3,1791,264.0,5.9,Furnished,1,4,14740.36850921273
+P00937,Ahmedabad,Mid-segment,Apartment,4,1910,89.75,2.7,Semi-Furnished,2,7,4698.952879581152
+P00938,Delhi,Premium,Villa,3,1569,258.24,3.2,Semi-Furnished,0,10,16458.89101338432
+P00939,Kolkata,Mid-segment,Apartment,1,897,43.42,3.7,Semi-Furnished,2,4,4840.579710144928
+P00940,Delhi,Premium,Apartment,2,1046,124.32,6.4,Furnished,2,2,11885.277246653919
+P00941,Mumbai,Affordable,Independent House,3,2029,192.65,3.2,Unfurnished,0,9,9494.825036964021
+P00942,Kolkata,Mid-segment,Apartment,3,1853,75.76,3.5,Semi-Furnished,2,8,4088.505126821371
+P00943,Mumbai,Affordable,Apartment,3,1785,206.82,2.0,Unfurnished,2,9,11586.55462184874
+P00944,Bengaluru,Premium,Independent House,3,1418,212.88,4.1,Unfurnished,1,6,15012.693935119887
+P00945,Bengaluru,Mid-segment,Apartment,2,1100,85.9,5.0,Semi-Furnished,1,3,7809.090909090909
+P00946,Mumbai,Mid-segment,Villa,4,2170,504.19,5.3,Unfurnished,2,5,23234.562211981567
+P00947,Pune,Mid-segment,Apartment,3,2125,120.84,10.8,Furnished,3,7,5686.588235294118
+P00948,Kolkata,Affordable,Villa,3,1671,84.1,1.7,Semi-Furnished,1,6,5032.914422501496
+P00949,Kolkata,Affordable,Apartment,3,1937,77.32,3.3,Semi-Furnished,2,11,3991.73980382034
+P00950,Bengaluru,Affordable,Villa,4,2088,169.29,2.7,Unfurnished,2,4,8107.758620689655
+P00951,Hyderabad,Premium,Apartment,3,1799,175.29,9.5,Furnished,3,5,9743.746525847693
+P00952,Mumbai,Affordable,Villa,5,2756,390.65,5.4,Semi-Furnished,0,4,14174.528301886792
+P00953,Mumbai,Premium,Apartment,2,1351,330.11,0.7,Semi-Furnished,1,8,24434.492968171726
+P00954,Mumbai,Affordable,Independent House,3,1673,253.43,1.9,Semi-Furnished,2,10,15148.236700537956
+P00955,Ahmedabad,Mid-segment,Apartment,3,2031,119.53,2.5,Furnished,0,11,5885.278188084687
+P00956,Kolkata,Mid-segment,Apartment,3,1798,83.68,0.8,Semi-Furnished,1,4,4654.0600667408235
+P00957,Chennai,Premium,Independent House,2,1596,187.04,3.5,Unfurnished,1,6,11719.298245614034
+P00958,Hyderabad,Premium,Apartment,3,1674,131.0,2.1,Furnished,1,10,7825.567502986858
+P00959,Hyderabad,Mid-segment,Apartment,2,1649,113.65,11.1,Semi-Furnished,2,2,6892.0557913887205
+P00960,Hyderabad,Affordable,Villa,4,2217,130.09,4.1,Unfurnished,0,9,5867.839422643212
+P00961,Hyderabad,Affordable,Apartment,2,1484,76.97,2.4,Unfurnished,2,3,5186.657681940701
+P00962,Bengaluru,Affordable,Apartment,2,1432,85.72,1.4,Furnished,1,2,5986.033519553072
+P00963,Delhi,Premium,Apartment,3,1704,174.49,3.1,Semi-Furnished,2,3,10240.023474178404
+P00964,Delhi,Mid-segment,Apartment,2,1410,148.31,9.0,Furnished,1,11,10518.439716312057
+P00965,Ahmedabad,Mid-segment,Apartment,2,1335,69.16,2.8,Unfurnished,0,9,5180.524344569289
+P00966,Hyderabad,Mid-segment,Apartment,3,1953,106.55,3.1,Semi-Furnished,3,10,5455.709165386585
+P00967,Ahmedabad,Mid-segment,Apartment,3,1755,95.7,7.0,Semi-Furnished,2,9,5452.991452991453
+P00968,Mumbai,Mid-segment,Apartment,2,1156,208.57,4.0,Semi-Furnished,1,10,18042.387543252597
+P00969,Hyderabad,Mid-segment,Apartment,3,1504,85.52,5.8,Semi-Furnished,1,7,5686.170212765957
+P00970,Mumbai,Premium,Apartment,3,1496,332.22,4.3,Furnished,1,10,22207.2192513369
+P00971,Mumbai,Mid-segment,Apartment,4,2275,339.3,4.1,Unfurnished,3,2,14914.285714285714
+P00972,Delhi,Mid-segment,Apartment,2,1214,96.59,0.7,Semi-Furnished,1,8,7956.342668863262
+P00973,Delhi,Premium,Apartment,2,1461,190.66,1.2,Semi-Furnished,3,10,13049.965776865161
+P00974,Kolkata,Affordable,Independent House,5,2573,120.89,3.7,Unfurnished,1,12,4698.4065293431795
+P00975,Bengaluru,Mid-segment,Apartment,3,1779,147.49,1.5,Furnished,2,5,8290.61270376616
+P00976,Pune,Affordable,Apartment,1,1105,48.66,3.1,Furnished,1,3,4403.619909502262
+P00977,Bengaluru,Mid-segment,Apartment,4,2197,175.04,1.1,Semi-Furnished,0,9,7967.228038233955
+P00978,Bengaluru,Affordable,Apartment,2,949,56.55,7.0,Unfurnished,3,2,5958.904109589041
+P00979,Hyderabad,Affordable,Villa,4,2115,99.57,1.7,Furnished,1,10,4707.801418439716
+P00980,Mumbai,Affordable,Independent House,3,1862,242.32,1.4,Unfurnished,3,9,13013.963480128894
+P00981,Ahmedabad,Mid-segment,Independent House,5,2829,226.08,0.9,Semi-Furnished,0,9,7991.516436903499
+P00982,Chennai,Mid-segment,Apartment,5,2837,215.59,5.2,Semi-Furnished,1,5,7599.22453295735
+P00983,Chennai,Premium,Apartment,2,1178,126.85,3.1,Semi-Furnished,3,3,10768.251273344651
+P00984,Bengaluru,Mid-segment,Apartment,4,2111,179.23,6.9,Furnished,2,8,8490.288962576979
+P00985,Delhi,Premium,Apartment,2,1144,174.36,2.1,Furnished,1,5,15241.258741258742
+P00986,Ahmedabad,Mid-segment,Apartment,3,2048,111.1,1.2,Unfurnished,1,6,5424.8046875
+P00987,Bengaluru,Premium,Apartment,3,1962,263.53,3.0,Semi-Furnished,1,4,13431.70234454638
+P00988,Delhi,Mid-segment,Apartment,1,1090,105.78,7.8,Semi-Furnished,2,5,9704.587155963303
+P00989,Bengaluru,Premium,Independent House,1,1058,131.26,0.6,Unfurnished,0,11,12406.427221172024
+P00990,Chennai,Mid-segment,Apartment,1,1265,87.91,4.0,Furnished,1,11,6949.407114624506
+P00991,Pune,Affordable,Apartment,2,1616,82.55,4.3,Semi-Furnished,0,5,5108.292079207921
+P00992,Chennai,Affordable,Independent House,2,1607,80.16,8.7,Semi-Furnished,2,3,4988.176726820162
+P00993,Chennai,Mid-segment,Villa,4,2248,202.35,1.6,Furnished,3,2,9001.334519572954
+P00994,Mumbai,Mid-segment,Apartment,3,1731,278.61,0.6,Unfurnished,2,4,16095.32062391681
+P00995,Ahmedabad,Mid-segment,Apartment,4,2300,121.74,2.2,Unfurnished,1,2,5293.04347826087
+P00996,Bengaluru,Mid-segment,Apartment,4,2309,192.02,5.8,Semi-Furnished,1,9,8316.154179298397
+P00997,Pune,Mid-segment,Apartment,3,1758,126.38,3.3,Unfurnished,1,9,7188.850967007964
+P00998,Delhi,Premium,Apartment,2,1350,174.07,4.6,Furnished,2,10,12894.074074074075
+P00999,Ahmedabad,Affordable,Apartment,4,2363,84.27,1.2,Unfurnished,0,5,3566.22936944562
+P01000,Mumbai,Premium,Apartment,3,2073,439.49,2.6,Unfurnished,2,11,21200.675349734684
+P01001,Delhi,Affordable,Apartment,3,1663,104.97,3.4,Furnished,1,3,6312.086590499098
+P01002,Bengaluru,Mid-segment,Apartment,4,2125,163.84,0.7,Semi-Furnished,3,4,7710.117647058823
+P01003,Delhi,Mid-segment,Villa,3,1850,224.13,3.3,Unfurnished,1,12,12115.135135135135
+P01004,Delhi,Affordable,Apartment,3,1873,120.54,2.4,Semi-Furnished,1,11,6435.664709022958
+P01005,Pune,Premium,Apartment,4,2081,234.47,17.3,Semi-Furnished,2,8,11267.17924074964
+P01006,Bengaluru,Affordable,Apartment,3,2110,109.41,3.2,Semi-Furnished,3,8,5185.308056872038
+P01007,Ahmedabad,Mid-segment,Villa,4,2242,123.86,9.0,Furnished,1,9,5524.531668153434
+P01008,Bengaluru,Premium,Apartment,1,1120,153.87,4.6,Furnished,2,11,13738.392857142857
+P01009,Chennai,Premium,Villa,1,1329,174.06,2.9,Furnished,2,4,13097.06546275395
+P01010,Bengaluru,Affordable,Apartment,3,1714,88.28,8.1,Unfurnished,1,2,5150.525087514586
+P01011,Pune,Mid-segment,Apartment,1,1015,80.79,1.1,Semi-Furnished,0,4,7959.60591133005
+P01012,Hyderabad,Affordable,Apartment,5,2337,112.6,2.2,Semi-Furnished,2,5,4818.142918271288
+P01013,Hyderabad,Affordable,Apartment,1,1001,35.67,6.0,Furnished,2,4,3563.4365634365636
+P01014,Ahmedabad,Mid-segment,Villa,3,1537,126.37,0.3,Furnished,0,7,8221.860767729342
+P01015,Bengaluru,Mid-segment,Apartment,2,1537,113.98,3.1,Semi-Furnished,1,3,7415.744957709824
+P01016,Mumbai,Affordable,Apartment,5,2621,329.45,3.1,Furnished,2,8,12569.629912247234
+P01017,Pune,Affordable,Apartment,2,1363,56.05,3.9,Semi-Furnished,1,9,4112.252384446075
+P01018,Kolkata,Premium,Apartment,1,1013,78.24,2.6,Semi-Furnished,2,3,7723.593287265547
+P01019,Delhi,Mid-segment,Apartment,1,1159,90.54,5.8,Semi-Furnished,2,5,7811.9068162208805
+P01020,Bengaluru,Mid-segment,Apartment,3,1597,102.64,1.6,Semi-Furnished,1,7,6427.050720100188
+P01021,Kolkata,Mid-segment,Independent House,5,2585,140.95,6.4,Unfurnished,1,2,5452.611218568664
+P01022,Chennai,Affordable,Villa,5,2669,132.81,1.2,Furnished,1,9,4976.020981641064
+P01023,Ahmedabad,Mid-segment,Independent House,2,1107,61.02,4.1,Unfurnished,1,10,5512.195121951219
+P01024,Hyderabad,Mid-segment,Apartment,3,1906,125.8,7.5,Semi-Furnished,2,5,6600.209863588668
+P01025,Pune,Mid-segment,Apartment,2,1125,77.37,1.5,Furnished,2,2,6877.333333333333
+P01026,Mumbai,Premium,Apartment,3,1770,383.04,1.9,Semi-Furnished,2,7,21640.677966101695
+P01027,Ahmedabad,Mid-segment,Apartment,3,1592,83.65,6.6,Furnished,0,11,5254.396984924624
+P01028,Bengaluru,Affordable,Apartment,2,1653,90.05,3.7,Semi-Furnished,2,5,5447.67090139141
+P01029,Chennai,Mid-segment,Apartment,3,1593,106.39,0.6,Unfurnished,1,11,6678.593848085374
+P01030,Bengaluru,Mid-segment,Apartment,4,1889,169.89,3.8,Unfurnished,2,11,8993.64743250397
+P01031,Hyderabad,Affordable,Apartment,1,1053,38.0,5.2,Semi-Furnished,0,5,3608.7369420702753
+P01032,Pune,Premium,Independent House,2,1340,140.49,6.8,Unfurnished,1,8,10484.328358208955
+P01033,Hyderabad,Mid-segment,Apartment,2,1154,78.99,4.0,Semi-Furnished,1,2,6844.887348353552
+P01034,Kolkata,Mid-segment,Apartment,2,1499,61.32,4.7,Furnished,1,8,4090.7271514342897
+P01035,Bengaluru,Affordable,Apartment,2,1071,68.58,9.7,Unfurnished,3,11,6403.361344537815
+P01036,Pune,Affordable,Apartment,3,1614,72.35,6.1,Furnished,0,12,4482.65179677819
+P01037,Bengaluru,Mid-segment,Independent House,2,1312,126.64,2.6,Furnished,1,4,9652.439024390244
+P01038,Bengaluru,Premium,Apartment,3,1926,257.23,2.8,Furnished,2,9,13355.659397715472
+P01039,Bengaluru,Premium,Independent House,4,2390,298.65,7.3,Semi-Furnished,1,2,12495.815899581588
+P01040,Delhi,Mid-segment,Villa,4,2357,241.7,4.0,Semi-Furnished,1,5,10254.560882477726
+P01041,Delhi,Mid-segment,Apartment,3,1764,149.17,3.5,Semi-Furnished,1,11,8456.349206349205
+P01042,Pune,Affordable,Apartment,2,997,52.99,2.5,Semi-Furnished,1,9,5314.944834503511
+P01043,Pune,Affordable,Apartment,2,1476,59.89,7.1,Unfurnished,2,6,4057.588075880759
+P01044,Pune,Mid-segment,Apartment,2,1660,104.31,1.6,Unfurnished,1,12,6283.734939759036
+P01045,Delhi,Affordable,Apartment,5,2760,199.0,2.2,Furnished,1,10,7210.144927536232
+P01046,Bengaluru,Affordable,Independent House,5,2629,141.73,7.1,Furnished,1,2,5391.023202738683
+P01047,Mumbai,Mid-segment,Apartment,2,1208,171.65,7.0,Semi-Furnished,2,2,14209.437086092716
+P01048,Chennai,Mid-segment,Villa,2,1321,100.81,13.7,Furnished,2,8,7631.339894019682
+P01049,Kolkata,Affordable,Apartment,3,2119,71.85,3.1,Semi-Furnished,0,11,3390.7503539405375
+P01050,Mumbai,Mid-segment,Independent House,2,1169,222.43,2.5,Semi-Furnished,2,3,19027.37382378101
+P01051,Pune,Affordable,Apartment,5,2355,114.12,2.8,Unfurnished,1,7,4845.859872611465
+P01052,Delhi,Premium,Apartment,2,1570,213.83,0.7,Furnished,1,10,13619.745222929936
+P01053,Mumbai,Mid-segment,Apartment,2,1337,202.6,0.3,Semi-Furnished,2,11,15153.328347045624
+P01054,Delhi,Affordable,Apartment,3,1589,91.37,4.0,Semi-Furnished,2,9,5750.157331655129
+P01055,Mumbai,Mid-segment,Villa,2,1670,285.03,2.4,Unfurnished,0,12,17067.66467065868
+P01056,Pune,Mid-segment,Apartment,2,1488,102.73,1.7,Semi-Furnished,2,12,6903.897849462365
+P01057,Kolkata,Mid-segment,Apartment,4,2105,121.21,3.5,Unfurnished,2,11,5758.194774346794
+P01058,Mumbai,Premium,Apartment,2,1215,296.39,4.1,Unfurnished,2,9,24394.238683127573
+P01059,Hyderabad,Premium,Apartment,3,2138,196.95,2.9,Furnished,2,12,9211.880261927035
+P01060,Pune,Mid-segment,Apartment,2,1406,106.87,3.0,Semi-Furnished,1,2,7600.99573257468
+P01061,Ahmedabad,Mid-segment,Apartment,2,1648,68.04,2.4,Semi-Furnished,3,2,4128.64077669903
+P01062,Pune,Mid-segment,Apartment,1,1182,88.03,5.4,Semi-Furnished,1,7,7447.546531302876
+P01063,Mumbai,Mid-segment,Apartment,2,1321,221.31,2.1,Semi-Furnished,1,9,16753.217259651778
+P01064,Pune,Affordable,Apartment,1,943,63.24,1.4,Semi-Furnished,1,11,6706.2566277836695
+P01065,Bengaluru,Mid-segment,Independent House,2,1656,162.23,2.3,Unfurnished,2,9,9796.49758454106
+P01066,Ahmedabad,Mid-segment,Apartment,4,2419,129.84,3.9,Furnished,0,4,5367.5072343943775
+P01067,Bengaluru,Mid-segment,Apartment,3,1471,124.56,5.7,Semi-Furnished,1,11,8467.709041468388
+P01068,Pune,Premium,Apartment,5,2643,242.19,10.9,Furnished,2,2,9163.450624290579
+P01069,Delhi,Affordable,Apartment,3,1769,103.13,3.5,Semi-Furnished,1,3,5829.847371396269
+P01070,Bengaluru,Mid-segment,Apartment,3,1614,117.43,9.1,Semi-Furnished,1,9,7275.7125154894675
+P01071,Kolkata,Premium,Apartment,3,1834,171.57,1.9,Semi-Furnished,1,12,9354.961832061068
+P01072,Pune,Affordable,Apartment,2,1181,56.03,1.6,Semi-Furnished,2,7,4744.28450465707
+P01073,Bengaluru,Affordable,Apartment,2,1331,66.12,4.5,Semi-Furnished,1,3,4967.693463561232
+P01074,Ahmedabad,Affordable,Apartment,3,1654,62.46,5.0,Semi-Furnished,1,2,3776.2998790810157
+P01075,Kolkata,Affordable,Independent House,4,2085,87.65,3.8,Unfurnished,1,12,4203.836930455635
+P01076,Bengaluru,Affordable,Apartment,3,1778,85.94,17.5,Furnished,3,5,4833.520809898762
+P01077,Hyderabad,Mid-segment,Apartment,2,1237,89.49,2.0,Unfurnished,2,9,7234.438156831043
+P01078,Hyderabad,Mid-segment,Apartment,5,2817,191.13,8.0,Semi-Furnished,1,5,6784.877529286475
+P01079,Pune,Mid-segment,Apartment,2,1494,125.53,1.7,Unfurnished,2,4,8402.275769745649
+P01080,Bengaluru,Mid-segment,Villa,5,2855,279.3,5.3,Semi-Furnished,2,9,9782.837127845884
+P01081,Mumbai,Mid-segment,Apartment,4,2143,307.36,3.4,Semi-Furnished,2,10,14342.510499300046
+P01082,Kolkata,Premium,Apartment,4,2077,186.71,4.0,Furnished,1,7,8989.407799711122
+P01083,Ahmedabad,Mid-segment,Apartment,4,2469,126.15,4.6,Unfurnished,0,7,5109.356014580802
+P01084,Kolkata,Affordable,Apartment,2,1312,50.46,3.5,Semi-Furnished,2,7,3846.0365853658536
+P01085,Ahmedabad,Affordable,Independent House,3,1760,89.39,3.0,Semi-Furnished,1,8,5078.977272727273
+P01086,Chennai,Mid-segment,Apartment,3,1912,147.68,0.5,Unfurnished,1,10,7723.849372384937
+P01087,Chennai,Premium,Villa,3,1580,168.61,6.3,Semi-Furnished,0,9,10671.518987341773
+P01088,Chennai,Mid-segment,Apartment,2,1531,91.5,1.0,Semi-Furnished,1,5,5976.4859568909205
+P01089,Hyderabad,Mid-segment,Independent House,2,1509,101.04,2.4,Unfurnished,2,4,6695.825049701789
+P01090,Bengaluru,Affordable,Apartment,2,1626,99.09,4.2,Furnished,0,9,6094.09594095941
+P01091,Mumbai,Affordable,Apartment,3,1941,230.53,1.2,Unfurnished,2,9,11876.867594023699
+P01092,Pune,Affordable,Villa,3,2011,159.41,3.0,Unfurnished,2,6,7926.902038786673
+P01093,Mumbai,Affordable,Apartment,4,2151,222.11,5.8,Unfurnished,1,11,10325.894932589494
+P01094,Mumbai,Affordable,Apartment,4,2023,202.9,2.4,Unfurnished,0,6,10029.658922392486
+P01095,Hyderabad,Mid-segment,Independent House,3,2149,128.93,3.0,Semi-Furnished,1,5,5999.53466728711
+P01096,Bengaluru,Premium,Apartment,2,1150,171.43,1.5,Semi-Furnished,1,8,14906.95652173913
+P01097,Mumbai,Premium,Villa,3,1547,444.72,2.6,Furnished,2,4,28747.252747252747
+P01098,Chennai,Mid-segment,Apartment,2,1506,86.61,1.0,Unfurnished,2,9,5750.996015936255
+P01099,Kolkata,Mid-segment,Villa,2,1686,103.86,3.8,Furnished,2,11,6160.142348754448
+P01100,Mumbai,Premium,Independent House,1,1062,254.21,0.8,Unfurnished,3,12,23936.911487758945
+P01101,Delhi,Affordable,Apartment,2,1580,99.1,2.0,Furnished,1,6,6272.151898734177
+P01102,Bengaluru,Premium,Apartment,2,1071,129.58,3.4,Furnished,2,4,12098.972922502337
+P01103,Chennai,Affordable,Apartment,3,1705,71.13,2.8,Furnished,1,7,4171.847507331378
+P01104,Kolkata,Affordable,Apartment,1,711,23.13,4.4,Unfurnished,1,3,3253.1645569620255
+P01105,Delhi,Mid-segment,Villa,2,1543,152.89,3.0,Furnished,1,9,9908.619572261827
+P01106,Chennai,Mid-segment,Apartment,1,767,49.21,0.5,Furnished,1,6,6415.906127770534
+P01107,Delhi,Mid-segment,Apartment,3,1573,126.93,1.2,Furnished,2,3,8069.294342021615
+P01108,Bengaluru,Mid-segment,Apartment,3,1877,137.92,3.3,Semi-Furnished,2,8,7347.895578050079
+P01109,Ahmedabad,Premium,Apartment,2,1591,105.53,6.9,Unfurnished,1,9,6632.935260842238
+P01110,Mumbai,Affordable,Villa,2,1383,185.95,6.1,Semi-Furnished,0,4,13445.408532176429
+P01111,Delhi,Mid-segment,Apartment,5,2647,216.59,17.2,Semi-Furnished,1,6,8182.470721571591
+P01112,Bengaluru,Mid-segment,Apartment,3,1881,167.75,2.1,Furnished,2,11,8918.12865497076
+P01113,Pune,Affordable,Villa,3,1753,126.65,5.7,Furnished,1,9,7224.757558471192
+P01114,Ahmedabad,Mid-segment,Independent House,3,1604,93.12,5.4,Semi-Furnished,0,10,5805.486284289277
+P01115,Ahmedabad,Mid-segment,Apartment,4,2266,114.49,9.4,Furnished,1,6,5052.515445719329
+P01116,Delhi,Mid-segment,Independent House,4,2274,221.57,7.7,Furnished,2,7,9743.623570800351
+P01117,Delhi,Premium,Apartment,2,1562,217.32,4.0,Furnished,2,7,13912.932138284252
+P01118,Chennai,Mid-segment,Villa,3,1843,154.26,5.0,Semi-Furnished,0,6,8370.048833423765
+P01119,Mumbai,Mid-segment,Apartment,2,1211,174.98,4.4,Unfurnished,1,3,14449.215524360034
+P01120,Kolkata,Mid-segment,Apartment,3,1907,80.31,3.2,Furnished,1,2,4211.326691137913
+P01121,Pune,Premium,Apartment,2,1410,163.58,4.8,Semi-Furnished,2,11,11601.418439716314
+P01122,Delhi,Mid-segment,Apartment,1,948,80.28,3.7,Semi-Furnished,1,7,8468.354430379746
+P01123,Kolkata,Mid-segment,Apartment,5,2500,140.87,3.6,Unfurnished,2,7,5634.8
+P01124,Mumbai,Mid-segment,Apartment,4,2053,310.55,9.6,Furnished,3,8,15126.643935703849
+P01125,Bengaluru,Premium,Apartment,2,1561,174.55,4.1,Unfurnished,1,6,11181.93465727098
+P01126,Hyderabad,Premium,Apartment,5,2309,255.09,3.5,Unfurnished,1,11,11047.639670853183
+P01127,Hyderabad,Mid-segment,Apartment,2,1241,53.3,2.9,Unfurnished,0,7,4294.923448831588
+P01128,Pune,Premium,Apartment,3,1734,225.1,2.7,Unfurnished,0,7,12981.54555940023
+P01129,Pune,Mid-segment,Independent House,4,2444,168.74,1.2,Furnished,3,7,6904.255319148936
+P01130,Ahmedabad,Affordable,Independent House,2,1589,69.23,3.2,Unfurnished,3,3,4356.828193832599
+P01131,Ahmedabad,Mid-segment,Apartment,3,1511,76.15,7.2,Unfurnished,0,3,5039.708802117803
+P01132,Hyderabad,Affordable,Apartment,3,2020,102.33,2.1,Furnished,2,3,5065.841584158416
+P01133,Delhi,Premium,Apartment,2,1639,224.01,0.3,Furnished,1,4,13667.480170835875
+P01134,Chennai,Premium,Apartment,3,1590,118.95,4.7,Unfurnished,1,3,7481.132075471698
+P01135,Ahmedabad,Affordable,Independent House,2,981,38.76,3.8,Furnished,2,4,3951.070336391437
+P01136,Bengaluru,Affordable,Apartment,3,1778,91.39,9.5,Unfurnished,1,12,5140.044994375703
+P01137,Bengaluru,Affordable,Apartment,2,1601,73.23,1.9,Semi-Furnished,1,5,4574.016239850093
+P01138,Bengaluru,Premium,Apartment,2,1681,220.69,1.0,Unfurnished,2,10,13128.494943486021
+P01139,Delhi,Affordable,Apartment,3,1642,87.52,2.8,Furnished,1,6,5330.085261875762
+P01140,Pune,Mid-segment,Villa,2,1708,160.24,2.4,Unfurnished,3,11,9381.733021077283
+P01141,Bengaluru,Mid-segment,Apartment,3,1411,115.35,0.7,Semi-Furnished,1,10,8175.053153791637
+P01142,Chennai,Premium,Apartment,3,1727,214.94,3.5,Unfurnished,0,11,12445.859872611465
+P01143,Kolkata,Affordable,Apartment,4,2099,70.31,2.3,Furnished,3,5,3349.6903287279656
+P01144,Chennai,Premium,Independent House,2,1606,179.15,8.4,Furnished,1,3,11155.043586550435
+P01145,Bengaluru,Affordable,Apartment,4,2391,130.85,3.6,Furnished,1,5,5472.605604349645
+P01146,Bengaluru,Mid-segment,Villa,3,1952,169.48,1.7,Furnished,1,9,8682.377049180328
+P01147,Chennai,Affordable,Independent House,2,1180,60.33,3.2,Unfurnished,0,9,5112.71186440678
+P01148,Chennai,Affordable,Apartment,4,2317,118.24,3.8,Furnished,1,9,5103.150625809236
+P01149,Hyderabad,Affordable,Independent House,3,1877,100.62,5.0,Furnished,1,12,5360.681939264784
+P01150,Kolkata,Premium,Apartment,3,1506,108.1,3.4,Unfurnished,1,4,7177.954847277557
+P01151,Delhi,Premium,Apartment,3,1439,147.06,12.1,Furnished,1,6,10219.596942321055
+P01152,Kolkata,Mid-segment,Apartment,3,1966,109.8,1.1,Furnished,2,7,5584.944048830112
+P01153,Delhi,Mid-segment,Apartment,5,2519,224.89,2.2,Semi-Furnished,2,3,8927.749106788408
+P01154,Delhi,Premium,Apartment,3,1572,246.32,1.7,Semi-Furnished,1,9,15669.211195928754
+P01155,Hyderabad,Premium,Apartment,4,2135,198.42,2.5,Unfurnished,3,2,9293.67681498829
+P01156,Delhi,Mid-segment,Apartment,3,1852,125.6,4.1,Semi-Furnished,2,11,6781.857451403887
+P01157,Delhi,Premium,Apartment,4,2156,302.25,3.9,Semi-Furnished,3,2,14019.016697588126
+P01158,Delhi,Premium,Apartment,5,2286,300.85,4.9,Semi-Furnished,2,3,13160.542432195976
+P01159,Bengaluru,Affordable,Apartment,2,1731,113.45,3.6,Unfurnished,1,3,6554.015020219526
+P01160,Chennai,Mid-segment,Apartment,2,1581,103.12,3.7,Semi-Furnished,1,11,6522.454142947501
+P01161,Delhi,Affordable,Independent House,3,1733,118.14,3.6,Unfurnished,2,11,6817.080207732256
+P01162,Pune,Affordable,Independent House,3,1740,100.19,2.3,Semi-Furnished,1,12,5758.045977011494
+P01163,Chennai,Premium,Apartment,3,1851,173.13,2.2,Semi-Furnished,2,11,9353.322528363047
+P01164,Mumbai,Affordable,Apartment,4,1978,205.76,1.7,Unfurnished,2,12,10402.42669362993
+P01165,Delhi,Mid-segment,Apartment,4,2225,175.69,5.1,Furnished,1,7,7896.179775280899
+P01166,Kolkata,Mid-segment,Villa,2,1184,69.89,0.4,Semi-Furnished,1,2,5902.871621621622
+P01167,Chennai,Premium,Apartment,3,1778,174.21,3.7,Furnished,3,6,9798.08773903262
+P01168,Hyderabad,Premium,Villa,2,1211,172.62,5.8,Unfurnished,0,4,14254.335260115608
+P01169,Chennai,Premium,Apartment,3,1600,170.49,6.8,Semi-Furnished,2,4,10655.625
+P01170,Delhi,Mid-segment,Apartment,1,1310,124.7,0.2,Semi-Furnished,3,9,9519.08396946565
+P01171,Bengaluru,Affordable,Villa,3,1800,153.49,2.4,Furnished,0,3,8527.222222222223
+P01172,Chennai,Mid-segment,Apartment,3,1825,115.43,1.8,Unfurnished,1,5,6324.931506849315
+P01173,Mumbai,Affordable,Villa,3,1448,251.33,2.2,Semi-Furnished,1,6,17357.044198895026
+P01174,Chennai,Affordable,Apartment,3,1689,70.2,7.8,Semi-Furnished,2,2,4156.305506216696
+P01175,Hyderabad,Mid-segment,Apartment,2,1488,123.59,1.8,Furnished,1,9,8305.779569892473
+P01176,Chennai,Premium,Apartment,1,1063,124.83,5.7,Semi-Furnished,0,10,11743.179680150517
+P01177,Bengaluru,Affordable,Apartment,2,1044,46.3,3.7,Semi-Furnished,1,8,4434.865900383142
+P01178,Bengaluru,Mid-segment,Apartment,5,2585,237.13,2.2,Unfurnished,1,2,9173.30754352031
+P01179,Mumbai,Premium,Apartment,4,2232,523.32,2.0,Semi-Furnished,1,10,23446.236559139787
+P01180,Mumbai,Mid-segment,Apartment,2,1628,219.97,4.0,Furnished,1,6,13511.67076167076
+P01181,Chennai,Affordable,Apartment,2,1299,64.62,3.1,Semi-Furnished,2,4,4974.59584295612
+P01182,Delhi,Mid-segment,Apartment,3,1409,113.7,0.6,Furnished,0,12,8069.552874378992
+P01183,Delhi,Mid-segment,Apartment,3,1621,157.77,1.4,Furnished,2,11,9732.880937692784
+P01184,Mumbai,Premium,Apartment,2,1223,243.84,4.1,Semi-Furnished,3,6,19937.857726901064
+P01185,Mumbai,Premium,Apartment,1,1155,286.31,1.1,Furnished,2,6,24788.74458874459
+P01186,Chennai,Premium,Independent House,2,948,116.67,6.3,Unfurnished,2,12,12306.962025316456
+P01187,Bengaluru,Affordable,Apartment,2,1334,84.66,0.8,Semi-Furnished,1,4,6346.326836581709
+P01188,Ahmedabad,Affordable,Apartment,2,1652,58.04,2.7,Furnished,1,6,3513.317191283293
+P01189,Delhi,Premium,Independent House,2,1411,208.43,5.2,Unfurnished,1,8,14771.793054571226
+P01190,Pune,Mid-segment,Apartment,3,1942,118.55,1.3,Semi-Furnished,1,5,6104.531410916581
+P01191,Bengaluru,Premium,Apartment,3,1511,177.43,1.0,Furnished,1,5,11742.554599602912
+P01192,Bengaluru,Premium,Villa,2,1138,167.01,4.5,Semi-Furnished,0,3,14675.746924428822
+P01193,Kolkata,Mid-segment,Apartment,3,2034,100.44,5.9,Unfurnished,1,4,4938.053097345132
+P01194,Ahmedabad,Mid-segment,Apartment,3,1807,96.64,2.8,Semi-Furnished,2,5,5348.090758162701
+P01195,Kolkata,Mid-segment,Independent House,4,2188,125.18,2.3,Semi-Furnished,1,11,5721.206581352833
+P01196,Mumbai,Mid-segment,Independent House,5,2360,412.57,0.8,Semi-Furnished,1,5,17481.77966101695
+P01197,Mumbai,Mid-segment,Apartment,2,1427,187.35,3.4,Semi-Furnished,0,3,13128.941836019621
+P01198,Pune,Premium,Apartment,4,1975,264.96,0.5,Furnished,1,11,13415.696202531644
+P01199,Mumbai,Premium,Villa,3,1992,493.57,7.9,Semi-Furnished,1,5,24777.61044176707
+P01200,Chennai,Affordable,Apartment,3,2254,110.79,2.9,Unfurnished,1,12,4915.261756876664
+P01201,Hyderabad,Affordable,Apartment,2,1492,70.96,1.5,Unfurnished,1,3,4756.032171581769
+P01202,Hyderabad,Affordable,Apartment,2,1302,67.01,2.0,Furnished,2,2,5146.697388632873
+P01203,Chennai,Affordable,Apartment,1,599,26.0,3.6,Semi-Furnished,3,12,4340.567612687813
+P01204,Pune,Mid-segment,Apartment,5,2264,173.4,2.2,Furnished,1,3,7659.010600706713
+P01205,Delhi,Affordable,Apartment,3,2054,146.5,3.2,Semi-Furnished,1,2,7132.424537487828
+P01206,Delhi,Mid-segment,Apartment,2,1235,126.86,1.3,Semi-Furnished,2,9,10272.064777327936
+P01207,Pune,Premium,Apartment,3,1727,174.34,6.9,Semi-Furnished,2,5,10094.962362478285
+P01208,Hyderabad,Premium,Independent House,1,1141,125.71,2.0,Unfurnished,3,7,11017.528483786153
+P01209,Mumbai,Premium,Apartment,2,1662,540.04,0.3,Semi-Furnished,0,6,32493.38146811071
+P01210,Bengaluru,Premium,Apartment,3,1756,187.04,2.4,Semi-Furnished,1,5,10651.480637813213
+P01211,Chennai,Mid-segment,Apartment,3,1721,133.59,1.7,Unfurnished,0,7,7762.347472399768
+P01212,Chennai,Affordable,Apartment,4,2182,99.82,6.6,Semi-Furnished,2,4,4574.702108157653
+P01213,Hyderabad,Affordable,Independent House,3,1683,90.19,1.5,Unfurnished,0,4,5358.882947118242
+P01214,Bengaluru,Mid-segment,Independent House,3,1692,151.1,2.2,Unfurnished,2,4,8930.260047281325
+P01215,Mumbai,Premium,Apartment,4,2240,472.62,3.7,Semi-Furnished,0,3,21099.10714285714
+P01216,Hyderabad,Affordable,Apartment,1,1061,49.79,4.9,Semi-Furnished,2,7,4692.742695570217
+P01217,Bengaluru,Mid-segment,Apartment,3,2152,163.78,8.2,Semi-Furnished,1,8,7610.594795539034
+P01218,Hyderabad,Premium,Apartment,3,1865,255.76,1.6,Unfurnished,1,2,13713.672922252012
+P01219,Pune,Mid-segment,Apartment,2,1606,115.85,7.6,Furnished,1,7,7213.574097135741
+P01220,Delhi,Mid-segment,Apartment,2,1228,104.19,6.4,Unfurnished,2,10,8484.527687296417
+P01221,Delhi,Mid-segment,Apartment,2,1499,147.11,1.7,Semi-Furnished,1,2,9813.875917278187
+P01222,Mumbai,Affordable,Apartment,2,1287,177.14,1.5,Unfurnished,1,5,13763.791763791764
+P01223,Kolkata,Affordable,Apartment,3,1857,56.7,4.3,Semi-Furnished,2,12,3053.3117932148625
+P01224,Pune,Mid-segment,Apartment,2,1527,101.56,3.2,Unfurnished,3,6,6650.949574328749
+P01225,Mumbai,Premium,Apartment,3,1798,311.62,4.3,Furnished,2,2,17331.479421579534
+P01226,Kolkata,Affordable,Apartment,2,1819,67.08,2.5,Semi-Furnished,2,7,3687.7405167674547
+P01227,Bengaluru,Mid-segment,Apartment,1,1273,109.4,3.4,Unfurnished,1,6,8593.87274155538
+P01228,Hyderabad,Premium,Apartment,2,1610,136.24,2.9,Semi-Furnished,2,4,8462.111801242236
+P01229,Ahmedabad,Mid-segment,Apartment,2,1540,92.07,4.3,Semi-Furnished,1,2,5978.571428571428
+P01230,Delhi,Mid-segment,Apartment,5,2850,239.06,1.5,Unfurnished,3,11,8388.070175438597
+P01231,Mumbai,Mid-segment,Villa,2,1166,207.52,3.6,Unfurnished,2,10,17797.598627787305
+P01232,Hyderabad,Premium,Independent House,2,1643,168.61,8.1,Furnished,1,9,10262.325015216069
+P01233,Mumbai,Mid-segment,Apartment,2,1241,201.51,7.8,Semi-Furnished,0,2,16237.71152296535
+P01234,Pune,Premium,Apartment,2,1314,124.23,3.9,Furnished,2,11,9454.33789954338
+P01235,Mumbai,Premium,Villa,3,1885,606.13,1.5,Furnished,2,7,32155.437665782494
+P01236,Delhi,Premium,Apartment,4,2380,322.16,10.8,Semi-Furnished,2,7,13536.134453781515
+P01237,Mumbai,Affordable,Apartment,2,1214,135.39,4.3,Furnished,3,11,11152.388797364085
+P01238,Bengaluru,Mid-segment,Apartment,3,1703,133.94,10.1,Semi-Furnished,1,6,7864.944216089254
+P01239,Mumbai,Mid-segment,Apartment,3,1807,285.96,4.4,Semi-Furnished,1,4,15825.124515771995
+P01240,Delhi,Mid-segment,Apartment,4,2138,183.2,0.2,Unfurnished,1,4,8568.755846585595
+P01241,Kolkata,Affordable,Apartment,3,1935,75.59,10.7,Semi-Furnished,0,12,3906.4599483204133
+P01242,Bengaluru,Mid-segment,Apartment,2,1994,144.25,5.8,Furnished,1,7,7234.20260782347
+P01243,Bengaluru,Affordable,Apartment,3,1861,101.46,3.3,Unfurnished,2,8,5451.907576571735
+P01244,Delhi,Mid-segment,Apartment,4,2045,218.09,0.6,Unfurnished,0,8,10664.547677261613
+P01245,Bengaluru,Premium,Apartment,3,1570,164.92,6.3,Semi-Furnished,2,4,10504.458598726114
+P01246,Mumbai,Mid-segment,Apartment,5,2495,375.68,4.4,Unfurnished,2,6,15057.314629258517
+P01247,Pune,Mid-segment,Apartment,4,2010,117.33,12.8,Semi-Furnished,0,12,5837.313432835821
+P01248,Mumbai,Affordable,Apartment,2,1489,190.3,9.4,Semi-Furnished,2,3,12780.389523169913
+P01249,Kolkata,Affordable,Apartment,4,2247,93.22,9.9,Semi-Furnished,2,12,4148.642634623943
+P01250,Ahmedabad,Mid-segment,Villa,3,1711,110.22,3.8,Furnished,1,5,6441.846873173583
+P01251,Delhi,Affordable,Apartment,3,2127,138.29,3.7,Semi-Furnished,1,5,6501.645510108134
+P01252,Delhi,Mid-segment,Apartment,3,1665,141.61,4.4,Semi-Furnished,1,2,8505.105105105105
+P01253,Delhi,Mid-segment,Apartment,4,2150,189.11,1.9,Unfurnished,2,9,8795.813953488372
+P01254,Pune,Mid-segment,Villa,3,1899,167.66,3.4,Furnished,1,5,8828.85729331227
+P01255,Delhi,Premium,Villa,3,1942,325.9,2.9,Furnished,1,7,16781.668383110195
+P01256,Kolkata,Affordable,Independent House,1,1247,37.09,7.5,Semi-Furnished,3,8,2974.3384121892545
+P01257,Chennai,Premium,Apartment,3,1863,182.0,8.5,Furnished,2,8,9769.189479334407
+P01258,Chennai,Mid-segment,Apartment,4,2349,142.8,5.3,Unfurnished,2,12,6079.182630906769
+P01259,Hyderabad,Mid-segment,Apartment,3,1677,116.5,1.6,Unfurnished,3,8,6946.929039952296
+P01260,Ahmedabad,Premium,Apartment,1,1186,87.31,11.2,Unfurnished,0,3,7361.720067453625
+P01261,Delhi,Premium,Apartment,4,2324,275.37,6.2,Unfurnished,1,9,11848.967297762478
+P01262,Bengaluru,Mid-segment,Apartment,4,2427,209.18,4.2,Furnished,2,2,8618.871034198599
+P01263,Bengaluru,Premium,Apartment,3,1506,193.72,5.0,Furnished,1,11,12863.213811420983
+P01264,Ahmedabad,Mid-segment,Independent House,1,876,63.09,0.9,Semi-Furnished,0,5,7202.054794520548
+P01265,Hyderabad,Mid-segment,Apartment,3,1930,126.76,2.9,Unfurnished,2,9,6567.875647668394
+P01266,Chennai,Mid-segment,Apartment,1,579,34.54,7.9,Semi-Furnished,0,3,5965.457685664939
+P01267,Mumbai,Premium,Apartment,2,1494,389.48,0.9,Furnished,1,6,26069.611780455154
+P01268,Ahmedabad,Affordable,Independent House,3,1970,66.7,0.8,Semi-Furnished,1,9,3385.786802030457
+P01269,Hyderabad,Affordable,Independent House,4,2072,121.96,6.3,Furnished,2,8,5886.1003861003865
+P01270,Hyderabad,Premium,Apartment,2,1337,132.72,4.7,Semi-Furnished,1,2,9926.701570680629
+P01271,Ahmedabad,Affordable,Independent House,4,1987,111.39,0.9,Furnished,0,2,5605.938600905888
+P01272,Bengaluru,Mid-segment,Independent House,4,2081,162.83,2.7,Semi-Furnished,2,12,7824.603555982701
+P01273,Bengaluru,Mid-segment,Villa,1,946,81.78,4.2,Semi-Furnished,3,7,8644.820295983087
+P01274,Hyderabad,Affordable,Independent House,2,1294,67.54,3.8,Unfurnished,1,11,5219.474497681608
+P01275,Delhi,Affordable,Apartment,3,1665,106.33,4.4,Unfurnished,0,2,6386.186186186186
+P01276,Bengaluru,Affordable,Villa,3,1744,130.46,2.5,Furnished,1,7,7480.504587155963
+P01277,Mumbai,Mid-segment,Apartment,2,1362,201.89,4.0,Unfurnished,1,8,14823.054331864905
+P01278,Delhi,Mid-segment,Villa,3,2109,199.43,5.3,Unfurnished,1,12,9456.140350877193
+P01279,Kolkata,Mid-segment,Apartment,3,1723,67.96,5.0,Semi-Furnished,1,9,3944.2832269297733
+P01280,Hyderabad,Premium,Villa,3,1849,235.17,2.6,Unfurnished,1,8,12718.766901027582
+P01281,Bengaluru,Mid-segment,Independent House,3,1692,117.56,5.6,Unfurnished,1,5,6947.9905437352245
+P01282,Bengaluru,Premium,Apartment,2,1310,142.79,1.5,Furnished,1,12,10900.0
+P01283,Bengaluru,Mid-segment,Independent House,2,1120,100.84,2.0,Semi-Furnished,2,5,9003.57142857143
+P01284,Pune,Premium,Apartment,2,1143,119.1,6.3,Semi-Furnished,1,5,10419.947506561679
+P01285,Ahmedabad,Premium,Apartment,4,1965,180.84,5.6,Semi-Furnished,1,9,9203.053435114503
+P01286,Ahmedabad,Mid-segment,Apartment,4,2201,125.44,2.8,Unfurnished,1,12,5699.22762380736
+P01287,Bengaluru,Mid-segment,Villa,4,2353,297.35,1.9,Semi-Furnished,2,11,12637.059073523164
+P01288,Bengaluru,Mid-segment,Apartment,2,1106,93.03,2.1,Semi-Furnished,0,3,8411.39240506329
+P01289,Bengaluru,Premium,Apartment,3,1697,201.35,5.1,Unfurnished,1,10,11865.055981143194
+P01290,Hyderabad,Mid-segment,Apartment,2,1178,95.0,4.5,Unfurnished,2,5,8064.5161290322585
+P01291,Bengaluru,Mid-segment,Apartment,2,1365,96.73,1.8,Semi-Furnished,2,4,7086.446886446886
+P01292,Pune,Affordable,Apartment,2,1593,69.68,5.5,Unfurnished,2,12,4374.13684871312
+P01293,Hyderabad,Mid-segment,Independent House,4,2094,139.56,2.7,Semi-Furnished,1,12,6664.756446991404
+P01294,Bengaluru,Mid-segment,Apartment,2,1402,130.77,1.5,Semi-Furnished,1,6,9327.389443651928
+P01295,Bengaluru,Mid-segment,Villa,3,2037,179.49,2.3,Semi-Furnished,1,2,8811.487481590575
+P01296,Bengaluru,Affordable,Apartment,5,2628,161.11,3.6,Unfurnished,1,4,6130.517503805176
+P01297,Delhi,Affordable,Independent House,3,1661,114.46,5.4,Semi-Furnished,1,7,6891.029500301023
+P01298,Mumbai,Mid-segment,Apartment,1,1057,158.13,5.2,Semi-Furnished,1,2,14960.264900662252
+P01299,Chennai,Mid-segment,Apartment,4,2029,144.47,3.1,Semi-Furnished,0,4,7120.256283883687
+P01300,Bengaluru,Premium,Apartment,3,1861,266.53,3.9,Unfurnished,3,3,14321.869962385812
+P01301,Mumbai,Affordable,Apartment,3,1878,194.91,2.9,Furnished,0,12,10378.594249201278
+P01302,Hyderabad,Mid-segment,Apartment,3,1558,110.96,1.8,Furnished,1,5,7121.951219512195
+P01303,Chennai,Mid-segment,Villa,4,2200,166.86,3.2,Unfurnished,3,6,7584.545454545455
+P01304,Mumbai,Affordable,Apartment,3,1770,176.47,0.6,Unfurnished,2,6,9970.056497175141
+P01305,Chennai,Affordable,Apartment,3,1883,100.38,8.6,Semi-Furnished,1,2,5330.855018587361
+P01306,Ahmedabad,Premium,Apartment,3,1931,137.77,3.8,Semi-Furnished,2,7,7134.645261522528
+P01307,Hyderabad,Premium,Independent House,1,1111,128.78,4.6,Semi-Furnished,0,12,11591.359135913592
+P01308,Pune,Premium,Apartment,4,2118,256.46,1.9,Semi-Furnished,2,10,12108.59301227573
+P01309,Delhi,Mid-segment,Apartment,2,1569,152.17,3.8,Semi-Furnished,1,4,9698.534098151687
+P01310,Ahmedabad,Premium,Apartment,2,1262,79.91,4.3,Unfurnished,3,2,6332.012678288431
+P01311,Bengaluru,Affordable,Apartment,2,1186,73.73,2.8,Furnished,1,10,6216.6947723440135
+P01312,Ahmedabad,Affordable,Apartment,2,867,31.61,2.9,Unfurnished,2,11,3645.9054209919263
+P01313,Hyderabad,Mid-segment,Apartment,2,1398,86.87,1.1,Furnished,1,12,6213.876967095851
+P01314,Delhi,Mid-segment,Apartment,3,1650,127.87,10.5,Unfurnished,1,8,7749.69696969697
+P01315,Delhi,Mid-segment,Apartment,2,1478,152.56,1.9,Furnished,1,7,10322.056833558863
+P01316,Pune,Premium,Apartment,2,1075,123.25,2.1,Furnished,2,10,11465.116279069767
+P01317,Hyderabad,Affordable,Apartment,4,2060,85.11,9.0,Furnished,1,9,4131.553398058252
+P01318,Delhi,Premium,Independent House,5,2630,335.03,4.8,Furnished,3,10,12738.783269961976
+P01319,Chennai,Premium,Apartment,3,1615,133.34,5.4,Semi-Furnished,1,5,8256.346749226006
+P01320,Kolkata,Mid-segment,Apartment,2,1480,83.66,1.0,Semi-Furnished,2,11,5652.7027027027025
+P01321,Hyderabad,Premium,Apartment,1,935,76.08,3.8,Unfurnished,2,2,8136.898395721925
+P01322,Bengaluru,Mid-segment,Apartment,1,1024,85.04,1.0,Semi-Furnished,1,3,8304.6875
+P01323,Delhi,Affordable,Independent House,2,1511,147.84,1.6,Semi-Furnished,2,9,9784.248841826606
+P01324,Chennai,Affordable,Apartment,4,2332,108.25,11.5,Semi-Furnished,2,8,4641.938250428817
+P01325,Bengaluru,Mid-segment,Apartment,3,1806,165.69,1.4,Unfurnished,2,8,9174.418604651162
+P01326,Kolkata,Affordable,Apartment,2,1272,36.06,5.3,Furnished,1,11,2834.9056603773583
+P01327,Bengaluru,Mid-segment,Apartment,5,2472,177.57,1.5,Semi-Furnished,2,11,7183.252427184466
+P01328,Hyderabad,Affordable,Independent House,3,1898,112.27,1.7,Furnished,1,9,5915.173867228662
+P01329,Mumbai,Mid-segment,Apartment,2,1236,162.76,16.2,Furnished,0,3,13168.284789644013
+P01330,Mumbai,Mid-segment,Apartment,3,1760,291.14,3.1,Semi-Furnished,1,3,16542.045454545456
+P01331,Chennai,Affordable,Villa,2,1344,88.45,0.9,Furnished,2,3,6581.101190476191
+P01332,Hyderabad,Mid-segment,Villa,4,2152,229.05,5.4,Furnished,3,8,10643.587360594796
+P01333,Hyderabad,Premium,Apartment,2,1238,105.49,7.6,Unfurnished,0,9,8521.001615508885
+P01334,Ahmedabad,Mid-segment,Apartment,3,1475,74.01,5.8,Furnished,1,10,5017.627118644068
+P01335,Ahmedabad,Mid-segment,Apartment,2,1499,69.16,2.9,Semi-Furnished,1,3,4613.742494996664
+P01336,Kolkata,Mid-segment,Villa,4,2334,162.88,3.0,Semi-Furnished,1,5,6978.577549271637
+P01337,Mumbai,Mid-segment,Villa,3,1485,293.49,2.2,Unfurnished,2,5,19763.636363636364
+P01338,Hyderabad,Affordable,Apartment,3,1853,80.1,1.2,Unfurnished,2,8,4322.719913653535
+P01339,Kolkata,Mid-segment,Villa,2,1594,95.38,4.2,Furnished,2,2,5983.688833124216
+P01340,Bengaluru,Mid-segment,Apartment,4,2271,208.42,2.8,Unfurnished,2,11,9177.45486569793
+P01341,Delhi,Mid-segment,Apartment,3,1719,183.4,1.0,Semi-Furnished,0,2,10668.993600930773
+P01342,Chennai,Affordable,Apartment,2,1250,49.27,3.2,Semi-Furnished,1,7,3941.6
+P01343,Hyderabad,Premium,Independent House,4,2184,242.72,1.9,Semi-Furnished,1,12,11113.553113553113
+P01344,Hyderabad,Premium,Apartment,1,1072,126.77,4.1,Unfurnished,3,4,11825.559701492537
+P01345,Ahmedabad,Mid-segment,Apartment,2,1426,72.14,3.8,Semi-Furnished,2,9,5058.90603085554
+P01346,Pune,Mid-segment,Apartment,3,1759,123.68,2.5,Semi-Furnished,0,8,7031.267765776009
+P01347,Bengaluru,Affordable,Villa,2,1226,100.05,3.3,Furnished,1,11,8160.68515497553
+P01348,Bengaluru,Mid-segment,Villa,3,1862,158.41,3.5,Semi-Furnished,1,8,8507.518796992481
+P01349,Bengaluru,Affordable,Apartment,2,1490,70.73,6.3,Unfurnished,3,11,4746.979865771812
+P01350,Delhi,Mid-segment,Apartment,2,1444,119.45,3.2,Semi-Furnished,0,6,8272.160664819945
+P01351,Chennai,Premium,Independent House,1,1049,136.9,2.2,Unfurnished,1,3,13050.524308865586
+P01352,Kolkata,Premium,Villa,2,1695,183.11,2.7,Furnished,1,9,10802.949852507374
+P01353,Mumbai,Premium,Apartment,5,2444,567.12,10.0,Unfurnished,2,12,23204.582651391163
+P01354,Mumbai,Mid-segment,Apartment,3,2008,312.98,1.6,Unfurnished,2,6,15586.653386454183
+P01355,Kolkata,Mid-segment,Independent House,3,1665,102.72,2.8,Semi-Furnished,1,11,6169.369369369369
+P01356,Delhi,Mid-segment,Independent House,2,1599,151.26,2.8,Furnished,2,11,9459.662288930582
+P01357,Hyderabad,Mid-segment,Apartment,3,2000,134.09,2.9,Semi-Furnished,0,9,6704.5
+P01358,Bengaluru,Mid-segment,Apartment,2,1360,128.48,1.2,Furnished,2,10,9447.05882352941
+P01359,Pune,Mid-segment,Apartment,2,1692,139.86,2.7,Semi-Furnished,1,8,8265.957446808512
+P01360,Mumbai,Mid-segment,Villa,3,1870,348.89,2.1,Unfurnished,1,10,18657.219251336897
+P01361,Pune,Mid-segment,Apartment,3,1641,108.07,4.0,Semi-Furnished,1,5,6585.6185252894575
+P01362,Bengaluru,Mid-segment,Apartment,4,2106,180.26,6.9,Furnished,2,7,8559.354226020892
+P01363,Pune,Mid-segment,Apartment,4,2363,189.06,4.3,Semi-Furnished,1,2,8000.846381718155
+P01364,Delhi,Mid-segment,Independent House,4,2327,209.74,3.6,Semi-Furnished,1,4,9013.321873657069
+P01365,Bengaluru,Mid-segment,Independent House,2,1230,94.49,4.6,Semi-Furnished,0,8,7682.113821138211
+P01366,Hyderabad,Mid-segment,Independent House,2,1386,111.48,3.8,Furnished,1,9,8043.290043290043
+P01367,Mumbai,Mid-segment,Apartment,2,1445,170.76,3.3,Unfurnished,2,2,11817.301038062284
+P01368,Delhi,Mid-segment,Villa,4,2084,172.4,6.1,Furnished,1,2,8272.552783109404
+P01369,Mumbai,Premium,Villa,4,2571,724.69,2.6,Semi-Furnished,1,2,28187.086736678335
+P01370,Bengaluru,Mid-segment,Apartment,4,2210,188.46,1.2,Semi-Furnished,2,7,8527.601809954751
+P01371,Delhi,Affordable,Apartment,2,1399,74.73,2.1,Furnished,1,5,5341.672623302359
+P01372,Ahmedabad,Premium,Independent House,4,2372,232.85,1.9,Semi-Furnished,2,2,9816.610455311973
+P01373,Bengaluru,Affordable,Apartment,3,1728,94.14,11.8,Semi-Furnished,1,10,5447.916666666667
+P01374,Chennai,Premium,Apartment,4,2341,208.92,7.2,Semi-Furnished,3,7,8924.39128577531
+P01375,Ahmedabad,Mid-segment,Apartment,3,1506,95.55,3.6,Unfurnished,2,2,6344.621513944223
+P01376,Delhi,Mid-segment,Villa,2,1333,164.71,1.9,Semi-Furnished,1,9,12356.339084771193
+P01377,Pune,Premium,Apartment,1,1208,135.89,6.1,Semi-Furnished,1,12,11249.172185430461
+P01378,Kolkata,Affordable,Villa,5,2817,102.84,3.5,Unfurnished,2,6,3650.692225772098
+P01379,Pune,Mid-segment,Apartment,3,1659,92.98,2.6,Unfurnished,2,12,5604.5810729355035
+P01380,Bengaluru,Affordable,Villa,2,1259,95.5,3.5,Furnished,1,6,7585.385226370135
+P01381,Bengaluru,Mid-segment,Apartment,2,1506,143.61,2.7,Unfurnished,1,2,9535.856573705181
+P01382,Delhi,Affordable,Villa,2,1304,89.77,4.5,Unfurnished,1,3,6884.20245398773
+P01383,Hyderabad,Affordable,Villa,5,2504,157.18,1.1,Furnished,2,2,6277.156549520767
+P01384,Ahmedabad,Mid-segment,Apartment,1,1179,51.22,4.5,Semi-Furnished,2,5,4344.359626802375
+P01385,Ahmedabad,Premium,Apartment,2,1318,95.2,2.7,Furnished,1,6,7223.065250379363
+P01386,Delhi,Mid-segment,Villa,4,1836,192.12,6.2,Semi-Furnished,1,6,10464.052287581699
+P01387,Pune,Mid-segment,Apartment,3,1569,94.36,7.3,Unfurnished,2,7,6014.02166985341
+P01388,Mumbai,Affordable,Apartment,2,1412,116.86,8.3,Semi-Furnished,3,11,8276.203966005665
+P01389,Kolkata,Mid-segment,Apartment,1,713,27.04,12.4,Semi-Furnished,1,2,3792.426367461431
+P01390,Delhi,Mid-segment,Independent House,2,1359,94.09,8.1,Furnished,1,11,6923.473142016188
+P01391,Ahmedabad,Premium,Apartment,2,1173,92.15,6.0,Semi-Furnished,1,4,7855.924978687127
+P01392,Kolkata,Mid-segment,Apartment,1,1309,72.72,1.2,Unfurnished,2,12,5555.3857906799085
+P01393,Delhi,Affordable,Independent House,2,1778,140.98,0.3,Furnished,1,3,7929.133858267715
+P01394,Delhi,Premium,Apartment,3,1610,177.64,6.6,Semi-Furnished,1,3,11033.540372670808
+P01395,Kolkata,Affordable,Apartment,4,2214,92.61,1.6,Semi-Furnished,2,3,4182.926829268293
+P01396,Delhi,Affordable,Apartment,4,2007,125.25,18.0,Unfurnished,1,5,6240.657698056802
+P01397,Hyderabad,Premium,Apartment,2,1357,140.96,0.8,Unfurnished,1,12,10387.61974944731
+P01398,Kolkata,Premium,Apartment,2,1717,117.82,5.9,Semi-Furnished,1,7,6861.968549796156
+P01399,Hyderabad,Mid-segment,Villa,5,2471,180.82,3.8,Semi-Furnished,1,3,7317.685147713476
+P01400,Bengaluru,Mid-segment,Apartment,4,2121,182.79,0.9,Semi-Furnished,1,9,8618.104667609618
+P01401,Bengaluru,Premium,Villa,3,1630,301.2,3.8,Semi-Furnished,1,7,18478.527607361964
+P01402,Delhi,Affordable,Apartment,2,1605,120.57,1.8,Semi-Furnished,0,9,7512.14953271028
+P01403,Ahmedabad,Mid-segment,Apartment,2,855,42.26,3.1,Semi-Furnished,0,10,4942.690058479532
+P01404,Bengaluru,Affordable,Apartment,3,1715,102.54,3.1,Unfurnished,2,10,5979.008746355685
+P01405,Mumbai,Affordable,Apartment,3,1782,174.37,1.8,Furnished,2,3,9785.072951739618
+P01406,Mumbai,Affordable,Villa,1,918,133.42,2.5,Furnished,0,7,14533.769063180825
+P01407,Ahmedabad,Mid-segment,Apartment,5,2697,133.74,1.7,Unfurnished,2,8,4958.843159065628
+P01408,Delhi,Mid-segment,Apartment,3,1994,198.21,0.6,Furnished,0,8,9940.320962888665
+P01409,Kolkata,Mid-segment,Apartment,3,1550,100.91,3.6,Unfurnished,2,12,6510.322580645161
+P01410,Pune,Premium,Villa,2,1766,208.64,8.1,Semi-Furnished,2,12,11814.269535673839
+P01411,Kolkata,Mid-segment,Apartment,4,1928,135.0,1.8,Unfurnished,2,10,7002.074688796681
+P01412,Ahmedabad,Premium,Villa,3,2009,202.33,10.9,Semi-Furnished,2,4,10071.17969138875
+P01413,Kolkata,Mid-segment,Apartment,2,1435,58.92,12.3,Unfurnished,1,7,4105.923344947735
+P01414,Ahmedabad,Premium,Apartment,3,1704,121.84,2.3,Unfurnished,1,10,7150.234741784037
+P01415,Delhi,Mid-segment,Villa,3,1720,240.24,2.8,Semi-Furnished,1,4,13967.441860465116
+P01416,Chennai,Mid-segment,Apartment,4,2164,148.98,2.4,Semi-Furnished,1,9,6884.473197781885
+P01417,Hyderabad,Mid-segment,Apartment,2,1445,90.18,1.3,Furnished,2,4,6240.83044982699
+P01418,Hyderabad,Affordable,Independent House,4,2014,98.24,2.8,Semi-Furnished,1,3,4877.85501489573
+P01419,Kolkata,Premium,Apartment,3,1750,136.93,2.6,Unfurnished,1,4,7824.571428571428
+P01420,Ahmedabad,Affordable,Apartment,2,1279,46.92,3.5,Semi-Furnished,1,12,3668.4910086004693
+P01421,Pune,Affordable,Apartment,2,1203,61.34,3.7,Unfurnished,2,12,5098.919368246052
+P01422,Hyderabad,Mid-segment,Apartment,2,1271,103.22,1.2,Semi-Furnished,1,11,8121.164437450826
+P01423,Bengaluru,Mid-segment,Villa,2,1215,98.59,5.1,Semi-Furnished,1,4,8114.40329218107
+P01424,Bengaluru,Mid-segment,Apartment,3,1719,144.45,2.8,Unfurnished,2,10,8403.141361256543
+P01425,Bengaluru,Premium,Independent House,3,1864,270.21,1.4,Furnished,0,4,14496.24463519313
+P01426,Bengaluru,Mid-segment,Apartment,2,1431,104.93,2.7,Semi-Furnished,2,3,7332.6345213137665
+P01427,Delhi,Premium,Independent House,5,2886,480.65,3.8,Semi-Furnished,1,4,16654.539154539154
+P01428,Delhi,Affordable,Villa,2,1034,62.79,9.1,Furnished,1,3,6072.533849129593
+P01429,Chennai,Affordable,Independent House,3,1870,65.97,8.2,Furnished,3,9,3527.807486631016
+P01430,Bengaluru,Affordable,Apartment,4,2171,125.21,2.2,Semi-Furnished,1,9,5767.388300322432
+P01431,Ahmedabad,Mid-segment,Apartment,4,2309,115.81,2.9,Furnished,1,2,5015.591165006496
+P01432,Pune,Mid-segment,Apartment,3,1912,117.62,1.7,Unfurnished,1,3,6151.673640167364
+P01433,Delhi,Affordable,Apartment,3,1762,85.7,4.2,Semi-Furnished,3,7,4863.791146424518
+P01434,Delhi,Mid-segment,Apartment,2,1439,150.65,2.3,Furnished,2,3,10469.07574704656
+P01435,Mumbai,Premium,Villa,1,904,274.51,2.8,Semi-Furnished,0,11,30366.150442477876
+P01436,Ahmedabad,Mid-segment,Apartment,3,1894,91.01,6.7,Furnished,1,6,4805.1742344244985
+P01437,Mumbai,Mid-segment,Villa,2,1091,276.3,1.2,Unfurnished,1,6,25325.38955087076
+P01438,Hyderabad,Mid-segment,Apartment,2,1542,100.89,8.2,Semi-Furnished,2,2,6542.801556420233
+P01439,Ahmedabad,Premium,Independent House,2,1406,150.91,4.5,Furnished,1,9,10733.285917496443
+P01440,Ahmedabad,Mid-segment,Apartment,4,2087,85.88,7.9,Semi-Furnished,0,9,4114.997604216579
+P01441,Mumbai,Mid-segment,Apartment,4,2130,247.91,5.6,Semi-Furnished,1,10,11638.967136150235
+P01442,Delhi,Premium,Villa,4,2143,364.87,6.3,Semi-Furnished,2,7,17026.13159122725
+P01443,Delhi,Premium,Villa,3,2011,356.0,3.4,Furnished,1,4,17702.635504724018
+P01444,Delhi,Mid-segment,Villa,2,1960,264.84,1.4,Furnished,0,2,13512.24489795918
+P01445,Mumbai,Affordable,Independent House,1,1237,125.64,2.0,Semi-Furnished,3,5,10156.831042845593
+P01446,Hyderabad,Mid-segment,Apartment,3,1694,123.01,1.7,Semi-Furnished,1,7,7261.5112160566705
+P01447,Kolkata,Mid-segment,Villa,3,1897,140.82,0.5,Semi-Furnished,1,3,7423.299947285187
+P01448,Hyderabad,Affordable,Apartment,2,1524,71.13,6.7,Semi-Furnished,1,2,4667.322834645669
+P01449,Pune,Mid-segment,Apartment,3,1633,105.62,3.1,Furnished,1,4,6467.850581751378
+P01450,Mumbai,Affordable,Apartment,3,1576,188.76,1.6,Semi-Furnished,1,2,11977.157360406092
+P01451,Chennai,Mid-segment,Apartment,2,1399,77.52,12.0,Furnished,0,2,5541.100786275912
+P01452,Pune,Mid-segment,Apartment,2,1547,95.41,15.5,Semi-Furnished,0,7,6167.420814479638
+P01453,Kolkata,Premium,Villa,2,1136,102.22,1.0,Semi-Furnished,1,10,8998.239436619719
+P01454,Ahmedabad,Premium,Apartment,3,1667,119.78,2.8,Furnished,2,7,7185.362927414517
+P01455,Bengaluru,Affordable,Independent House,5,2647,161.68,2.7,Semi-Furnished,1,3,6108.046845485455
+P01456,Delhi,Affordable,Apartment,3,1797,111.78,1.5,Furnished,2,5,6220.367278797997
+P01457,Mumbai,Affordable,Apartment,3,2031,181.17,6.6,Semi-Furnished,1,2,8920.236336779912
+P01458,Bengaluru,Affordable,Apartment,4,1930,98.8,0.5,Furnished,0,8,5119.170984455958
+P01459,Ahmedabad,Premium,Apartment,2,1810,166.15,10.0,Semi-Furnished,1,4,9179.558011049723
+P01460,Bengaluru,Affordable,Apartment,3,1529,80.71,3.5,Semi-Furnished,1,6,5278.613472858076
+P01461,Chennai,Mid-segment,Villa,3,1445,117.49,11.4,Furnished,2,11,8130.7958477508655
+P01462,Hyderabad,Affordable,Apartment,3,1780,62.69,3.3,Semi-Furnished,1,8,3521.9101123595506
+P01463,Mumbai,Premium,Apartment,1,837,218.76,2.7,Unfurnished,2,10,26136.200716845877
+P01464,Bengaluru,Mid-segment,Villa,4,2163,207.07,7.0,Unfurnished,2,5,9573.277854831253
+P01465,Pune,Affordable,Apartment,5,2537,110.54,11.3,Furnished,1,12,4357.114702404415
+P01466,Pune,Affordable,Villa,1,997,55.67,10.1,Furnished,3,9,5583.751253761284
+P01467,Bengaluru,Mid-segment,Villa,2,1267,150.87,0.7,Semi-Furnished,1,7,11907.65588003157
+P01468,Mumbai,Mid-segment,Apartment,2,1484,130.59,8.4,Unfurnished,0,8,8799.865229110512
+P01469,Chennai,Mid-segment,Apartment,4,2116,123.94,2.5,Semi-Furnished,1,8,5857.277882797732
+P01470,Mumbai,Affordable,Apartment,3,1978,203.55,3.0,Semi-Furnished,2,3,10290.697674418605
+P01471,Ahmedabad,Mid-segment,Apartment,2,1379,69.23,2.5,Unfurnished,2,4,5020.3045685279185
+P01472,Mumbai,Mid-segment,Apartment,4,2006,408.58,2.0,Furnished,3,9,20367.8963110668
+P01473,Delhi,Mid-segment,Independent House,2,1123,102.58,2.8,Semi-Furnished,2,6,9134.461264470168
+P01474,Hyderabad,Mid-segment,Apartment,3,1761,131.93,1.5,Semi-Furnished,1,10,7491.766042021579
+P01475,Hyderabad,Mid-segment,Villa,2,1194,108.43,8.5,Semi-Furnished,2,7,9081.239530988274
+P01476,Hyderabad,Mid-segment,Apartment,3,1561,98.3,5.6,Unfurnished,3,2,6297.245355541319
+P01477,Bengaluru,Affordable,Apartment,3,1880,97.04,4.0,Semi-Furnished,2,9,5161.702127659574
+P01478,Ahmedabad,Affordable,Apartment,2,1108,34.41,2.5,Semi-Furnished,1,8,3105.595667870036
+P01479,Hyderabad,Affordable,Apartment,3,2030,98.73,2.2,Semi-Furnished,2,6,4863.546798029557
+P01480,Hyderabad,Mid-segment,Independent House,4,2197,182.68,4.7,Furnished,1,10,8314.97496586254
+P01481,Bengaluru,Mid-segment,Apartment,3,1783,148.19,4.1,Unfurnished,2,5,8311.273135165451
+P01482,Delhi,Affordable,Apartment,4,1994,131.69,7.3,Unfurnished,3,3,6604.31293881645
+P01483,Hyderabad,Affordable,Apartment,3,1920,112.37,2.2,Unfurnished,2,3,5852.604166666667
+P01484,Mumbai,Mid-segment,Apartment,4,2170,373.97,2.0,Unfurnished,1,11,17233.64055299539
+P01485,Pune,Mid-segment,Independent House,2,1293,80.34,5.4,Furnished,1,6,6213.457076566126
+P01486,Delhi,Affordable,Independent House,4,2204,142.88,6.2,Semi-Furnished,3,6,6482.758620689655
+P01487,Ahmedabad,Mid-segment,Independent House,2,1124,70.27,14.7,Semi-Furnished,2,5,6251.779359430605
+P01488,Bengaluru,Affordable,Apartment,1,752,44.25,0.7,Furnished,2,10,5884.308510638298
+P01489,Kolkata,Premium,Apartment,2,1220,100.74,8.8,Semi-Furnished,3,8,8257.377049180328
+P01490,Hyderabad,Mid-segment,Villa,1,1089,85.73,3.8,Semi-Furnished,1,11,7872.359963269054
+P01491,Delhi,Mid-segment,Apartment,5,2549,225.36,2.3,Furnished,2,11,8841.114162416634
+P01492,Chennai,Premium,Apartment,5,2728,263.28,4.7,Unfurnished,1,12,9651.026392961876
+P01493,Pune,Affordable,Apartment,4,2014,100.49,4.6,Furnished,1,5,4989.572989076465
+P01494,Chennai,Mid-segment,Apartment,2,1508,100.52,2.4,Semi-Furnished,1,8,6665.782493368701
+P01495,Bengaluru,Premium,Independent House,4,2151,253.84,0.7,Unfurnished,1,5,11801.022780102277
+P01496,Pune,Affordable,Apartment,3,1630,71.04,8.8,Semi-Furnished,1,9,4358.2822085889575
+P01497,Kolkata,Affordable,Independent House,2,1476,52.57,1.9,Furnished,2,10,3561.6531165311653
+P01498,Pune,Affordable,Apartment,3,1779,89.47,1.6,Semi-Furnished,0,4,5029.229904440697
+P01499,Bengaluru,Mid-segment,Apartment,3,1683,128.25,2.0,Unfurnished,2,11,7620.320855614973
+P01500,Pune,Affordable,Apartment,1,1037,53.52,6.0,Unfurnished,0,5,5161.041465766634
+P01501,Pune,Mid-segment,Apartment,3,1768,134.99,2.6,Semi-Furnished,2,12,7635.180995475113
+P01502,Ahmedabad,Mid-segment,Apartment,3,1764,96.01,2.1,Furnished,1,11,5442.743764172335
+P01503,Bengaluru,Premium,Apartment,2,1340,137.36,4.5,Semi-Furnished,2,2,10250.746268656718
+P01504,Bengaluru,Mid-segment,Apartment,3,1568,120.86,4.0,Furnished,1,6,7707.908163265306
+P01505,Chennai,Affordable,Independent House,3,1803,79.23,2.1,Unfurnished,1,6,4394.342762063228
+P01506,Hyderabad,Mid-segment,Apartment,3,1654,108.79,0.7,Semi-Furnished,1,11,6577.38814993954
+P01507,Chennai,Mid-segment,Apartment,5,2377,156.52,5.9,Unfurnished,0,9,6584.770719394195
+P01508,Bengaluru,Affordable,Apartment,4,2129,133.8,4.1,Unfurnished,1,2,6284.640676373885
+P01509,Mumbai,Mid-segment,Villa,3,1915,405.64,0.5,Semi-Furnished,1,11,21182.2454308094
+P01510,Chennai,Mid-segment,Apartment,3,1822,128.14,9.6,Unfurnished,1,4,7032.930845225026
+P01511,Delhi,Affordable,Apartment,3,1700,115.87,0.5,Semi-Furnished,2,6,6815.882352941177
+P01512,Mumbai,Affordable,Apartment,3,1693,185.54,1.8,Furnished,1,3,10959.243945658594
+P01513,Pune,Affordable,Apartment,1,1138,66.48,1.9,Unfurnished,1,3,5841.82776801406
+P01514,Chennai,Affordable,Apartment,3,1383,71.76,2.1,Semi-Furnished,1,7,5188.720173535792
+P01515,Kolkata,Affordable,Apartment,3,1926,62.38,2.1,Unfurnished,1,2,3238.8369678089302
+P01516,Mumbai,Affordable,Independent House,3,1471,194.21,1.1,Furnished,1,2,13202.58327668253
+P01517,Delhi,Mid-segment,Apartment,4,1929,158.17,3.8,Semi-Furnished,2,10,8199.585277345774
+P01518,Ahmedabad,Premium,Apartment,3,1703,96.04,6.6,Unfurnished,1,5,5639.459776864357
+P01519,Delhi,Mid-segment,Apartment,2,1779,159.2,3.8,Furnished,1,9,8948.84766722878
+P01520,Mumbai,Affordable,Apartment,1,1315,115.96,4.3,Semi-Furnished,1,12,8818.250950570342
+P01521,Mumbai,Mid-segment,Apartment,1,1150,173.32,2.6,Semi-Furnished,1,2,15071.304347826086
+P01522,Hyderabad,Affordable,Apartment,2,1471,53.57,3.7,Furnished,2,10,3641.7403127124403
+P01523,Kolkata,Premium,Apartment,3,1473,100.13,4.5,Furnished,1,3,6797.691785471826
+P01524,Chennai,Mid-segment,Apartment,2,1437,83.23,5.6,Unfurnished,2,10,5791.927627000696
+P01525,Pune,Mid-segment,Apartment,2,1317,110.67,1.9,Furnished,1,5,8403.189066059225
+P01526,Mumbai,Mid-segment,Independent House,2,1271,208.65,1.7,Unfurnished,2,3,16416.2077104642
+P01527,Bengaluru,Premium,Apartment,4,2196,249.75,0.3,Unfurnished,1,4,11372.95081967213
+P01528,Hyderabad,Premium,Apartment,4,2090,197.05,11.5,Semi-Furnished,3,6,9428.22966507177
+P01529,Delhi,Affordable,Independent House,2,1558,97.77,11.1,Semi-Furnished,1,10,6275.353016688062
+P01530,Mumbai,Mid-segment,Villa,2,1081,219.67,3.2,Furnished,1,9,20320.99907493062
+P01531,Mumbai,Premium,Apartment,2,1423,280.99,3.3,Unfurnished,2,10,19746.3106113844
+P01532,Delhi,Premium,Villa,2,1261,204.95,9.2,Furnished,2,2,16252.973830293418
+P01533,Hyderabad,Mid-segment,Apartment,2,1340,116.32,1.2,Semi-Furnished,1,12,8680.597014925374
+P01534,Pune,Premium,Apartment,1,1082,119.63,1.6,Unfurnished,1,6,11056.37707948244
+P01535,Delhi,Affordable,Villa,2,1220,91.85,9.6,Semi-Furnished,1,3,7528.688524590164
+P01536,Hyderabad,Affordable,Villa,5,2578,117.94,2.6,Semi-Furnished,2,12,4574.864235841737
+P01537,Chennai,Mid-segment,Apartment,3,1754,110.53,1.4,Unfurnished,1,10,6301.596351197263
+P01538,Chennai,Mid-segment,Apartment,4,2058,141.15,4.7,Furnished,0,2,6858.600583090379
+P01539,Chennai,Premium,Apartment,2,1330,138.99,1.9,Furnished,0,6,10450.375939849624
+P01540,Bengaluru,Mid-segment,Apartment,2,1384,108.96,8.5,Semi-Furnished,3,11,7872.832369942196
+P01541,Chennai,Affordable,Independent House,5,2419,133.26,3.6,Unfurnished,1,9,5508.887970235634
+P01542,Mumbai,Mid-segment,Apartment,2,1411,186.01,2.0,Unfurnished,1,4,13182.84904323175
+P01543,Bengaluru,Affordable,Apartment,3,1743,109.81,2.1,Unfurnished,2,9,6300.057372346529
+P01544,Mumbai,Mid-segment,Apartment,5,2446,301.78,4.5,Unfurnished,1,4,12337.694194603433
+P01545,Bengaluru,Mid-segment,Apartment,3,2060,145.93,2.9,Furnished,2,5,7083.980582524272
+P01546,Bengaluru,Mid-segment,Apartment,2,1481,118.7,2.6,Semi-Furnished,2,4,8014.854827819041
+P01547,Mumbai,Mid-segment,Independent House,3,1725,312.85,5.7,Furnished,1,9,18136.231884057972
+P01548,Chennai,Affordable,Apartment,1,1055,40.82,9.3,Unfurnished,2,12,3869.1943127962086
+P01549,Bengaluru,Premium,Apartment,2,1235,142.84,5.2,Unfurnished,3,2,11565.991902834008
+P01550,Mumbai,Affordable,Apartment,1,956,109.81,1.8,Semi-Furnished,1,8,11486.401673640168
+P01551,Delhi,Affordable,Apartment,4,2116,150.89,1.3,Unfurnished,0,4,7130.907372400755
+P01552,Bengaluru,Mid-segment,Apartment,3,1578,132.14,5.5,Semi-Furnished,2,10,8373.891001267426
+P01553,Mumbai,Mid-segment,Apartment,2,1476,191.42,5.2,Furnished,1,3,12968.834688346884
+P01554,Bengaluru,Mid-segment,Apartment,2,1324,115.81,2.4,Semi-Furnished,1,6,8746.978851963746
+P01555,Mumbai,Mid-segment,Apartment,3,1730,290.9,2.9,Unfurnished,1,4,16815.028901734102
+P01556,Chennai,Affordable,Independent House,4,2073,142.47,1.9,Semi-Furnished,2,11,6872.648335745297
+P01557,Ahmedabad,Mid-segment,Apartment,2,1913,111.71,1.3,Furnished,2,2,5839.519079979091
+P01558,Hyderabad,Affordable,Apartment,2,1297,63.71,2.0,Unfurnished,3,8,4912.104857363146
+P01559,Pune,Mid-segment,Apartment,4,1818,125.91,0.2,Semi-Furnished,1,3,6925.742574257426
+P01560,Kolkata,Mid-segment,Apartment,4,1898,70.64,7.4,Semi-Furnished,3,8,3721.8124341412013
+P01561,Ahmedabad,Affordable,Independent House,4,2299,98.71,1.0,Unfurnished,1,10,4293.605915615485
+P01562,Pune,Mid-segment,Apartment,2,1637,112.82,3.3,Semi-Furnished,2,10,6891.875381795969
+P01563,Kolkata,Affordable,Apartment,2,1294,47.66,0.4,Semi-Furnished,2,2,3683.1530139103556
+P01564,Kolkata,Premium,Apartment,3,2007,160.03,5.0,Furnished,1,10,7973.592426507224
+P01565,Chennai,Affordable,Independent House,2,1536,62.47,6.1,Unfurnished,1,5,4067.0572916666665
+P01566,Bengaluru,Affordable,Apartment,4,2138,117.45,3.5,Semi-Furnished,1,9,5493.451824134705
+P01567,Delhi,Affordable,Apartment,1,986,74.79,3.1,Semi-Furnished,1,12,7585.1926977687635
+P01568,Delhi,Mid-segment,Apartment,3,1821,187.14,1.9,Unfurnished,2,3,10276.771004942339
+P01569,Hyderabad,Affordable,Apartment,4,2319,104.5,7.3,Furnished,0,5,4506.25269512721
+P01570,Hyderabad,Mid-segment,Independent House,5,2618,205.54,0.8,Unfurnished,2,11,7851.031321619557
+P01571,Bengaluru,Affordable,Apartment,3,1675,89.94,2.3,Unfurnished,1,3,5369.55223880597
+P01572,Hyderabad,Premium,Apartment,5,2520,206.49,1.7,Unfurnished,1,4,8194.047619047618
+P01573,Hyderabad,Mid-segment,Apartment,1,1367,96.56,1.7,Furnished,2,8,7063.643013899049
+P01574,Kolkata,Mid-segment,Independent House,2,1453,51.85,7.2,Semi-Furnished,1,12,3568.479008947006
+P01575,Delhi,Mid-segment,Apartment,1,1178,96.22,3.0,Semi-Furnished,3,5,8168.081494057725
+P01576,Mumbai,Mid-segment,Apartment,5,2642,413.56,1.9,Unfurnished,3,6,15653.29295987888
+P01577,Chennai,Affordable,Independent House,4,2216,109.92,4.2,Unfurnished,1,10,4960.28880866426
+P01578,Kolkata,Mid-segment,Apartment,1,1048,63.41,3.9,Semi-Furnished,1,3,6050.572519083969
+P01579,Ahmedabad,Affordable,Independent House,1,1183,55.75,6.1,Semi-Furnished,0,5,4712.595097210482
+P01580,Kolkata,Premium,Villa,2,1532,163.98,4.5,Furnished,2,5,10703.655352480417
+P01581,Kolkata,Affordable,Villa,2,1455,57.22,3.1,Semi-Furnished,1,6,3932.6460481099657
+P01582,Bengaluru,Affordable,Apartment,4,2052,141.81,3.2,Unfurnished,3,8,6910.818713450292
+P01583,Bengaluru,Mid-segment,Apartment,2,1476,123.68,4.4,Unfurnished,3,4,8379.40379403794
+P01584,Mumbai,Affordable,Villa,4,2159,276.37,1.5,Semi-Furnished,1,6,12800.833719314498
+P01585,Pune,Affordable,Villa,3,1738,109.35,3.9,Unfurnished,2,12,6291.714614499425
+P01586,Ahmedabad,Affordable,Independent House,2,1865,80.39,9.1,Furnished,1,11,4310.455764075067
+P01587,Bengaluru,Mid-segment,Apartment,2,1148,83.11,3.5,Semi-Furnished,1,12,7239.547038327526
+P01588,Hyderabad,Mid-segment,Apartment,5,2713,171.04,2.5,Semi-Furnished,1,9,6304.460007371913
+P01589,Mumbai,Affordable,Apartment,3,1643,178.04,2.5,Semi-Furnished,2,8,10836.275106512478
+P01590,Mumbai,Mid-segment,Apartment,3,1812,228.03,4.3,Unfurnished,1,4,12584.437086092716
+P01591,Mumbai,Affordable,Apartment,2,1847,186.58,3.7,Semi-Furnished,2,3,10101.786681104493
+P01592,Delhi,Mid-segment,Villa,4,2006,179.91,5.2,Furnished,1,7,8968.594217347956
+P01593,Ahmedabad,Affordable,Apartment,4,2047,89.64,2.0,Furnished,2,6,4379.091353199805
+P01594,Bengaluru,Premium,Apartment,4,2167,233.44,2.8,Semi-Furnished,3,10,10772.496538994
+P01595,Kolkata,Premium,Apartment,3,1646,119.15,5.8,Semi-Furnished,2,2,7238.760631834751
+P01596,Pune,Affordable,Apartment,4,2320,88.96,6.1,Semi-Furnished,1,11,3834.4827586206898
+P01597,Mumbai,Affordable,Independent House,2,1319,125.26,6.2,Semi-Furnished,1,3,9496.588324488248
+P01598,Mumbai,Affordable,Apartment,3,1901,160.1,5.4,Furnished,1,6,8421.883219358233
+P01599,Chennai,Affordable,Apartment,2,1184,50.28,5.5,Unfurnished,1,5,4246.621621621622
+P01600,Mumbai,Mid-segment,Apartment,3,1483,219.69,3.9,Semi-Furnished,3,12,14813.890761968982
+P01601,Kolkata,Mid-segment,Apartment,5,2511,135.87,0.9,Semi-Furnished,1,9,5410.991636798089
+P01602,Delhi,Premium,Apartment,5,2283,255.76,1.0,Semi-Furnished,1,2,11202.803328953132
+P01603,Pune,Mid-segment,Independent House,3,2048,152.82,3.4,Semi-Furnished,2,11,7461.9140625
+P01604,Chennai,Mid-segment,Independent House,3,1530,101.35,3.6,Semi-Furnished,1,9,6624.183006535948
+P01605,Mumbai,Affordable,Apartment,4,1994,239.24,1.6,Furnished,2,2,11997.993981945838
+P01606,Mumbai,Premium,Apartment,5,2620,615.53,1.7,Unfurnished,1,10,23493.51145038168
+P01607,Ahmedabad,Premium,Apartment,4,2070,162.05,3.1,Semi-Furnished,0,2,7828.502415458938
+P01608,Mumbai,Mid-segment,Apartment,1,772,95.82,12.7,Semi-Furnished,2,6,12411.917098445596
+P01609,Bengaluru,Premium,Apartment,2,1757,276.89,1.4,Unfurnished,1,3,15759.248719408082
+P01610,Bengaluru,Mid-segment,Villa,4,2000,168.92,2.4,Semi-Furnished,3,2,8446.0
+P01611,Mumbai,Mid-segment,Apartment,4,2137,277.3,6.1,Semi-Furnished,1,8,12976.13476836687
+P01612,Chennai,Mid-segment,Villa,3,1754,138.95,5.3,Semi-Furnished,1,9,7921.892816419611
+P01613,Chennai,Mid-segment,Apartment,3,1911,120.47,4.1,Semi-Furnished,1,7,6304.029304029304
+P01614,Bengaluru,Affordable,Apartment,2,1489,82.03,0.6,Furnished,1,5,5509.066487575554
+P01615,Kolkata,Mid-segment,Apartment,2,1269,47.67,2.7,Unfurnished,1,7,3756.501182033097
+P01616,Mumbai,Mid-segment,Apartment,4,2115,264.35,10.5,Semi-Furnished,1,3,12498.817966903074
+P01617,Delhi,Mid-segment,Apartment,2,1371,111.37,1.7,Unfurnished,1,2,8123.2676878191105
+P01618,Hyderabad,Premium,Villa,3,1917,305.99,1.6,Unfurnished,2,3,15961.919666145019
+P01619,Ahmedabad,Mid-segment,Apartment,3,1591,97.0,8.9,Furnished,1,2,6096.794468887492
+P01620,Delhi,Affordable,Apartment,4,2513,152.86,3.1,Semi-Furnished,2,10,6082.769598089933
+P01621,Mumbai,Mid-segment,Apartment,2,1281,166.79,0.6,Furnished,1,8,13020.296643247462
+P01622,Hyderabad,Mid-segment,Apartment,3,1789,130.4,1.2,Semi-Furnished,2,4,7288.988261598658
+P01623,Chennai,Mid-segment,Apartment,2,1213,75.13,2.0,Unfurnished,1,8,6193.734542456719
+P01624,Delhi,Affordable,Apartment,2,1189,67.97,4.0,Furnished,1,7,5716.568544995795
+P01625,Bengaluru,Mid-segment,Apartment,2,1261,90.94,2.8,Unfurnished,1,3,7211.736716891356
+P01626,Chennai,Mid-segment,Apartment,1,865,57.08,1.6,Semi-Furnished,0,12,6598.843930635838
+P01627,Bengaluru,Affordable,Villa,5,2480,170.69,2.8,Semi-Furnished,1,12,6882.6612903225805
+P01628,Mumbai,Mid-segment,Villa,4,2004,338.38,1.7,Furnished,1,10,16885.229540918164
+P01629,Mumbai,Mid-segment,Apartment,1,1148,143.29,10.9,Semi-Furnished,2,10,12481.707317073171
+P01630,Bengaluru,Premium,Apartment,4,2037,298.53,1.2,Semi-Furnished,1,8,14655.375552282767
+P01631,Hyderabad,Premium,Apartment,3,1638,156.78,2.3,Furnished,3,10,9571.42857142857
+P01632,Kolkata,Affordable,Apartment,3,1723,65.28,2.0,Semi-Furnished,1,7,3788.7405687753917
+P01633,Pune,Mid-segment,Apartment,4,2339,125.76,2.0,Furnished,1,3,5376.656690893545
+P01634,Pune,Mid-segment,Apartment,3,1827,149.44,1.3,Unfurnished,1,3,8179.529282977559
+P01635,Ahmedabad,Mid-segment,Apartment,2,1393,61.29,8.4,Semi-Furnished,1,11,4399.856424982053
+P01636,Bengaluru,Premium,Apartment,1,786,101.37,13.3,Semi-Furnished,2,6,12896.946564885497
+P01637,Bengaluru,Affordable,Apartment,3,1596,91.29,4.3,Unfurnished,0,10,5719.924812030075
+P01638,Ahmedabad,Premium,Villa,5,2333,220.14,4.0,Unfurnished,2,3,9435.91941705958
+P01639,Mumbai,Affordable,Apartment,3,2012,181.18,0.8,Unfurnished,0,6,9004.970178926442
+P01640,Chennai,Mid-segment,Apartment,2,1500,115.57,8.3,Unfurnished,1,2,7704.666666666667
+P01641,Chennai,Mid-segment,Apartment,1,884,68.04,1.7,Furnished,1,4,7696.832579185521
+P01642,Delhi,Premium,Villa,4,2074,416.86,0.7,Semi-Furnished,2,3,20099.324975891996
+P01643,Bengaluru,Affordable,Villa,2,1270,111.22,4.9,Semi-Furnished,1,4,8757.48031496063
+P01644,Mumbai,Premium,Apartment,3,1639,355.57,6.8,Furnished,3,8,21694.32580841977
+P01645,Mumbai,Premium,Apartment,3,1868,458.69,8.2,Unfurnished,1,2,24555.139186295502
+P01646,Bengaluru,Affordable,Apartment,2,1361,72.04,2.3,Furnished,0,4,5293.166789125644
+P01647,Mumbai,Mid-segment,Apartment,1,1384,218.44,2.1,Unfurnished,2,9,15783.236994219653
+P01648,Chennai,Mid-segment,Apartment,2,1623,97.52,3.8,Unfurnished,1,3,6008.6260012322855
+P01649,Kolkata,Mid-segment,Apartment,2,1633,73.64,2.8,Semi-Furnished,2,8,4509.4917330067365
+P01650,Chennai,Affordable,Apartment,3,1904,90.14,5.0,Semi-Furnished,1,11,4734.243697478992
+P01651,Mumbai,Mid-segment,Independent House,4,2098,288.9,3.8,Unfurnished,2,10,13770.257387988559
+P01652,Mumbai,Premium,Apartment,2,1512,381.52,1.6,Unfurnished,1,3,25232.804232804232
+P01653,Mumbai,Mid-segment,Apartment,3,1731,227.1,8.4,Unfurnished,3,3,13119.584055459272
+P01654,Delhi,Premium,Apartment,1,1307,131.13,5.0,Unfurnished,1,9,10032.899770466718
+P01655,Ahmedabad,Mid-segment,Apartment,2,1479,67.01,6.7,Furnished,2,5,4530.764029749832
+P01656,Bengaluru,Premium,Apartment,4,2215,277.24,1.6,Furnished,1,6,12516.47855530474
+P01657,Mumbai,Premium,Independent House,4,2192,608.24,4.9,Furnished,2,7,27748.17518248175
+P01658,Kolkata,Mid-segment,Villa,4,2466,147.29,5.9,Semi-Furnished,2,8,5972.830494728305
+P01659,Bengaluru,Affordable,Apartment,2,1166,76.86,3.7,Semi-Furnished,2,6,6591.7667238421955
+P01660,Delhi,Premium,Villa,3,2103,406.93,1.3,Semi-Furnished,1,2,19349.976224441274
+P01661,Mumbai,Premium,Apartment,3,1758,368.85,3.5,Unfurnished,1,3,20981.228668941978
+P01662,Pune,Affordable,Apartment,5,2311,105.61,5.5,Furnished,2,2,4569.883167459974
+P01663,Chennai,Affordable,Apartment,3,1662,70.06,7.0,Unfurnished,1,4,4215.403128760529
+P01664,Mumbai,Mid-segment,Apartment,4,1889,313.14,0.8,Semi-Furnished,2,10,16577.02488088936
+P01665,Kolkata,Mid-segment,Apartment,2,1521,73.53,3.7,Semi-Furnished,1,12,4834.319526627219
+P01666,Kolkata,Mid-segment,Villa,3,1613,98.96,1.0,Furnished,1,7,6135.151890886546
+P01667,Kolkata,Premium,Apartment,4,2199,153.95,5.5,Unfurnished,1,2,7000.909504320145
+P01668,Mumbai,Premium,Independent House,2,1603,400.29,6.6,Unfurnished,2,2,24971.30380536494
+P01669,Delhi,Mid-segment,Apartment,3,1676,135.28,1.5,Semi-Furnished,1,10,8071.599045346062
+P01670,Kolkata,Mid-segment,Villa,3,1744,120.13,1.2,Semi-Furnished,1,5,6888.188073394495
+P01671,Mumbai,Mid-segment,Apartment,5,2328,295.5,2.0,Semi-Furnished,2,11,12693.298969072164
+P01672,Pune,Mid-segment,Independent House,2,1344,115.94,2.9,Semi-Furnished,1,7,8626.488095238095
+P01673,Chennai,Mid-segment,Apartment,4,2608,194.66,1.8,Semi-Furnished,2,11,7463.957055214724
+P01674,Delhi,Mid-segment,Apartment,2,1542,147.29,5.9,Semi-Furnished,1,3,9551.880674448768
+P01675,Chennai,Affordable,Apartment,3,1745,66.48,7.1,Unfurnished,1,11,3809.7421203438394
+P01676,Ahmedabad,Affordable,Independent House,3,1686,78.77,3.6,Unfurnished,1,8,4672.004744958482
+P01677,Chennai,Mid-segment,Apartment,2,1403,109.55,1.8,Furnished,1,6,7808.267997148966
+P01678,Bengaluru,Mid-segment,Apartment,5,2572,196.23,2.8,Unfurnished,2,7,7629.471228615863
+P01679,Kolkata,Mid-segment,Villa,4,2099,123.13,3.6,Semi-Furnished,1,5,5866.126727012863
+P01680,Hyderabad,Premium,Apartment,5,2640,220.67,2.7,Unfurnished,1,8,8358.712121212122
+P01681,Chennai,Affordable,Independent House,5,2388,104.95,3.1,Semi-Furnished,1,10,4394.891122278057
+P01682,Chennai,Premium,Apartment,3,1627,140.19,6.7,Furnished,2,10,8616.472034419176
+P01683,Chennai,Mid-segment,Apartment,3,1853,110.48,1.7,Unfurnished,2,12,5962.223421478683
+P01684,Mumbai,Mid-segment,Apartment,4,1971,320.09,11.5,Furnished,0,6,16239.979705733129
+P01685,Delhi,Premium,Apartment,1,1154,124.63,3.6,Unfurnished,1,10,10799.826689774696
+P01686,Mumbai,Premium,Apartment,4,2168,495.96,2.6,Unfurnished,1,11,22876.38376383764
+P01687,Hyderabad,Mid-segment,Apartment,3,1479,104.21,1.7,Semi-Furnished,2,2,7045.977011494253
+P01688,Hyderabad,Affordable,Apartment,3,1809,90.96,1.8,Semi-Furnished,0,7,5028.192371475953
+P01689,Hyderabad,Mid-segment,Villa,2,1124,93.97,3.3,Semi-Furnished,1,9,8360.32028469751
+P01690,Bengaluru,Mid-segment,Independent House,2,1528,148.65,3.6,Semi-Furnished,2,7,9728.403141361257
+P01691,Chennai,Premium,Apartment,1,988,94.21,2.5,Furnished,1,3,9535.425101214574
+P01692,Kolkata,Mid-segment,Apartment,3,2105,110.27,1.0,Unfurnished,2,9,5238.479809976247
+P01693,Mumbai,Premium,Apartment,2,1592,345.2,3.3,Semi-Furnished,1,6,21683.417085427136
+P01694,Chennai,Mid-segment,Independent House,2,1230,111.82,1.8,Semi-Furnished,3,8,9091.056910569107
+P01695,Pune,Affordable,Villa,2,1066,90.33,0.6,Furnished,0,2,8473.73358348968
+P01696,Hyderabad,Mid-segment,Apartment,3,1662,82.98,5.1,Unfurnished,0,2,4992.779783393502
+P01697,Mumbai,Mid-segment,Apartment,2,1202,142.35,0.7,Unfurnished,1,8,11842.762063227954
+P01698,Chennai,Premium,Independent House,4,2480,298.96,2.4,Semi-Furnished,1,12,12054.838709677419
+P01699,Ahmedabad,Premium,Independent House,2,1408,140.67,3.0,Semi-Furnished,2,9,9990.767045454544
+P01700,Chennai,Mid-segment,Apartment,3,1949,147.05,7.7,Unfurnished,1,12,7544.894817855311
+P01701,Kolkata,Affordable,Villa,2,1362,70.83,0.7,Semi-Furnished,1,11,5200.440528634361
+P01702,Ahmedabad,Mid-segment,Apartment,3,1759,98.45,5.5,Unfurnished,2,5,5596.930073905628
+P01703,Bengaluru,Mid-segment,Apartment,3,1784,156.86,6.1,Unfurnished,1,3,8792.600896860988
+P01704,Pune,Mid-segment,Villa,3,1978,190.28,9.3,Unfurnished,2,8,9619.817997977756
+P01705,Hyderabad,Premium,Apartment,3,1843,184.09,6.9,Furnished,2,8,9988.605534454693
+P01706,Ahmedabad,Premium,Apartment,3,1610,107.69,3.1,Unfurnished,0,10,6688.819875776398
+P01707,Delhi,Mid-segment,Independent House,2,1686,150.73,5.7,Unfurnished,2,7,8940.094899169631
+P01708,Bengaluru,Mid-segment,Villa,3,1740,169.18,8.0,Semi-Furnished,2,12,9722.988505747126
+P01709,Kolkata,Mid-segment,Apartment,2,1333,68.28,0.5,Unfurnished,2,11,5122.280570142536
+P01710,Mumbai,Affordable,Apartment,3,1309,146.92,1.0,Semi-Furnished,0,8,11223.83498854087
+P01711,Chennai,Affordable,Villa,3,1898,135.08,3.9,Unfurnished,1,8,7116.965226554269
+P01712,Bengaluru,Affordable,Apartment,4,2187,104.97,6.0,Semi-Furnished,2,2,4799.725651577503
+P01713,Ahmedabad,Affordable,Independent House,3,1807,81.44,5.0,Furnished,1,10,4506.917542888766
+P01714,Kolkata,Affordable,Villa,2,1342,61.62,4.2,Semi-Furnished,1,9,4591.654247391953
+P01715,Mumbai,Affordable,Apartment,2,1312,115.51,9.2,Furnished,1,11,8804.115853658537
+P01716,Chennai,Affordable,Apartment,1,967,39.41,2.5,Semi-Furnished,2,3,4075.4912099276107
+P01717,Bengaluru,Affordable,Villa,3,1869,115.48,1.8,Unfurnished,2,3,6178.705189941145
+P01718,Pune,Affordable,Independent House,4,2279,132.25,2.1,Furnished,2,9,5802.983764809127
+P01719,Pune,Affordable,Apartment,4,2131,103.54,4.0,Unfurnished,2,7,4858.7517597372125
+P01720,Chennai,Mid-segment,Apartment,3,1951,114.25,3.0,Furnished,1,8,5855.9712967708865
+P01721,Delhi,Mid-segment,Villa,2,1397,110.71,6.3,Semi-Furnished,2,6,7924.838940586972
+P01722,Mumbai,Mid-segment,Apartment,4,2084,343.3,1.9,Unfurnished,0,9,16473.12859884837
+P01723,Pune,Affordable,Apartment,1,1064,51.01,4.3,Semi-Furnished,0,9,4794.172932330827
+P01724,Hyderabad,Mid-segment,Independent House,2,1179,70.37,5.7,Unfurnished,0,4,5968.617472434266
+P01725,Hyderabad,Affordable,Villa,4,2210,104.97,8.0,Unfurnished,3,10,4749.773755656109
+P01726,Delhi,Affordable,Independent House,2,1148,82.55,1.2,Semi-Furnished,1,7,7190.766550522648
+P01727,Bengaluru,Affordable,Apartment,2,1235,73.27,2.1,Unfurnished,1,8,5932.793522267207
+P01728,Kolkata,Mid-segment,Apartment,2,1067,49.19,2.8,Furnished,1,8,4610.12183692596
+P01729,Delhi,Affordable,Independent House,3,1760,111.71,0.9,Semi-Furnished,1,10,6347.159090909091
+P01730,Bengaluru,Affordable,Apartment,2,1684,93.91,4.1,Semi-Furnished,1,5,5576.603325415677
+P01731,Ahmedabad,Affordable,Apartment,3,1770,73.15,4.1,Unfurnished,0,2,4132.768361581921
+P01732,Delhi,Affordable,Independent House,3,1899,130.79,3.8,Semi-Furnished,1,3,6887.309110057925
+P01733,Chennai,Mid-segment,Villa,2,1810,151.83,2.7,Semi-Furnished,1,12,8388.397790055249
+P01734,Mumbai,Mid-segment,Independent House,2,1479,216.95,7.4,Unfurnished,2,4,14668.69506423259
+P01735,Kolkata,Premium,Apartment,4,2040,135.57,2.2,Furnished,2,4,6645.588235294118
+P01736,Chennai,Affordable,Independent House,2,1303,57.09,6.9,Unfurnished,2,11,4381.42747505756
+P01737,Kolkata,Mid-segment,Apartment,3,1790,68.79,2.1,Furnished,1,4,3843.0167597765367
+P01738,Mumbai,Affordable,Apartment,3,1682,216.53,1.2,Semi-Furnished,1,7,12873.365041617122
+P01739,Hyderabad,Affordable,Independent House,2,1315,69.39,3.1,Semi-Furnished,1,6,5276.80608365019
+P01740,Chennai,Mid-segment,Apartment,3,1957,128.46,3.6,Semi-Furnished,3,9,6564.12876852325
+P01741,Mumbai,Premium,Villa,3,1964,585.04,4.4,Semi-Furnished,1,8,29788.18737270876
+P01742,Mumbai,Premium,Apartment,3,1510,381.46,0.3,Unfurnished,1,7,25262.251655629138
+P01743,Delhi,Affordable,Villa,4,2031,145.08,2.5,Unfurnished,3,7,7143.2791728212715
+P01744,Ahmedabad,Mid-segment,Independent House,4,2091,107.89,10.9,Furnished,3,11,5159.73218555715
+P01745,Pune,Premium,Villa,4,2272,312.2,2.0,Furnished,1,8,13741.197183098591
+P01746,Pune,Affordable,Apartment,3,1984,118.83,6.1,Furnished,2,7,5989.415322580645
+P01747,Chennai,Mid-segment,Apartment,3,2249,154.24,18.3,Semi-Furnished,1,11,6858.159181858604
+P01748,Hyderabad,Affordable,Independent House,3,1711,82.03,12.3,Furnished,1,3,4794.27235534775
+P01749,Hyderabad,Mid-segment,Independent House,2,1339,116.88,1.3,Semi-Furnished,1,11,8728.902165795369
+P01750,Bengaluru,Premium,Independent House,4,2270,331.92,5.7,Unfurnished,3,4,14622.02643171806
+P01751,Pune,Premium,Apartment,4,2054,169.79,6.0,Unfurnished,1,5,8266.309639727362
+P01752,Mumbai,Mid-segment,Apartment,2,1386,183.86,5.1,Unfurnished,2,2,13265.512265512265
+P01753,Kolkata,Mid-segment,Villa,4,2099,139.01,1.1,Furnished,0,8,6622.677465459743
+P01754,Chennai,Affordable,Villa,4,1724,110.85,3.8,Semi-Furnished,2,11,6429.814385150812
+P01755,Bengaluru,Mid-segment,Apartment,3,1811,137.46,3.8,Furnished,2,6,7590.281612368857
+P01756,Hyderabad,Mid-segment,Apartment,4,2139,141.53,1.0,Semi-Furnished,2,9,6616.643291257597
+P01757,Delhi,Mid-segment,Apartment,2,1626,130.56,2.6,Semi-Furnished,3,6,8029.520295202952
+P01758,Ahmedabad,Mid-segment,Apartment,1,1031,59.2,3.9,Unfurnished,2,10,5741.99806013579
+P01759,Kolkata,Affordable,Apartment,2,1197,34.2,3.0,Semi-Furnished,2,12,2857.1428571428573
+P01760,Ahmedabad,Premium,Apartment,3,1746,123.09,5.4,Semi-Furnished,1,9,7049.828178694158
+P01761,Bengaluru,Affordable,Apartment,2,1055,46.14,2.5,Semi-Furnished,3,5,4373.45971563981
+P01762,Mumbai,Mid-segment,Independent House,5,2344,333.63,3.5,Unfurnished,1,11,14233.361774744028
+P01763,Mumbai,Premium,Villa,2,1518,426.12,6.4,Furnished,1,2,28071.146245059288
+P01764,Delhi,Mid-segment,Independent House,2,1368,127.36,10.1,Unfurnished,1,12,9309.941520467837
+P01765,Delhi,Premium,Apartment,3,1947,266.63,1.1,Furnished,1,11,13694.401643554185
+P01766,Delhi,Affordable,Apartment,1,696,45.44,5.2,Furnished,1,9,6528.735632183908
+P01767,Ahmedabad,Mid-segment,Apartment,3,1749,103.69,2.2,Unfurnished,1,8,5928.530588907947
+P01768,Delhi,Mid-segment,Apartment,2,1329,112.03,4.4,Furnished,1,4,8429.64635063958
+P01769,Delhi,Mid-segment,Apartment,5,2712,256.44,1.0,Unfurnished,3,6,9455.752212389381
+P01770,Chennai,Mid-segment,Villa,3,1904,140.82,7.5,Furnished,3,3,7396.008403361345
+P01771,Hyderabad,Affordable,Villa,1,1139,75.58,1.7,Semi-Furnished,1,5,6635.645302897278
+P01772,Chennai,Affordable,Independent House,2,1672,70.58,6.4,Semi-Furnished,3,8,4221.291866028708
+P01773,Pune,Mid-segment,Apartment,2,1347,120.24,1.2,Unfurnished,1,5,8926.50334075724
+P01774,Kolkata,Affordable,Apartment,5,2777,117.83,0.8,Unfurnished,1,10,4243.068059056536
+P01775,Pune,Affordable,Apartment,3,1612,67.57,2.8,Semi-Furnished,2,11,4191.687344913151
+P01776,Hyderabad,Mid-segment,Apartment,3,1606,90.14,3.8,Semi-Furnished,2,8,5612.702366127024
+P01777,Pune,Affordable,Villa,2,1538,95.18,13.0,Furnished,2,5,6188.556566970091
+P01778,Bengaluru,Premium,Apartment,4,1914,222.01,3.8,Semi-Furnished,1,5,11599.26854754441
+P01779,Bengaluru,Affordable,Villa,2,1507,124.64,1.3,Semi-Furnished,1,8,8270.736562707365
+P01780,Bengaluru,Affordable,Apartment,3,1807,91.28,5.7,Furnished,0,9,5051.466519092419
+P01781,Mumbai,Premium,Independent House,4,2352,658.35,8.3,Unfurnished,3,3,27991.071428571428
+P01782,Chennai,Affordable,Independent House,2,1400,79.33,1.6,Semi-Furnished,1,6,5666.428571428572
+P01783,Mumbai,Affordable,Apartment,3,1800,227.95,6.3,Furnished,1,6,12663.888888888889
+P01784,Delhi,Mid-segment,Independent House,2,1497,143.65,7.6,Unfurnished,0,5,9595.858383433533
+P01785,Mumbai,Mid-segment,Apartment,2,1297,148.16,5.8,Semi-Furnished,2,4,11423.284502698534
+P01786,Kolkata,Affordable,Villa,5,2430,145.16,1.9,Unfurnished,1,11,5973.6625514403295
+P01787,Bengaluru,Affordable,Independent House,3,1871,133.2,3.9,Furnished,2,6,7119.187600213789
+P01788,Pune,Premium,Villa,4,2165,305.41,4.4,Semi-Furnished,1,8,14106.697459584297
+P01789,Kolkata,Mid-segment,Villa,3,1721,107.11,7.3,Semi-Furnished,1,2,6223.707147007553
+P01790,Delhi,Mid-segment,Apartment,2,1396,109.87,2.0,Semi-Furnished,0,5,7870.343839541547
+P01791,Chennai,Mid-segment,Villa,3,2061,126.29,6.4,Unfurnished,1,4,6127.607957302281
+P01792,Mumbai,Mid-segment,Villa,3,1715,316.71,3.0,Furnished,2,5,18467.055393586004
+P01793,Mumbai,Premium,Apartment,2,1330,348.37,2.5,Furnished,2,11,26193.233082706767
+P01794,Pune,Premium,Apartment,2,1120,123.65,3.4,Furnished,1,8,11040.17857142857
+P01795,Kolkata,Mid-segment,Villa,3,1783,142.58,0.3,Semi-Furnished,1,11,7996.63488502524
+P01796,Mumbai,Mid-segment,Apartment,3,1902,345.08,0.4,Furnished,1,6,18143.007360672975
+P01797,Hyderabad,Mid-segment,Apartment,2,1552,104.18,0.5,Unfurnished,2,10,6712.628865979382
+P01798,Mumbai,Affordable,Independent House,4,2188,292.18,4.6,Semi-Furnished,3,3,13353.747714808043
+P01799,Hyderabad,Mid-segment,Apartment,2,1572,115.27,2.7,Furnished,2,10,7332.6972010178115
+P01800,Pune,Mid-segment,Apartment,2,1534,111.57,1.9,Semi-Furnished,0,8,7273.142112125163
+P01801,Pune,Premium,Apartment,2,1599,164.21,3.2,Furnished,1,2,10269.543464665416
+P01802,Pune,Premium,Apartment,4,2337,235.44,6.5,Semi-Furnished,3,9,10074.454428754814
+P01803,Delhi,Mid-segment,Villa,2,1677,129.65,3.1,Unfurnished,1,7,7731.067382230173
+P01804,Pune,Premium,Apartment,3,1761,207.2,1.3,Unfurnished,2,2,11766.042021578649
+P01805,Pune,Premium,Apartment,2,1184,127.45,14.4,Semi-Furnished,3,11,10764.358108108108
+P01806,Pune,Premium,Villa,3,1903,261.19,3.3,Semi-Furnished,2,7,13725.170782974252
+P01807,Delhi,Mid-segment,Villa,4,2303,245.27,7.7,Furnished,2,8,10650.021710811985
+P01808,Bengaluru,Mid-segment,Villa,2,1677,156.56,5.9,Unfurnished,1,8,9335.71854502087
+P01809,Bengaluru,Affordable,Apartment,5,2768,118.2,2.3,Semi-Furnished,3,2,4270.231213872832
+P01810,Delhi,Affordable,Villa,1,1361,120.21,10.0,Semi-Furnished,1,5,8832.476120499632
+P01811,Mumbai,Mid-segment,Apartment,2,1515,226.78,2.0,Unfurnished,2,9,14968.976897689769
+P01812,Bengaluru,Premium,Apartment,3,1829,204.73,4.5,Semi-Furnished,1,5,11193.548387096775
+P01813,Chennai,Mid-segment,Apartment,3,1555,117.55,4.1,Unfurnished,2,11,7559.4855305466235
+P01814,Mumbai,Premium,Villa,2,1462,469.98,4.4,Semi-Furnished,2,5,32146.37482900137
+P01815,Chennai,Mid-segment,Apartment,3,1696,107.02,8.9,Furnished,1,7,6310.141509433963
+P01816,Hyderabad,Mid-segment,Villa,2,1446,125.35,3.4,Furnished,1,6,8668.741355463348
+P01817,Chennai,Mid-segment,Apartment,3,1799,100.73,3.9,Semi-Furnished,0,2,5599.221789883269
+P01818,Hyderabad,Mid-segment,Apartment,3,1870,114.81,4.0,Semi-Furnished,2,10,6139.572192513369
+P01819,Hyderabad,Mid-segment,Apartment,5,2533,170.56,12.6,Semi-Furnished,2,3,6733.517568101066
+P01820,Pune,Affordable,Apartment,3,1949,82.41,7.3,Unfurnished,1,7,4228.322216521293
+P01821,Ahmedabad,Affordable,Villa,3,1327,59.29,0.8,Semi-Furnished,2,11,4467.972871137905
+P01822,Hyderabad,Mid-segment,Villa,3,1822,145.96,2.1,Semi-Furnished,3,12,8010.976948408343
+P01823,Hyderabad,Mid-segment,Villa,2,1614,129.66,3.6,Semi-Furnished,2,4,8033.457249070632
+P01824,Pune,Premium,Apartment,2,1728,184.51,8.8,Semi-Furnished,2,6,10677.662037037036
+P01825,Chennai,Affordable,Apartment,5,2674,98.18,9.3,Unfurnished,3,8,3671.6529543754673
+P01826,Delhi,Mid-segment,Apartment,2,1696,100.06,3.2,Furnished,2,9,5899.764150943396
+P01827,Hyderabad,Mid-segment,Villa,4,2199,193.8,2.1,Unfurnished,0,4,8813.096862210095
+P01828,Hyderabad,Mid-segment,Apartment,2,1410,76.06,2.9,Furnished,3,8,5394.326241134751
+P01829,Ahmedabad,Affordable,Apartment,4,2260,76.91,3.7,Furnished,1,11,3403.097345132743
+P01830,Hyderabad,Mid-segment,Villa,2,1409,82.52,2.7,Unfurnished,3,10,5856.635911994323
+P01831,Bengaluru,Mid-segment,Apartment,5,2417,198.97,7.8,Furnished,2,11,8232.10591642532
+P01832,Ahmedabad,Mid-segment,Apartment,3,1702,90.45,2.5,Semi-Furnished,2,11,5314.336075205641
+P01833,Bengaluru,Mid-segment,Apartment,2,1221,106.69,1.6,Furnished,1,11,8737.919737919738
+P01834,Mumbai,Mid-segment,Apartment,3,1880,282.53,2.9,Unfurnished,0,7,15028.1914893617
+P01835,Mumbai,Mid-segment,Apartment,3,1792,195.6,4.2,Semi-Furnished,1,12,10915.17857142857
+P01836,Delhi,Mid-segment,Apartment,2,1349,95.04,7.9,Furnished,2,7,7045.218680504077
+P01837,Delhi,Mid-segment,Independent House,2,1314,127.78,1.5,Semi-Furnished,2,9,9724.505327245053
+P01838,Bengaluru,Premium,Apartment,3,1876,206.43,4.3,Furnished,0,12,11003.731343283582
+P01839,Chennai,Affordable,Apartment,3,1923,87.06,4.3,Unfurnished,1,2,4527.301092043682
+P01840,Chennai,Mid-segment,Apartment,2,1218,81.51,4.9,Furnished,2,12,6692.118226600986
+P01841,Delhi,Mid-segment,Apartment,4,1951,185.86,2.5,Semi-Furnished,1,11,9526.396719630959
+P01842,Hyderabad,Mid-segment,Apartment,2,1572,80.15,4.9,Semi-Furnished,1,12,5098.600508905853
+P01843,Delhi,Mid-segment,Apartment,1,796,63.53,5.8,Semi-Furnished,0,10,7981.155778894472
+P01844,Ahmedabad,Mid-segment,Apartment,3,1883,104.23,2.5,Unfurnished,2,3,5535.315985130112
+P01845,Mumbai,Affordable,Apartment,2,1685,156.41,3.9,Semi-Furnished,1,5,9282.492581602373
+P01846,Pune,Mid-segment,Independent House,2,1685,125.36,3.0,Unfurnished,2,2,7439.762611275964
+P01847,Bengaluru,Affordable,Independent House,3,1915,137.37,1.8,Semi-Furnished,1,8,7173.368146214099
+P01848,Pune,Affordable,Apartment,2,1530,81.01,1.1,Semi-Furnished,1,6,5294.771241830066
+P01849,Bengaluru,Mid-segment,Apartment,2,1793,163.26,2.0,Semi-Furnished,2,7,9105.409927495817
+P01850,Chennai,Mid-segment,Villa,3,1393,117.21,2.2,Furnished,3,10,8414.213926776742
+P01851,Mumbai,Mid-segment,Independent House,3,1711,288.87,1.0,Furnished,1,11,16883.109292811223
+P01852,Kolkata,Mid-segment,Independent House,4,2314,106.89,4.7,Furnished,2,2,4619.273984442524
+P01853,Hyderabad,Mid-segment,Apartment,3,1733,103.99,6.1,Unfurnished,2,12,6000.577034045009
+P01854,Chennai,Mid-segment,Apartment,3,2001,131.63,2.9,Unfurnished,2,6,6578.210894552723
+P01855,Kolkata,Mid-segment,Apartment,2,1403,59.32,3.3,Furnished,1,10,4228.08267997149
+P01856,Ahmedabad,Premium,Villa,4,2192,237.29,2.3,Semi-Furnished,0,8,10825.273722627737
+P01857,Mumbai,Affordable,Apartment,2,1363,163.95,3.1,Unfurnished,0,6,12028.613352898017
+P01858,Mumbai,Mid-segment,Apartment,2,1321,176.37,4.9,Semi-Furnished,2,4,13351.24905374716
+P01859,Mumbai,Affordable,Apartment,4,2077,197.91,4.3,Semi-Furnished,2,4,9528.64708714492
+P01860,Mumbai,Premium,Apartment,3,1836,374.8,3.1,Unfurnished,1,10,20413.943355119827
+P01861,Hyderabad,Mid-segment,Apartment,3,1658,82.09,2.2,Furnished,0,5,4951.145958986731
+P01862,Ahmedabad,Premium,Apartment,1,1192,109.88,5.7,Semi-Furnished,0,4,9218.120805369128
+P01863,Ahmedabad,Mid-segment,Apartment,2,1521,73.39,2.4,Furnished,1,2,4825.115055884286
+P01864,Hyderabad,Mid-segment,Villa,3,1977,151.99,1.1,Furnished,2,11,7687.910976226606
+P01865,Pune,Affordable,Apartment,3,1598,67.66,3.7,Semi-Furnished,1,6,4234.04255319149
+P01866,Kolkata,Mid-segment,Apartment,3,1501,74.19,0.6,Unfurnished,2,5,4942.704863424384
+P01867,Ahmedabad,Mid-segment,Villa,1,1029,61.57,4.1,Unfurnished,1,6,5983.479105928085
+P01868,Mumbai,Mid-segment,Villa,2,1903,414.15,4.4,Furnished,2,8,21763.005780346823
+P01869,Hyderabad,Mid-segment,Apartment,3,2005,114.14,2.0,Unfurnished,2,7,5692.7680798004985
+P01870,Kolkata,Mid-segment,Apartment,3,1696,66.38,2.3,Unfurnished,1,7,3913.9150943396226
+P01871,Mumbai,Mid-segment,Apartment,1,1102,160.15,6.3,Semi-Furnished,2,5,14532.667876588022
+P01872,Bengaluru,Premium,Apartment,1,1154,129.46,11.8,Unfurnished,2,5,11218.37088388215
+P01873,Ahmedabad,Premium,Apartment,2,1177,90.55,3.4,Unfurnished,3,11,7693.288020390824
+P01874,Ahmedabad,Premium,Apartment,2,1643,138.6,2.1,Unfurnished,1,6,8435.788192331102
+P01875,Kolkata,Affordable,Apartment,3,1762,61.89,4.4,Unfurnished,1,12,3512.4858115777524
+P01876,Chennai,Mid-segment,Apartment,2,1395,90.17,3.0,Semi-Furnished,1,11,6463.799283154121
+P01877,Mumbai,Premium,Apartment,3,1794,335.19,4.2,Semi-Furnished,2,9,18683.946488294314
+P01878,Bengaluru,Affordable,Apartment,4,2365,106.23,3.7,Unfurnished,1,8,4491.754756871036
+P01879,Hyderabad,Premium,Villa,5,2422,272.88,3.8,Unfurnished,3,11,11266.721717588769
+P01880,Hyderabad,Mid-segment,Apartment,5,2260,131.64,0.4,Furnished,1,2,5824.778761061946
+P01881,Hyderabad,Affordable,Apartment,2,1465,67.51,2.3,Semi-Furnished,2,7,4608.191126279864
+P01882,Pune,Affordable,Apartment,1,683,26.22,2.1,Semi-Furnished,1,9,3838.9458272327965
+P01883,Bengaluru,Affordable,Villa,2,1359,92.45,2.1,Unfurnished,0,3,6802.796173657101
+P01884,Chennai,Mid-segment,Independent House,3,1992,133.49,5.2,Furnished,1,4,6701.305220883534
+P01885,Bengaluru,Affordable,Apartment,1,1128,68.09,1.2,Semi-Furnished,2,2,6036.347517730496
+P01886,Bengaluru,Premium,Apartment,2,1587,217.14,0.4,Semi-Furnished,2,7,13682.41965973535
+P01887,Delhi,Affordable,Apartment,2,1515,96.21,2.0,Furnished,1,7,6350.495049504951
+P01888,Mumbai,Affordable,Apartment,2,1820,188.77,1.7,Unfurnished,0,7,10371.978021978022
+P01889,Kolkata,Affordable,Villa,3,1690,85.92,3.4,Semi-Furnished,3,2,5084.0236686390535
+P01890,Bengaluru,Mid-segment,Apartment,3,1858,150.51,1.7,Furnished,1,7,8100.64585575888
+P01891,Mumbai,Premium,Independent House,3,1716,505.51,2.7,Semi-Furnished,1,11,29458.62470862471
+P01892,Chennai,Mid-segment,Apartment,4,2333,145.73,2.4,Unfurnished,2,2,6246.463780540076
+P01893,Hyderabad,Mid-segment,Apartment,2,1400,81.43,7.6,Semi-Furnished,1,10,5816.4285714285725
+P01894,Delhi,Mid-segment,Villa,2,1702,196.66,1.7,Semi-Furnished,0,4,11554.641598119859
+P01895,Bengaluru,Affordable,Apartment,2,1320,76.19,5.0,Semi-Furnished,1,2,5771.969696969697
+P01896,Mumbai,Mid-segment,Villa,3,2029,357.61,3.1,Unfurnished,2,2,17624.93839329719
+P01897,Pune,Mid-segment,Apartment,3,1891,122.27,6.4,Unfurnished,1,2,6465.891062929667
+P01898,Mumbai,Mid-segment,Villa,1,1024,211.47,9.2,Unfurnished,3,6,20651.3671875
+P01899,Delhi,Premium,Apartment,5,2642,391.89,3.1,Semi-Furnished,1,7,14833.080999242999
+P01900,Delhi,Premium,Apartment,2,1454,233.1,0.7,Unfurnished,3,8,16031.636863823935
+P01901,Hyderabad,Premium,Villa,2,1471,163.95,1.2,Unfurnished,0,2,11145.479265805574
+P01902,Delhi,Affordable,Apartment,3,1755,99.57,1.0,Semi-Furnished,0,9,5673.504273504273
+P01903,Kolkata,Affordable,Apartment,5,2431,86.21,2.3,Unfurnished,1,10,3546.2772521596053
+P01904,Delhi,Mid-segment,Villa,3,1733,222.47,2.0,Unfurnished,0,2,12837.276399307559
+P01905,Pune,Mid-segment,Apartment,5,2264,144.36,3.9,Unfurnished,1,9,6376.325088339224
+P01906,Bengaluru,Mid-segment,Independent House,2,1553,116.85,6.0,Unfurnished,2,3,7524.146812620734
+P01907,Bengaluru,Affordable,Apartment,3,1580,111.86,0.6,Semi-Furnished,2,6,7079.7468354430375
+P01908,Delhi,Affordable,Apartment,4,2133,141.28,3.3,Semi-Furnished,2,9,6623.5349273323955
+P01909,Chennai,Mid-segment,Apartment,3,1900,150.31,1.8,Furnished,0,11,7911.0526315789475
+P01910,Kolkata,Affordable,Apartment,2,1553,50.83,3.4,Semi-Furnished,2,7,3273.0199613651
+P01911,Delhi,Mid-segment,Independent House,5,2248,200.65,2.3,Semi-Furnished,1,6,8925.711743772243
+P01912,Mumbai,Mid-segment,Apartment,2,1394,211.64,5.4,Semi-Furnished,2,11,15182.209469153515
+P01913,Kolkata,Affordable,Apartment,2,1488,53.79,1.3,Unfurnished,2,4,3614.9193548387098
+P01914,Hyderabad,Mid-segment,Apartment,4,2179,135.21,1.9,Furnished,1,4,6205.139972464433
+P01915,Delhi,Mid-segment,Apartment,4,2398,181.49,2.9,Unfurnished,1,7,7568.390325271059
+P01916,Mumbai,Mid-segment,Apartment,5,2410,328.01,2.5,Semi-Furnished,3,3,13610.373443983402
+P01917,Pune,Mid-segment,Villa,4,1822,175.24,2.9,Furnished,1,2,9618.002195389681
+P01918,Chennai,Mid-segment,Villa,1,1168,85.94,0.8,Furnished,2,5,7357.876712328767
+P01919,Hyderabad,Mid-segment,Independent House,4,2079,145.95,8.3,Semi-Furnished,3,3,7020.202020202019
+P01920,Ahmedabad,Mid-segment,Apartment,3,1491,69.58,2.1,Semi-Furnished,1,9,4666.666666666667
+P01921,Hyderabad,Premium,Apartment,3,1763,178.36,1.4,Semi-Furnished,1,8,10116.846284741918
+P01922,Mumbai,Affordable,Apartment,2,1619,166.06,3.0,Semi-Furnished,1,7,10256.948733786288
+P01923,Hyderabad,Mid-segment,Villa,4,1955,151.04,3.3,Semi-Furnished,2,7,7725.831202046036
+P01924,Bengaluru,Affordable,Apartment,3,2187,111.47,10.8,Furnished,1,3,5096.936442615455
+P01925,Mumbai,Premium,Apartment,4,2028,405.6,6.7,Semi-Furnished,1,6,20000.0
+P01926,Delhi,Mid-segment,Apartment,2,1425,112.82,2.4,Furnished,1,2,7917.19298245614
+P01927,Bengaluru,Mid-segment,Villa,2,1203,130.78,9.5,Furnished,3,5,10871.15544472153
+P01928,Pune,Affordable,Villa,3,1797,106.18,8.3,Furnished,2,9,5908.736783528102
+P01929,Delhi,Premium,Independent House,1,1007,158.05,1.4,Unfurnished,2,12,15695.134061569019
+P01930,Bengaluru,Affordable,Apartment,3,1537,74.86,12.4,Semi-Furnished,3,5,4870.527000650618
+P01931,Pune,Mid-segment,Independent House,2,1890,136.9,2.2,Unfurnished,2,4,7243.386243386243
+P01932,Pune,Mid-segment,Apartment,3,1706,107.08,3.6,Unfurnished,3,9,6276.670574443142
+P01933,Chennai,Mid-segment,Apartment,1,946,63.11,7.5,Semi-Furnished,1,12,6671.247357293869
+P01934,Chennai,Premium,Apartment,2,1575,155.88,0.6,Semi-Furnished,1,5,9897.142857142857
+P01935,Pune,Mid-segment,Apartment,3,2098,104.21,2.9,Furnished,2,11,4967.111534795043
+P01936,Delhi,Mid-segment,Apartment,2,1601,137.04,4.0,Semi-Furnished,1,5,8559.650218613368
+P01937,Hyderabad,Mid-segment,Apartment,2,1206,67.93,6.5,Semi-Furnished,1,9,5632.669983416253
+P01938,Pune,Mid-segment,Apartment,2,1446,91.42,3.2,Semi-Furnished,2,4,6322.268326417704
+P01939,Mumbai,Mid-segment,Apartment,2,1090,189.37,0.6,Unfurnished,2,4,17373.394495412846
+P01940,Delhi,Premium,Villa,3,1943,206.97,10.7,Furnished,1,12,10652.084405558415
+P01941,Mumbai,Premium,Villa,2,1132,387.25,3.3,Furnished,1,6,34209.363957597176
+P01942,Bengaluru,Premium,Apartment,2,1273,173.38,4.1,Unfurnished,1,2,13619.795758051847
+P01943,Bengaluru,Premium,Apartment,3,1789,215.99,0.8,Semi-Furnished,1,10,12073.225265511459
+P01944,Mumbai,Mid-segment,Villa,3,1866,307.94,8.1,Semi-Furnished,1,3,16502.679528403
+P01945,Chennai,Premium,Apartment,3,1746,186.56,2.2,Furnished,1,3,10684.994272623138
+P01946,Ahmedabad,Affordable,Apartment,2,1668,70.37,1.8,Semi-Furnished,2,11,4218.824940047962
+P01947,Mumbai,Premium,Apartment,4,2293,447.58,6.9,Unfurnished,1,5,19519.406890536415
+P01948,Ahmedabad,Premium,Apartment,2,1520,104.59,0.9,Semi-Furnished,1,3,6880.921052631579
+P01949,Delhi,Affordable,Apartment,2,1201,92.14,4.2,Semi-Furnished,2,12,7671.940049958368
+P01950,Ahmedabad,Mid-segment,Apartment,4,2459,150.98,1.7,Semi-Furnished,1,5,6139.894265961772
+P01951,Ahmedabad,Mid-segment,Apartment,3,1653,85.89,4.5,Semi-Furnished,1,8,5196.007259528131
+P01952,Delhi,Affordable,Apartment,3,2085,122.48,5.4,Semi-Furnished,1,4,5874.340527577938
+P01953,Chennai,Affordable,Apartment,4,2514,126.43,2.1,Semi-Furnished,2,8,5029.03739061257
+P01954,Ahmedabad,Affordable,Apartment,1,1117,41.98,7.8,Furnished,0,9,3758.2811101163834
+P01955,Kolkata,Premium,Apartment,4,2345,130.79,3.3,Semi-Furnished,1,10,5577.398720682303
+P01956,Ahmedabad,Mid-segment,Apartment,3,1266,58.14,10.8,Unfurnished,1,6,4592.417061611374
+P01957,Hyderabad,Affordable,Apartment,2,1377,54.63,7.0,Unfurnished,2,8,3967.3202614379084
+P01958,Delhi,Affordable,Apartment,2,1597,95.84,3.6,Unfurnished,2,11,6001.252348152787
+P01959,Kolkata,Premium,Apartment,2,1567,127.37,3.5,Semi-Furnished,3,11,8128.270580727505
+P01960,Pune,Mid-segment,Apartment,5,2343,135.11,1.0,Unfurnished,2,10,5766.538625693556
+P01961,Pune,Mid-segment,Apartment,2,1360,72.86,6.9,Unfurnished,1,6,5357.35294117647
+P01962,Bengaluru,Premium,Apartment,2,979,117.37,2.0,Furnished,1,7,11988.76404494382
+P01963,Hyderabad,Mid-segment,Apartment,3,1860,117.46,3.8,Semi-Furnished,0,12,6315.05376344086
+P01964,Delhi,Mid-segment,Apartment,3,1470,129.18,10.8,Furnished,1,4,8787.755102040815
+P01965,Chennai,Mid-segment,Villa,2,1602,149.82,7.7,Unfurnished,1,9,9352.059925093634
+P01966,Delhi,Premium,Apartment,4,2371,325.78,1.5,Unfurnished,1,10,13740.194010965835
+P01967,Chennai,Mid-segment,Villa,3,1709,156.36,3.3,Unfurnished,2,7,9149.210064365127
+P01968,Kolkata,Premium,Apartment,4,2259,182.39,4.1,Semi-Furnished,2,11,8073.926516157592
+P01969,Hyderabad,Mid-segment,Apartment,2,1373,85.22,8.3,Unfurnished,1,6,6206.846321922797
+P01970,Hyderabad,Premium,Villa,1,1071,123.48,7.5,Furnished,1,11,11529.411764705883
+P01971,Bengaluru,Affordable,Apartment,3,1595,85.28,4.9,Furnished,1,9,5346.7084639498435
+P01972,Ahmedabad,Premium,Apartment,2,1516,104.52,4.6,Semi-Furnished,1,2,6894.459102902375
+P01973,Chennai,Mid-segment,Apartment,3,1511,84.88,3.2,Unfurnished,1,11,5617.471872931833
+P01974,Bengaluru,Premium,Independent House,1,719,101.41,4.1,Unfurnished,1,9,14104.311543810849
+P01975,Mumbai,Premium,Independent House,4,2149,537.41,2.7,Semi-Furnished,1,4,25007.445323406235
+P01976,Mumbai,Premium,Apartment,4,2134,428.36,5.8,Semi-Furnished,3,9,20073.102155576384
+P01977,Bengaluru,Premium,Villa,4,2216,370.29,4.8,Semi-Furnished,1,7,16709.837545126353
+P01978,Ahmedabad,Premium,Apartment,5,2440,176.95,6.7,Furnished,1,12,7252.049180327869
+P01979,Chennai,Mid-segment,Apartment,4,2491,135.52,6.6,Unfurnished,0,5,5440.385387394622
+P01980,Mumbai,Mid-segment,Apartment,3,1817,275.44,2.0,Semi-Furnished,1,4,15159.053384700055
+P01981,Kolkata,Premium,Apartment,2,1450,127.98,0.3,Furnished,1,2,8826.206896551725
+P01982,Bengaluru,Mid-segment,Apartment,4,2204,162.86,1.8,Semi-Furnished,3,10,7389.292196007261
+P01983,Kolkata,Mid-segment,Villa,4,2340,147.38,4.0,Unfurnished,1,12,6298.290598290599
+P01984,Mumbai,Mid-segment,Apartment,5,2648,381.41,2.7,Unfurnished,1,9,14403.700906344411
+P01985,Pune,Mid-segment,Apartment,4,2245,138.72,2.6,Furnished,3,6,6179.064587973274
+P01986,Ahmedabad,Premium,Apartment,2,1535,126.44,1.7,Furnished,1,11,8237.1335504886
+P01987,Mumbai,Mid-segment,Apartment,5,2240,263.54,4.4,Unfurnished,1,4,11765.178571428572
+P01988,Pune,Mid-segment,Apartment,5,2246,167.12,0.6,Semi-Furnished,2,9,7440.783615316118
+P01989,Ahmedabad,Affordable,Independent House,3,1777,61.11,4.9,Semi-Furnished,1,8,3438.9420371412493
+P01990,Delhi,Affordable,Apartment,4,2136,147.55,5.0,Furnished,3,11,6907.771535580525
+P01991,Delhi,Affordable,Apartment,3,1889,107.47,6.6,Unfurnished,0,12,5689.253573319216
+P01992,Pune,Mid-segment,Villa,5,2553,194.55,19.5,Unfurnished,2,5,7620.4465334900115
+P01993,Bengaluru,Premium,Independent House,2,1509,251.41,0.3,Furnished,1,3,16660.702451954938
+P01994,Delhi,Mid-segment,Independent House,4,1958,163.32,4.8,Furnished,2,3,8341.164453524005
+P01995,Hyderabad,Mid-segment,Apartment,1,1028,54.54,5.5,Furnished,2,10,5305.447470817121
+P01996,Chennai,Premium,Apartment,2,1182,100.38,1.8,Furnished,2,5,8492.385786802031
+P01997,Mumbai,Premium,Apartment,2,1476,383.86,2.8,Furnished,2,3,26006.775067750677
+P01998,Bengaluru,Mid-segment,Villa,3,1471,179.87,2.2,Furnished,2,10,12227.73623385452
+P01999,Kolkata,Mid-segment,Independent House,2,1469,63.11,5.0,Furnished,1,9,4296.119809394146
+P02000,Hyderabad,Premium,Villa,5,2300,239.91,7.1,Semi-Furnished,0,3,10430.869565217392

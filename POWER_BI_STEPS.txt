@@ -1,0 +1,16 @@
+POWER BI QUICK START
+1. Open Power BI Desktop.
+2. Home > Get data > Text/CSV.
+3. Select real_estate_analysis_clean.csv and click Load.
+4. Click blank canvas, then choose Card visual (icon with 123).
+5. Drag Property_ID to Values. Set aggregation to Count.
+6. Add another Card; drag Price_INR_Lakhs to Values; set aggregation to Average.
+7. Repeat for Super_Area_SqFt and Price_Per_SqFt; set each to Average.
+8. Add a clustered column chart: City to X-axis, Price_INR_Lakhs to Y-axis; set Y aggregation to Average.
+9. Add a bar chart: Property_Type to Y-axis, Property_ID to X-axis; set Property_ID to Count.
+10. Add a column chart: BHK to X-axis, Price_INR_Lakhs to Y-axis; set to Average.
+11. Add a scatter chart: Super_Area_SqFt to X-axis and Price_INR_Lakhs to Y-axis.
+12. Add slicers for City, Property_Type, and Furnishing_Status.
+13. Save as Real_Estate_BI_Dashboard.pbix.
+
+Note: Use the provided dashboard.html if you need a ready-made interactive visual dashboard without building the visuals manually in Power BI.

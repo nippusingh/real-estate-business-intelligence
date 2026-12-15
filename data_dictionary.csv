@@ -1,0 +1,13 @@
+Column,Meaning
+Property_ID,Unique synthetic property listing identifier
+City,City assigned to the sample listing
+Locality_Type,Synthetic locality classification
+Property_Type,Property category
+BHK,Number of bedrooms/hall/kitchen
+Super_Area_SqFt,Property super area in square feet
+Price_INR_Lakhs,Synthetic listed price in INR lakhs
+Distance_to_Metro_km,Distance to metro in kilometres
+Furnishing_Status,Furnishing category
+Parking_Spaces,Number of parking spaces
+Amenities_Count,Count of amenities
+Price_Per_SqFt,Calculated listed price per square foot in INR
